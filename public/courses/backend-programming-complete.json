@@ -1,0 +1,1592 @@
+{
+  "moduleId": "s2-m3",
+  "moduleName": "Backend Programming (Basic APIs in C or Python)",
+  "totalHours": 100,
+  "overview": "Comprehensive backend development course covering server-side programming, API design, database integration, and web services. Students will learn to build robust backend applications using both C and Python, understanding how to create RESTful APIs, handle HTTP requests, manage data persistence, and implement authentication. This module bridges the gap between basic programming knowledge and modern web application development.",
+  "courses": [
+    {
+      "courseId": "3-001",
+      "courseNumber": 1,
+      "title": "Backend Development Fundamentals",
+      "duration": 3,
+      "description": "Introduction to server-side programming concepts and architecture",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Client-Server Architecture",
+          "duration": 1,
+          "summary": "Understand the fundamental concepts of client-server communication",
+          "knowledgeAcquired": [
+            "Client-server model and communication patterns",
+            "Request-response cycle in web applications",
+            "Stateless vs stateful server design",
+            "HTTP protocol basics and methods",
+            "Role of backend in web application architecture"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Server-Side Programming Languages",
+          "duration": 1,
+          "summary": "Compare different backend programming languages and their use cases",
+          "knowledgeAcquired": [
+            "C vs Python for backend development",
+            "Compiled vs interpreted language trade-offs",
+            "Performance considerations for backend systems",
+            "Development speed vs execution speed",
+            "Ecosystem and library support comparison"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Backend Development Environment Setup",
+          "duration": 1,
+          "summary": "Set up development environment for backend programming",
+          "knowledgeAcquired": [
+            "Installing Python and C development tools",
+            "Setting up virtual environments",
+            "Package management with pip and make",
+            "IDE and editor configuration",
+            "Development workflow best practices"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-002",
+      "courseNumber": 2,
+      "title": "HTTP Protocol and Web Communication",
+      "duration": 3,
+      "description": "Master HTTP protocol and web communication fundamentals",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "HTTP Methods and Status Codes",
+          "duration": 1,
+          "summary": "Learn HTTP methods and response codes for effective communication",
+          "knowledgeAcquired": [
+            "GET, POST, PUT, DELETE, PATCH methods",
+            "HTTP status codes: 2xx, 3xx, 4xx, 5xx",
+            "Idempotent vs non-idempotent operations",
+            "Safe methods and their implications",
+            "Method override for limited clients"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "HTTP Headers and Content Types",
+          "duration": 1,
+          "summary": "Work with HTTP headers for data exchange and metadata",
+          "knowledgeAcquired": [
+            "Request and response headers",
+            "Content-Type and Accept headers",
+            "Authorization and authentication headers",
+            "CORS headers and cross-origin requests",
+            "Custom headers and best practices"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Request and Response Body Handling",
+          "duration": 1,
+          "summary": "Process HTTP request and response bodies efficiently",
+          "knowledgeAcquired": [
+            "JSON data format and parsing",
+            "Form data and multipart handling",
+            "Binary data transmission",
+            "Content encoding and compression",
+            "Request body validation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-003",
+      "courseNumber": 3,
+      "title": "Python Flask Framework Basics",
+      "duration": 3,
+      "description": "Build web applications using Python Flask framework",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Flask Application Structure",
+          "duration": 1,
+          "summary": "Create and organize Flask applications effectively",
+          "knowledgeAcquired": [
+            "Flask application factory pattern",
+            "Route definition and URL patterns",
+            "View functions and return types",
+            "Application configuration management",
+            "Flask project structure best practices"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Request Handling in Flask",
+          "duration": 1,
+          "summary": "Process HTTP requests and extract data in Flask",
+          "knowledgeAcquired": [
+            "Request object and data access",
+            "URL parameters and query strings",
+            "Form data processing",
+            "JSON request handling",
+            "File upload processing"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Response Generation and Templates",
+          "duration": 1,
+          "summary": "Generate appropriate responses and render templates",
+          "knowledgeAcquired": [
+            "Response object creation",
+            "JSON response generation",
+            "HTTP status code setting",
+            "Jinja2 template basics",
+            "Static file serving"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-004",
+      "courseNumber": 4,
+      "title": "C CGI Programming Fundamentals",
+      "duration": 3,
+      "description": "Implement web backends using C and CGI (Common Gateway Interface)",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "CGI Concepts and Environment",
+          "duration": 1,
+          "summary": "Understand CGI architecture and web server integration",
+          "knowledgeAcquired": [
+            "CGI specification and standards",
+            "Web server CGI integration",
+            "Environment variables in CGI",
+            "CGI vs modern framework comparison",
+            "Performance considerations of CGI"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "C CGI Programming Basics",
+          "duration": 1,
+          "summary": "Write basic CGI programs in C language",
+          "knowledgeAcquired": [
+            "CGI program structure in C",
+            "Reading environment variables",
+            "Processing query strings",
+            "Generating HTTP headers",
+            "Basic HTML output generation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced CGI Features",
+          "duration": 1,
+          "summary": "Implement advanced CGI functionality and optimization",
+          "knowledgeAcquired": [
+            "POST data processing in C",
+            "File upload handling",
+            "Cookie management",
+            "Session simulation with files",
+            "Error handling and logging"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-005",
+      "courseNumber": 5,
+      "title": "RESTful API Design Principles",
+      "duration": 3,
+      "description": "Design and implement RESTful APIs following best practices",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "REST Architecture Principles",
+          "duration": 1,
+          "summary": "Understand REST architectural style and constraints",
+          "knowledgeAcquired": [
+            "REST architectural constraints",
+            "Stateless communication principle",
+            "Resource-based URL design",
+            "Uniform interface principle",
+            "HATEOAS concept and implementation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Resource Modeling and URL Design",
+          "duration": 1,
+          "summary": "Design clean and intuitive API endpoints",
+          "knowledgeAcquired": [
+            "Resource identification and naming",
+            "Hierarchical URL structure",
+            "Collection vs individual resource URLs",
+            "Query parameters for filtering and pagination",
+            "Versioning strategies for APIs"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "HTTP Methods for CRUD Operations",
+          "duration": 1,
+          "summary": "Map HTTP methods to CRUD operations effectively",
+          "knowledgeAcquired": [
+            "GET for resource retrieval",
+            "POST for resource creation",
+            "PUT for resource updates",
+            "DELETE for resource removal",
+            "PATCH for partial updates"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-006",
+      "courseNumber": 6,
+      "title": "JSON Data Format and Processing",
+      "duration": 3,
+      "description": "Work with JSON for data exchange in APIs",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "JSON Structure and Syntax",
+          "duration": 1,
+          "summary": "Master JSON data format and structure",
+          "knowledgeAcquired": [
+            "JSON syntax rules and data types",
+            "Objects, arrays, and nested structures",
+            "JSON vs XML comparison",
+            "JSON Schema for validation",
+            "Common JSON formatting practices"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "JSON Processing in Python",
+          "duration": 1,
+          "summary": "Parse and generate JSON data in Python applications",
+          "knowledgeAcquired": [
+            "json module for parsing and serialization",
+            "Converting Python objects to JSON",
+            "Handling JSON parsing errors",
+            "Custom JSON encoders and decoders",
+            "Pretty-printing JSON for debugging"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "JSON Processing in C",
+          "duration": 1,
+          "summary": "Implement JSON handling in C programs",
+          "knowledgeAcquired": [
+            "JSON-C library usage",
+            "Parsing JSON strings in C",
+            "Building JSON objects programmatically",
+            "Memory management for JSON data",
+            "Error handling in JSON operations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-007",
+      "courseNumber": 7,
+      "title": "Database Integration Basics",
+      "duration": 3,
+      "description": "Connect backend applications to databases for data persistence",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Database Connection Concepts",
+          "duration": 1,
+          "summary": "Understand database connectivity patterns and best practices",
+          "knowledgeAcquired": [
+            "Database driver and connector concepts",
+            "Connection string configuration",
+            "Connection pooling benefits",
+            "Transaction management basics",
+            "Database security considerations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "SQLite Integration",
+          "duration": 1,
+          "summary": "Work with SQLite database in backend applications",
+          "knowledgeAcquired": [
+            "SQLite database creation and schema",
+            "Python sqlite3 module usage",
+            "C SQLite API integration",
+            "Prepared statements and parameterization",
+            "SQLite performance optimization"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "SQL Query Execution",
+          "duration": 1,
+          "summary": "Execute SQL queries from backend code safely",
+          "knowledgeAcquired": [
+            "CRUD operations with SQL",
+            "SQL injection prevention",
+            "Result set processing",
+            "Error handling for database operations",
+            "Database migration concepts"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-008",
+      "courseNumber": 8,
+      "title": "Error Handling and Status Codes",
+      "duration": 3,
+      "description": "Implement proper error handling and HTTP status code usage",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "HTTP Status Code Semantics",
+          "duration": 1,
+          "summary": "Use appropriate HTTP status codes for different scenarios",
+          "knowledgeAcquired": [
+            "2xx success codes: 200, 201, 204",
+            "4xx client error codes: 400, 401, 403, 404",
+            "5xx server error codes: 500, 502, 503",
+            "Choosing the right status code",
+            "Status code consistency across APIs"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Error Response Format",
+          "duration": 1,
+          "summary": "Design consistent error response formats",
+          "knowledgeAcquired": [
+            "Structured error response design",
+            "Error code and message standards",
+            "Validation error details",
+            "Multi-language error messages",
+            "Error response documentation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Exception Handling in Backend Code",
+          "duration": 1,
+          "summary": "Implement robust exception handling mechanisms",
+          "knowledgeAcquired": [
+            "Try-catch patterns in Python",
+            "Error propagation strategies",
+            "Logging errors for debugging",
+            "Graceful degradation techniques",
+            "Recovery mechanisms for failures"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-009",
+      "courseNumber": 9,
+      "title": "Input Validation and Sanitization",
+      "duration": 3,
+      "description": "Secure backend applications through proper input validation",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Validation Principles",
+          "duration": 1,
+          "summary": "Understand why and how to validate user input",
+          "knowledgeAcquired": [
+            "Server-side validation importance",
+            "Whitelist vs blacklist validation",
+            "Data type validation techniques",
+            "Range and format validation",
+            "Business rule validation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Validation Libraries and Patterns",
+          "duration": 1,
+          "summary": "Use validation libraries and implement validation patterns",
+          "knowledgeAcquired": [
+            "Python validation libraries (marshmallow, cerberus)",
+            "Regular expressions for format validation",
+            "Custom validation functions",
+            "Validation error collection and reporting",
+            "Performance optimization for validation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Data Sanitization Techniques",
+          "duration": 1,
+          "summary": "Clean and sanitize input data for security",
+          "knowledgeAcquired": [
+            "HTML and script tag sanitization",
+            "SQL injection prevention",
+            "Command injection prevention",
+            "Data normalization techniques",
+            "Output encoding strategies"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-010",
+      "courseNumber": 10,
+      "title": "Authentication and Session Management",
+      "duration": 3,
+      "description": "Implement user authentication and session management",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Authentication Concepts",
+          "duration": 1,
+          "summary": "Understand authentication mechanisms and security principles",
+          "knowledgeAcquired": [
+            "Authentication vs authorization concepts",
+            "Password-based authentication",
+            "Token-based authentication",
+            "Session-based authentication",
+            "Multi-factor authentication basics"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Session Management Implementation",
+          "duration": 1,
+          "summary": "Implement secure session management systems",
+          "knowledgeAcquired": [
+            "Session ID generation and storage",
+            "Cookie-based session management",
+            "Session timeout and renewal",
+            "Session security best practices",
+            "Stateless vs stateful sessions"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Password Security",
+          "duration": 1,
+          "summary": "Implement secure password handling and storage",
+          "knowledgeAcquired": [
+            "Password hashing with salt",
+            "bcrypt and scrypt libraries",
+            "Password strength validation",
+            "Password reset mechanisms",
+            "Brute force attack prevention"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-011",
+      "courseNumber": 11,
+      "title": "API Documentation and Testing",
+      "duration": 3,
+      "description": "Document and test APIs for maintainability and reliability",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "API Documentation Standards",
+          "duration": 1,
+          "summary": "Create comprehensive API documentation",
+          "knowledgeAcquired": [
+            "OpenAPI/Swagger specification",
+            "Endpoint documentation structure",
+            "Request and response examples",
+            "Error code documentation",
+            "Authentication documentation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Manual API Testing",
+          "duration": 1,
+          "summary": "Test APIs manually using various tools",
+          "knowledgeAcquired": [
+            "cURL command-line testing",
+            "Postman API testing tool",
+            "HTTP request construction",
+            "Response validation techniques",
+            "Testing different scenarios"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Automated Testing Basics",
+          "duration": 1,
+          "summary": "Implement basic automated tests for APIs",
+          "knowledgeAcquired": [
+            "Unit testing for backend functions",
+            "Integration testing for APIs",
+            "Test data management",
+            "Assertion techniques",
+            "Test coverage measurement"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-012",
+      "courseNumber": 12,
+      "title": "File Upload and Download Handling",
+      "duration": 3,
+      "description": "Implement file upload and download functionality in APIs",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "File Upload Concepts",
+          "duration": 1,
+          "summary": "Understand file upload mechanisms and considerations",
+          "knowledgeAcquired": [
+            "Multipart form data encoding",
+            "File size limitations and validation",
+            "File type validation and security",
+            "Temporary file handling",
+            "Upload progress tracking"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "File Storage and Organization",
+          "duration": 1,
+          "summary": "Organize and store uploaded files securely",
+          "knowledgeAcquired": [
+            "File system storage patterns",
+            "Directory structure organization",
+            "File naming strategies",
+            "Duplicate file handling",
+            "Storage space management"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "File Download and Serving",
+          "duration": 1,
+          "summary": "Serve files efficiently and securely",
+          "knowledgeAcquired": [
+            "Static file serving patterns",
+            "Dynamic file generation",
+            "Content-Type header setting",
+            "File download security",
+            "Bandwidth and rate limiting"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-013",
+      "courseNumber": 13,
+      "title": "Logging and Monitoring",
+      "duration": 3,
+      "description": "Implement logging and monitoring for backend applications",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Logging Fundamentals",
+          "duration": 1,
+          "summary": "Implement effective logging strategies",
+          "knowledgeAcquired": [
+            "Log levels and their appropriate usage",
+            "Structured logging vs unstructured logging",
+            "Log rotation and retention policies",
+            "Centralized logging concepts",
+            "Performance impact of logging"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Application Monitoring",
+          "duration": 1,
+          "summary": "Monitor application health and performance",
+          "knowledgeAcquired": [
+            "Health check endpoint implementation",
+            "Performance metrics collection",
+            "Error rate monitoring",
+            "Resource usage tracking",
+            "Alerting strategies"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Debugging and Troubleshooting",
+          "duration": 1,
+          "summary": "Debug backend applications effectively",
+          "knowledgeAcquired": [
+            "Debug information collection",
+            "Stack trace analysis",
+            "Request tracing techniques",
+            "Performance profiling",
+            "Root cause analysis methods"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-014",
+      "courseNumber": 14,
+      "title": "Environment Configuration Management",
+      "duration": 3,
+      "description": "Manage application configuration across different environments",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Configuration Management Principles",
+          "duration": 1,
+          "summary": "Understand configuration management best practices",
+          "knowledgeAcquired": [
+            "Separation of code and configuration",
+            "Environment-specific configurations",
+            "Configuration file formats (JSON, YAML, INI)",
+            "Secret management principles",
+            "Configuration validation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Environment Variables",
+          "duration": 1,
+          "summary": "Use environment variables for configuration",
+          "knowledgeAcquired": [
+            "Environment variable naming conventions",
+            "Reading environment variables in Python/C",
+            "Default value handling",
+            "Type conversion for environment variables",
+            "Environment file management"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Development vs Production Configuration",
+          "duration": 1,
+          "summary": "Manage configuration differences across environments",
+          "knowledgeAcquired": [
+            "Development environment setup",
+            "Production configuration security",
+            "Staging environment configuration",
+            "Configuration deployment strategies",
+            "Configuration change management"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-015",
+      "courseNumber": 15,
+      "title": "API Security Fundamentals",
+      "duration": 3,
+      "description": "Secure APIs against common vulnerabilities and attacks",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Common Security Vulnerabilities",
+          "duration": 1,
+          "summary": "Identify and prevent common API security issues",
+          "knowledgeAcquired": [
+            "OWASP Top 10 API security risks",
+            "Injection attack prevention",
+            "Broken authentication prevention",
+            "Sensitive data exposure prevention",
+            "Security misconfiguration avoidance"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "HTTPS and Transport Security",
+          "duration": 1,
+          "summary": "Implement secure communication channels",
+          "knowledgeAcquired": [
+            "HTTPS protocol and TLS encryption",
+            "SSL certificate management",
+            "HTTP Strict Transport Security (HSTS)",
+            "Certificate pinning concepts",
+            "Man-in-the-middle attack prevention"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Rate Limiting and DDoS Protection",
+          "duration": 1,
+          "summary": "Protect APIs from abuse and overload",
+          "knowledgeAcquired": [
+            "Rate limiting algorithms",
+            "Request throttling implementation",
+            "IP-based and user-based limiting",
+            "DDoS attack mitigation",
+            "API usage analytics"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-016",
+      "courseNumber": 16,
+      "title": "Performance Optimization",
+      "duration": 3,
+      "description": "Optimize backend application performance and scalability",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Performance Measurement",
+          "duration": 1,
+          "summary": "Measure and analyze application performance",
+          "knowledgeAcquired": [
+            "Response time measurement",
+            "Throughput and latency metrics",
+            "Memory usage profiling",
+            "CPU usage analysis",
+            "Bottleneck identification techniques"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Caching Strategies",
+          "duration": 1,
+          "summary": "Implement caching to improve performance",
+          "knowledgeAcquired": [
+            "In-memory caching patterns",
+            "Cache invalidation strategies",
+            "Redis caching implementation",
+            "HTTP caching headers",
+            "Cache warming techniques"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Database Performance Optimization",
+          "duration": 1,
+          "summary": "Optimize database queries and connections",
+          "knowledgeAcquired": [
+            "Query optimization techniques",
+            "Database indexing strategies",
+            "Connection pooling implementation",
+            "N+1 query problem solutions",
+            "Database caching layers"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-017",
+      "courseNumber": 17,
+      "title": "Asynchronous Programming",
+      "duration": 3,
+      "description": "Implement asynchronous programming for better performance",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Synchronous vs Asynchronous Programming",
+          "duration": 1,
+          "summary": "Understand the differences and benefits of async programming",
+          "knowledgeAcquired": [
+            "Blocking vs non-blocking operations",
+            "Event loop concepts",
+            "Callback patterns",
+            "Promise and future patterns",
+            "Async/await syntax in Python"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Asynchronous I/O Operations",
+          "duration": 1,
+          "summary": "Implement async I/O for better resource utilization",
+          "knowledgeAcquired": [
+            "Async file operations",
+            "Async database queries",
+            "Async HTTP requests",
+            "Async network operations",
+            "Error handling in async code"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Concurrency and Parallelism",
+          "duration": 1,
+          "summary": "Implement concurrent processing for performance",
+          "knowledgeAcquired": [
+            "Threading vs multiprocessing",
+            "Thread-safe programming",
+            "Process pooling patterns",
+            "Shared memory management",
+            "Synchronization primitives"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-018",
+      "courseNumber": 18,
+      "title": "Message Queues and Background Tasks",
+      "duration": 3,
+      "description": "Implement message queues for asynchronous task processing",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Message Queue Concepts",
+          "duration": 1,
+          "summary": "Understand message queue architecture and benefits",
+          "knowledgeAcquired": [
+            "Producer-consumer patterns",
+            "Queue vs topic messaging",
+            "Message durability and persistence",
+            "Dead letter queues",
+            "Message ordering guarantees"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Background Task Implementation",
+          "duration": 1,
+          "summary": "Implement background task processing systems",
+          "knowledgeAcquired": [
+            "Task queue implementation",
+            "Worker process management",
+            "Task prioritization",
+            "Retry mechanisms",
+            "Task monitoring and status"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Integration with Web Applications",
+          "duration": 1,
+          "summary": "Integrate background processing with web APIs",
+          "knowledgeAcquired": [
+            "Offloading heavy tasks",
+            "Progress reporting mechanisms",
+            "Webhook notifications",
+            "Task result retrieval",
+            "Long-running process handling"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-019",
+      "courseNumber": 19,
+      "title": "Microservices Architecture Basics",
+      "duration": 3,
+      "description": "Understand microservices architecture and design principles",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Monolith vs Microservices",
+          "duration": 1,
+          "summary": "Compare architectural approaches and their trade-offs",
+          "knowledgeAcquired": [
+            "Monolithic architecture characteristics",
+            "Microservices architecture benefits",
+            "Service decomposition strategies",
+            "Data ownership in microservices",
+            "Communication patterns between services"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Service Design Principles",
+          "duration": 1,
+          "summary": "Design effective microservices with clear boundaries",
+          "knowledgeAcquired": [
+            "Single responsibility principle",
+            "Service boundary definition",
+            "Domain-driven design concepts",
+            "Service interface design",
+            "Backward compatibility maintenance"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Inter-Service Communication",
+          "duration": 1,
+          "summary": "Implement communication between microservices",
+          "knowledgeAcquired": [
+            "Synchronous vs asynchronous communication",
+            "RESTful service-to-service calls",
+            "Event-driven communication",
+            "Service discovery mechanisms",
+            "Circuit breaker patterns"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-020",
+      "courseNumber": 20,
+      "title": "API Gateway Concepts",
+      "duration": 3,
+      "description": "Understand API gateway patterns for service management",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "API Gateway Architecture",
+          "duration": 1,
+          "summary": "Understand the role and benefits of API gateways",
+          "knowledgeAcquired": [
+            "API gateway responsibilities",
+            "Request routing and load balancing",
+            "Protocol translation",
+            "API composition patterns",
+            "Backend for Frontend (BFF) pattern"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cross-Cutting Concerns",
+          "duration": 1,
+          "summary": "Implement common functionality across services",
+          "knowledgeAcquired": [
+            "Authentication and authorization",
+            "Rate limiting and throttling",
+            "Request/response transformation",
+            "Logging and monitoring",
+            "CORS handling"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Gateway Implementation Strategies",
+          "duration": 1,
+          "summary": "Implement basic API gateway functionality",
+          "knowledgeAcquired": [
+            "Reverse proxy patterns",
+            "Request filtering and validation",
+            "Response caching",
+            "Error handling and fallbacks",
+            "Service health checking"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-021",
+      "courseNumber": 21,
+      "title": "Data Serialization and Formats",
+      "duration": 3,
+      "description": "Work with different data serialization formats",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Data Serialization Concepts",
+          "duration": 1,
+          "summary": "Understand data serialization needs and approaches",
+          "knowledgeAcquired": [
+            "Serialization vs marshalling",
+            "Binary vs text-based formats",
+            "Schema evolution and versioning",
+            "Performance considerations",
+            "Interoperability requirements"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "JSON and XML Processing",
+          "duration": 1,
+          "summary": "Work with common text-based serialization formats",
+          "knowledgeAcquired": [
+            "JSON schema validation",
+            "XML parsing and generation",
+            "XPATH for XML querying",
+            "JSON vs XML performance",
+            "Format conversion techniques"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Binary Serialization Formats",
+          "duration": 1,
+          "summary": "Implement efficient binary serialization",
+          "knowledgeAcquired": [
+            "Protocol Buffers basics",
+            "MessagePack format",
+            "Custom binary formats",
+            "Compression integration",
+            "Cross-language compatibility"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-022",
+      "courseNumber": 22,
+      "title": "Web Socket Programming",
+      "duration": 3,
+      "description": "Implement real-time communication with WebSockets",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "WebSocket Protocol Fundamentals",
+          "duration": 1,
+          "summary": "Understand WebSocket protocol and use cases",
+          "knowledgeAcquired": [
+            "WebSocket vs HTTP comparison",
+            "WebSocket handshake process",
+            "Frame structure and types",
+            "Connection lifecycle management",
+            "Real-time application scenarios"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "WebSocket Server Implementation",
+          "duration": 1,
+          "summary": "Build WebSocket servers for real-time communication",
+          "knowledgeAcquired": [
+            "WebSocket server setup",
+            "Connection management",
+            "Message broadcasting",
+            "Room and channel concepts",
+            "Connection authentication"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Real-Time Application Patterns",
+          "duration": 1,
+          "summary": "Implement common real-time application patterns",
+          "knowledgeAcquired": [
+            "Chat application implementation",
+            "Live data streaming",
+            "Collaborative editing basics",
+            "Push notification systems",
+            "Connection resilience and reconnection"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-023",
+      "courseNumber": 23,
+      "title": "HTTP Client Programming",
+      "duration": 3,
+      "description": "Make HTTP requests from backend applications",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "HTTP Client Libraries",
+          "duration": 1,
+          "summary": "Use HTTP client libraries for external API calls",
+          "knowledgeAcquired": [
+            "Python requests library usage",
+            "C libcurl library integration",
+            "HTTP client configuration",
+            "SSL/TLS client setup",
+            "Client certificate authentication"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "External API Integration",
+          "duration": 1,
+          "summary": "Integrate with third-party APIs and services",
+          "knowledgeAcquired": [
+            "API key authentication",
+            "OAuth 2.0 client implementation",
+            "API rate limit handling",
+            "Response parsing and validation",
+            "Error handling for external APIs"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Resilient HTTP Client Patterns",
+          "duration": 1,
+          "summary": "Implement robust HTTP client communication",
+          "knowledgeAcquired": [
+            "Retry mechanisms with backoff",
+            "Circuit breaker implementation",
+            "Timeout configuration",
+            "Connection pooling",
+            "Request/response logging"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-024",
+      "courseNumber": 24,
+      "title": "Server Deployment and Process Management",
+      "duration": 3,
+      "description": "Deploy and manage backend applications in production",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Process Management",
+          "duration": 1,
+          "summary": "Manage application processes for reliability",
+          "knowledgeAcquired": [
+            "Process lifecycle management",
+            "Daemon process creation",
+            "Signal handling for graceful shutdown",
+            "Process monitoring and restart",
+            "Resource limit configuration"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Application Server Configuration",
+          "duration": 1,
+          "summary": "Configure application servers for production",
+          "knowledgeAcquired": [
+            "WSGI server configuration",
+            "Gunicorn and uWSGI setup",
+            "Worker process configuration",
+            "Load balancing strategies",
+            "Health check implementation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Deployment Strategies",
+          "duration": 1,
+          "summary": "Implement effective deployment approaches",
+          "knowledgeAcquired": [
+            "Blue-green deployment concepts",
+            "Rolling deployment strategies",
+            "Database migration handling",
+            "Configuration management",
+            "Rollback procedures"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-025",
+      "courseNumber": 25,
+      "title": "Containerization with Docker",
+      "duration": 3,
+      "description": "Package backend applications using Docker containers",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Docker Fundamentals",
+          "duration": 1,
+          "summary": "Understand containerization concepts and Docker basics",
+          "knowledgeAcquired": [
+            "Container vs virtual machine concepts",
+            "Docker architecture and components",
+            "Image vs container distinction",
+            "Docker registry and repository",
+            "Container lifecycle management"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Dockerfile Creation",
+          "duration": 1,
+          "summary": "Create Docker images for backend applications",
+          "knowledgeAcquired": [
+            "Dockerfile syntax and instructions",
+            "Base image selection",
+            "Multi-stage build patterns",
+            "Layer optimization strategies",
+            "Security best practices"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Container Orchestration Basics",
+          "duration": 1,
+          "summary": "Manage multiple containers and services",
+          "knowledgeAcquired": [
+            "Docker Compose for multi-service apps",
+            "Container networking",
+            "Volume management for data persistence",
+            "Environment variable injection",
+            "Container monitoring and logging"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-026",
+      "courseNumber": 26,
+      "title": "API Versioning Strategies",
+      "duration": 3,
+      "description": "Manage API evolution and backward compatibility",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "API Versioning Approaches",
+          "duration": 1,
+          "summary": "Compare different API versioning strategies",
+          "knowledgeAcquired": [
+            "URL path versioning (v1, v2)",
+            "Header-based versioning",
+            "Query parameter versioning",
+            "Content negotiation versioning",
+            "Semantic versioning for APIs"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Backward Compatibility",
+          "duration": 1,
+          "summary": "Maintain compatibility while evolving APIs",
+          "knowledgeAcquired": [
+            "Breaking vs non-breaking changes",
+            "Deprecation strategies",
+            "Migration path planning",
+            "Client communication strategies",
+            "Version lifecycle management"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Version Implementation",
+          "duration": 1,
+          "summary": "Implement versioning in backend applications",
+          "knowledgeAcquired": [
+            "Route versioning implementation",
+            "Shared code management",
+            "Database schema versioning",
+            "API documentation versioning",
+            "Testing across versions"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-027",
+      "courseNumber": 27,
+      "title": "Backup and Recovery",
+      "duration": 3,
+      "description": "Implement backup and recovery strategies for backend systems",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Backup Strategy Design",
+          "duration": 1,
+          "summary": "Design comprehensive backup strategies",
+          "knowledgeAcquired": [
+            "Full vs incremental backup strategies",
+            "Backup frequency planning",
+            "Recovery time objectives (RTO)",
+            "Recovery point objectives (RPO)",
+            "Backup storage location strategies"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Data Backup Implementation",
+          "duration": 1,
+          "summary": "Implement automated backup systems",
+          "knowledgeAcquired": [
+            "Database backup automation",
+            "File system backup strategies",
+            "Application state backup",
+            "Configuration backup",
+            "Backup verification procedures"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Disaster Recovery Planning",
+          "duration": 1,
+          "summary": "Plan and test disaster recovery procedures",
+          "knowledgeAcquired": [
+            "Disaster recovery planning",
+            "Recovery testing procedures",
+            "Failover mechanisms",
+            "Data consistency verification",
+            "Recovery documentation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-028",
+      "courseNumber": 28,
+      "title": "Performance Testing and Benchmarking",
+      "duration": 3,
+      "description": "Test and benchmark backend application performance",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Performance Testing Types",
+          "duration": 1,
+          "summary": "Understand different types of performance testing",
+          "knowledgeAcquired": [
+            "Load testing vs stress testing",
+            "Spike testing and volume testing",
+            "Endurance testing concepts",
+            "Scalability testing approaches",
+            "Performance testing planning"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Testing Tools and Techniques",
+          "duration": 1,
+          "summary": "Use tools to measure application performance",
+          "knowledgeAcquired": [
+            "Apache Bench (ab) for load testing",
+            "Python load testing scripts",
+            "Monitoring during testing",
+            "Bottleneck identification",
+            "Performance baseline establishment"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Performance Analysis and Optimization",
+          "duration": 1,
+          "summary": "Analyze results and optimize performance",
+          "knowledgeAcquired": [
+            "Performance metrics interpretation",
+            "Resource utilization analysis",
+            "Performance tuning strategies",
+            "Capacity planning",
+            "Performance regression testing"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-029",
+      "courseNumber": 29,
+      "title": "Security Auditing and Penetration Testing",
+      "duration": 3,
+      "description": "Audit and test backend application security",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Security Assessment Methodology",
+          "duration": 1,
+          "summary": "Plan and conduct security assessments",
+          "knowledgeAcquired": [
+            "Security audit planning",
+            "Threat modeling techniques",
+            "Attack surface analysis",
+            "Security testing scope definition",
+            "Compliance requirement mapping"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Vulnerability Testing",
+          "duration": 1,
+          "summary": "Test for common security vulnerabilities",
+          "knowledgeAcquired": [
+            "SQL injection testing",
+            "XSS vulnerability testing",
+            "Authentication bypass testing",
+            "Authorization flaw detection",
+            "Input validation testing"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Security Tool Integration",
+          "duration": 1,
+          "summary": "Integrate security testing into development workflow",
+          "knowledgeAcquired": [
+            "Automated security scanning",
+            "Dependency vulnerability scanning",
+            "Static code analysis",
+            "Security test automation",
+            "Continuous security monitoring"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-030",
+      "courseNumber": 30,
+      "title": "API Analytics and Usage Monitoring",
+      "duration": 3,
+      "description": "Monitor and analyze API usage patterns and performance",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Usage Metrics Collection",
+          "duration": 1,
+          "summary": "Collect comprehensive API usage metrics",
+          "knowledgeAcquired": [
+            "Request count and rate tracking",
+            "Response time measurement",
+            "Error rate monitoring",
+            "User behavior analytics",
+            "Geographic usage patterns"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Analytics Implementation",
+          "duration": 1,
+          "summary": "Implement analytics and reporting systems",
+          "knowledgeAcquired": [
+            "Metrics aggregation strategies",
+            "Real-time vs batch analytics",
+            "Dashboard creation",
+            "Alerting and notification systems",
+            "Data retention policies"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Business Intelligence and Optimization",
+          "duration": 1,
+          "summary": "Use analytics for business decisions and optimization",
+          "knowledgeAcquired": [
+            "Usage pattern analysis",
+            "Performance trend identification",
+            "Capacity planning with analytics",
+            "Feature usage optimization",
+            "Customer behavior insights"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-031",
+      "courseNumber": 31,
+      "title": "Internationalization and Localization",
+      "duration": 3,
+      "description": "Build backend support for multiple languages and regions",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Internationalization Concepts",
+          "duration": 1,
+          "summary": "Understand i18n principles and requirements",
+          "knowledgeAcquired": [
+            "Unicode and UTF-8 encoding",
+            "Locale and culture concepts",
+            "Date and time formatting",
+            "Number and currency formatting",
+            "Text direction considerations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Backend Localization Implementation",
+          "duration": 1,
+          "summary": "Implement localization in backend applications",
+          "knowledgeAcquired": [
+            "Message externalization",
+            "Resource bundle management",
+            "Dynamic content translation",
+            "Database content localization",
+            "API response localization"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Regional Compliance and Adaptation",
+          "duration": 1,
+          "summary": "Adapt applications for regional requirements",
+          "knowledgeAcquired": [
+            "Data privacy regulations (GDPR)",
+            "Regional API compliance",
+            "Time zone handling",
+            "Legal requirement adaptation",
+            "Cultural sensitivity considerations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-032",
+      "courseNumber": 32,
+      "title": "Advanced Database Patterns",
+      "duration": 3,
+      "description": "Implement advanced database integration patterns",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Database Connection Patterns",
+          "duration": 1,
+          "summary": "Implement advanced database connection strategies",
+          "knowledgeAcquired": [
+            "Connection pooling optimization",
+            "Read/write database splitting",
+            "Database failover handling",
+            "Connection health monitoring",
+            "Lazy connection initialization"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Transaction Management",
+          "duration": 1,
+          "summary": "Manage database transactions effectively",
+          "knowledgeAcquired": [
+            "ACID properties implementation",
+            "Transaction isolation levels",
+            "Distributed transaction concepts",
+            "Transaction rollback strategies",
+            "Nested transaction handling"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Database Abstraction Layers",
+          "duration": 1,
+          "summary": "Create database abstraction for flexibility",
+          "knowledgeAcquired": [
+            "ORM pattern implementation",
+            "Repository pattern design",
+            "Database-agnostic query building",
+            "Migration and schema management",
+            "Database testing strategies"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-033",
+      "courseNumber": 33,
+      "title": "Advanced Project: E-commerce API",
+      "duration": 4,
+      "description": "Build a comprehensive e-commerce backend API demonstrating all learned concepts",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Project Planning and Architecture",
+          "duration": 1,
+          "summary": "Design the e-commerce API architecture and plan implementation",
+          "knowledgeAcquired": [
+            "E-commerce domain modeling",
+            "API endpoint design",
+            "Database schema planning",
+            "Security requirement analysis",
+            "Performance requirement planning"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Core API Implementation",
+          "duration": 2,
+          "summary": "Implement core e-commerce functionality",
+          "knowledgeAcquired": [
+            "Product catalog API implementation",
+            "Shopping cart functionality",
+            "Order processing system",
+            "User authentication and profiles",
+            "Payment processing integration"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Testing, Security, and Deployment",
+          "duration": 1,
+          "summary": "Complete the project with testing, security, and deployment",
+          "knowledgeAcquired": [
+            "Comprehensive API testing",
+            "Security implementation and testing",
+            "Performance optimization",
+            "Documentation completion",
+            "Production deployment setup"
+          ]
+        }
+      ]
+    }
+  ]
+}

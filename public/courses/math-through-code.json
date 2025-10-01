@@ -1,0 +1,78 @@
+{
+  "nodeId": "s1-m5",
+  "courseName": "Math Through Code: Logic & Discrete Structures",
+  "totalDuration": 3,
+  "overview": "Bridge mathematics and programming by implementing logical operations, set theory, and discrete structures through hands-on coding.",
+  "learningObjectives": [
+    "Implement Boolean logic operations and truth tables",
+    "Code set theory operations and visualizations",
+    "Apply discrete math concepts to practical programming",
+    "Build mathematical tools and calculators"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Boolean Logic & Truth Table Implementation",
+      "duration": 1,
+      "summary": "Code Boolean operations from scratch and build truth table generators for complex logical expressions.",
+      "knowledgeAcquired": [
+        "Boolean operators (AND, OR, NOT, XOR, NAND, NOR)",
+        "Truth table construction and evaluation",
+        "Logical expression parsing and evaluation",
+        "De Morgan's laws implementation and verification",
+        "Boolean algebra simplification algorithms",
+        "Bitwise operations and their logical equivalents"
+      ],
+      "practicalExercises": [
+        "Build a truth table generator for any Boolean expression",
+        "Create a Boolean expression simplifier",
+        "Implement logic gate simulation with visual output"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Set Theory Operations & Algorithms",
+      "duration": 1,
+      "summary": "Implement mathematical sets and their operations, exploring applications in computer science.",
+      "knowledgeAcquired": [
+        "Set representation using arrays, bit vectors, and hash tables",
+        "Union, intersection, complement, and difference operations",
+        "Cartesian product and power set generation",
+        "Set membership testing and optimization",
+        "Venn diagram logic and multi-set operations",
+        "Applications in database queries and filtering"
+      ],
+      "practicalExercises": [
+        "Build a set calculator with all basic operations",
+        "Create a Venn diagram solver for 3-set problems",
+        "Implement efficient set operations for large datasets"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Combinatorics & Mathematical Problem Solving",
+      "duration": 1,
+      "summary": "Apply counting principles and probability through programming to solve real-world problems.",
+      "knowledgeAcquired": [
+        "Permutation and combination algorithms",
+        "Recursive counting and dynamic programming",
+        "Probability simulation and Monte Carlo methods",
+        "Mathematical induction through recursive algorithms",
+        "Graph theory basics (representation and traversal)",
+        "Number theory algorithms (GCD, prime testing)"
+      ],
+      "practicalExercises": [
+        "Build a comprehensive Boolean calculator with expression parser",
+        "Create a probability simulator for card games",
+        "Implement mathematical proof verification tools"
+      ]
+    }
+  ],
+  "prerequisites": ["Discrete Mathematics", "Programming in C (Part 1: Basics)"],
+  "assessmentMethod": "Boolean calculator that evaluates logical expressions (AND, OR, NOT, XOR) with expression parsing",
+  "resources": [
+    "Discrete Mathematics and Its Applications by Rosen",
+    "Mathematical logic programming examples",
+    "Online Boolean algebra tools for verification"
+  ]
+}

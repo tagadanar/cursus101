@@ -1,0 +1,78 @@
+{
+  "nodeId": "s4-m4",
+  "courseName": "Performance Optimization & Profiling",
+  "totalDuration": 3,
+  "overview": "Make applications fast and efficient by mastering profiling tools, identifying bottlenecks, and applying systematic optimization techniques for CPU, memory, and I/O.",
+  "learningObjectives": [
+    "Profile applications to identify performance bottlenecks",
+    "Optimize CPU-bound and I/O-bound operations systematically",
+    "Implement caching strategies and memory optimization techniques",
+    "Measure and document performance improvements with data-driven analysis"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Performance Profiling & Bottleneck Identification",
+      "duration": 1,
+      "summary": "Master profiling tools and techniques to systematically identify performance bottlenecks in applications.",
+      "knowledgeAcquired": [
+        "CPU profiling with perf, gprof, and sampling profilers",
+        "Memory profiling and heap analysis tools",
+        "I/O profiling and disk/network bottleneck identification",
+        "Application Performance Monitoring (APM) integration",
+        "Flame graphs and performance visualization",
+        "Benchmarking methodology and statistical significance"
+      ],
+      "practicalExercises": [
+        "Profile existing application to find bottlenecks",
+        "Generate flame graphs for CPU usage analysis",
+        "Benchmark different implementation approaches"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "CPU & Memory Optimization Techniques",
+      "duration": 1,
+      "summary": "Apply systematic optimization techniques for CPU performance and memory efficiency.",
+      "knowledgeAcquired": [
+        "Algorithm complexity optimization and data structure selection",
+        "Compiler optimizations and performance-aware coding",
+        "Memory layout optimization and cache-friendly algorithms",
+        "Memory pool allocation and custom allocators",
+        "Garbage collection optimization in managed languages",
+        "SIMD instructions and vectorization techniques"
+      ],
+      "practicalExercises": [
+        "Optimize algorithms for better cache locality",
+        "Implement custom memory allocator for specific use case",
+        "Apply vectorization to improve computational performance"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "I/O Optimization & Caching Strategies",
+      "duration": 1,
+      "summary": "Optimize I/O operations and implement comprehensive caching strategies for maximum application performance.",
+      "knowledgeAcquired": [
+        "Asynchronous I/O and non-blocking operations",
+        "Database query optimization and indexing strategies",
+        "Caching layers: application, database, CDN caching",
+        "Cache invalidation strategies and consistency models",
+        "Connection pooling and resource management",
+        "Performance testing and load testing methodologies"
+      ],
+      "practicalExercises": [
+        "Implement multi-level caching system",
+        "Optimize database queries and add appropriate indexes",
+        "Profile and optimize I/O-bound operations"
+      ]
+    }
+  ],
+  "prerequisites": ["Software Testing & Debugging", "Database Fundamentals", "Advanced Backend & API Design"],
+  "assessmentMethod": "Profile existing app, remove bottlenecks, and document performance gains with detailed analysis and graphs",
+  "resources": [
+    "Systems Performance by Brendan Gregg",
+    "High Performance MySQL by Baron Schwartz",
+    "Performance profiling tools documentation"
+  ]
+}

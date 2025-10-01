@@ -1,0 +1,322 @@
+{
+  "moduleId": "docker-containers",
+  "moduleName": "Docker & Containers",
+  "totalHours": 80,
+  "overview": "Master containerization technology with Docker and container orchestration. Learn to build, deploy, and manage scalable applications using containers, Docker Compose, and Kubernetes fundamentals.",
+  "courses": [
+    {
+      "courseId": "dc-001",
+      "courseNumber": 1,
+      "title": "Introduction to Containerization",
+      "duration": 3,
+      "description": "Understand containerization concepts and benefits",
+      "steps": [
+        {"stepNumber": 1, "title": "Container Fundamentals", "duration": 1, "summary": "Learn basic containerization principles", "knowledgeAcquired": ["Container vs virtual machine differences", "Containerization benefits", "Container runtime concepts", "Image and container relationship", "Container lifecycle management"]},
+        {"stepNumber": 2, "title": "Docker Architecture", "duration": 1, "summary": "Understand Docker system architecture", "knowledgeAcquired": ["Docker daemon and client", "Docker registry concepts", "Container runtime layers", "Docker networking basics", "Storage management overview"]},
+        {"stepNumber": 3, "title": "Installation and Setup", "duration": 1, "summary": "Install and configure Docker environment", "knowledgeAcquired": ["Docker installation on different OS", "Docker Desktop setup", "Command line interface", "Docker version management", "Initial configuration"]}
+      ]
+    },
+    {
+      "courseId": "dc-002",
+      "courseNumber": 2,
+      "title": "Docker Images and Containers",
+      "duration": 3,
+      "description": "Work with Docker images and containers",
+      "steps": [
+        {"stepNumber": 1, "title": "Container Operations", "duration": 1, "summary": "Manage container lifecycle", "knowledgeAcquired": ["Running containers", "Container start, stop, restart", "Container inspection", "Container logs", "Interactive container sessions"]},
+        {"stepNumber": 2, "title": "Image Management", "duration": 1, "summary": "Work with Docker images", "knowledgeAcquired": ["Pulling images from registry", "Image tagging and versioning", "Image history and layers", "Image cleanup", "Local image storage"]},
+        {"stepNumber": 3, "title": "Container Customization", "duration": 1, "summary": "Customize container behavior", "knowledgeAcquired": ["Environment variables", "Port mapping", "Volume mounting", "Working directory", "Command and entry point"]}
+      ]
+    },
+    {
+      "courseId": "dc-003",
+      "courseNumber": 3,
+      "title": "Dockerfile Creation and Best Practices",
+      "duration": 3,
+      "description": "Build custom Docker images with Dockerfiles",
+      "steps": [
+        {"stepNumber": 1, "title": "Dockerfile Basics", "duration": 1, "summary": "Write basic Dockerfiles", "knowledgeAcquired": ["Dockerfile syntax", "FROM instruction", "RUN, COPY, ADD instructions", "EXPOSE and CMD", "WORKDIR and USER"]},
+        {"stepNumber": 2, "title": "Multi-stage Builds", "duration": 1, "summary": "Optimize builds with multi-stage", "knowledgeAcquired": ["Multi-stage build concept", "Build optimization", "Image size reduction", "Build context management", "Caching strategies"]},
+        {"stepNumber": 3, "title": "Image Optimization", "duration": 1, "summary": "Create efficient Docker images", "knowledgeAcquired": ["Layer optimization", "Alpine Linux usage", "Security best practices", "Image scanning", "Vulnerability management"]}
+      ]
+    },
+    {
+      "courseId": "dc-004",
+      "courseNumber": 4,
+      "title": "Docker Networking",
+      "duration": 3,
+      "description": "Configure Docker networking for containers",
+      "steps": [
+        {"stepNumber": 1, "title": "Network Types", "duration": 1, "summary": "Understand Docker network types", "knowledgeAcquired": ["Bridge networks", "Host networking", "None network", "Overlay networks", "Custom networks"]},
+        {"stepNumber": 2, "title": "Container Communication", "duration": 1, "summary": "Enable inter-container communication", "knowledgeAcquired": ["Container linking", "Service discovery", "DNS resolution", "Network aliases", "Port exposure"]},
+        {"stepNumber": 3, "title": "Network Security", "duration": 1, "summary": "Secure container networking", "knowledgeAcquired": ["Network isolation", "Firewall rules", "TLS encryption", "Network policies", "Access control"]}
+      ]
+    },
+    {
+      "courseId": "dc-005",
+      "courseNumber": 5,
+      "title": "Docker Volumes and Storage",
+      "duration": 3,
+      "description": "Manage persistent data in containers",
+      "steps": [
+        {"stepNumber": 1, "title": "Volume Types", "duration": 1, "summary": "Understand Docker storage options", "knowledgeAcquired": ["Named volumes", "Bind mounts", "tmpfs mounts", "Volume drivers", "Storage backends"]},
+        {"stepNumber": 2, "title": "Data Persistence", "duration": 1, "summary": "Implement persistent storage", "knowledgeAcquired": ["Database storage", "File system persistence", "Backup strategies", "Data migration", "Volume management"]},
+        {"stepNumber": 3, "title": "Storage Performance", "duration": 1, "summary": "Optimize storage performance", "knowledgeAcquired": ["I/O optimization", "Storage drivers", "Performance monitoring", "Caching strategies", "Storage troubleshooting"]}
+      ]
+    },
+    {
+      "courseId": "dc-006",
+      "courseNumber": 6,
+      "title": "Docker Compose Fundamentals",
+      "duration": 3,
+      "description": "Orchestrate multi-container applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Compose File Structure", "duration": 1, "summary": "Create Docker Compose files", "knowledgeAcquired": ["YAML syntax", "Service definitions", "Network configuration", "Volume declarations", "Environment variables"]},
+        {"stepNumber": 2, "title": "Multi-service Applications", "duration": 1, "summary": "Build complex applications", "knowledgeAcquired": ["Service dependencies", "Health checks", "Restart policies", "Resource limits", "Service scaling"]},
+        {"stepNumber": 3, "title": "Development Workflows", "duration": 1, "summary": "Use Compose for development", "knowledgeAcquired": ["Local development setup", "Hot reloading", "Debug configurations", "Test environments", "CI/CD integration"]}
+      ]
+    },
+    {
+      "courseId": "dc-007",
+      "courseNumber": 7,
+      "title": "Container Security",
+      "duration": 3,
+      "description": "Implement security best practices for containers",
+      "steps": [
+        {"stepNumber": 1, "title": "Image Security", "duration": 1, "summary": "Secure Docker images", "knowledgeAcquired": ["Base image selection", "Vulnerability scanning", "Image signing", "Content trust", "Security benchmarks"]},
+        {"stepNumber": 2, "title": "Runtime Security", "duration": 1, "summary": "Secure running containers", "knowledgeAcquired": ["User permissions", "Capability dropping", "Resource limits", "SecComp profiles", "AppArmor/SELinux"]},
+        {"stepNumber": 3, "title": "Registry Security", "duration": 1, "summary": "Secure image registries", "knowledgeAcquired": ["Private registries", "Access control", "Image promotion", "Scanning integration", "Compliance policies"]}
+      ]
+    },
+    {
+      "courseId": "dc-008",
+      "courseNumber": 8,
+      "title": "Container Monitoring and Logging",
+      "duration": 3,
+      "description": "Monitor and debug containerized applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Container Monitoring", "duration": 1, "summary": "Monitor container performance", "knowledgeAcquired": ["Resource usage monitoring", "Performance metrics", "Health monitoring", "Alert configuration", "Dashboard creation"]},
+        {"stepNumber": 2, "title": "Log Management", "duration": 1, "summary": "Manage container logs", "knowledgeAcquired": ["Log drivers", "Centralized logging", "Log rotation", "Log parsing", "Log analysis"]},
+        {"stepNumber": 3, "title": "Debugging Techniques", "duration": 1, "summary": "Debug container issues", "knowledgeAcquired": ["Container debugging", "Network troubleshooting", "Performance profiling", "Error diagnosis", "Troubleshooting tools"]}
+      ]
+    },
+    {
+      "courseId": "dc-009",
+      "courseNumber": 9,
+      "title": "Docker Registry and Distribution",
+      "duration": 3,
+      "description": "Manage Docker image distribution",
+      "steps": [
+        {"stepNumber": 1, "title": "Registry Operations", "duration": 1, "summary": "Work with Docker registries", "knowledgeAcquired": ["Docker Hub usage", "Private registry setup", "Image push/pull", "Repository management", "Registry authentication"]},
+        {"stepNumber": 2, "title": "Image Distribution", "duration": 1, "summary": "Distribute images efficiently", "knowledgeAcquired": ["Content delivery", "Caching strategies", "Bandwidth optimization", "Geographic distribution", "Version management"]},
+        {"stepNumber": 3, "title": "Registry Management", "duration": 1, "summary": "Administer registry infrastructure", "knowledgeAcquired": ["Storage backend configuration", "Garbage collection", "Registry scaling", "Backup strategies", "High availability"]}
+      ]
+    },
+    {
+      "courseId": "dc-010",
+      "courseNumber": 10,
+      "title": "Docker in CI/CD Pipelines",
+      "duration": 3,
+      "description": "Integrate Docker into continuous integration workflows",
+      "steps": [
+        {"stepNumber": 1, "title": "Build Automation", "duration": 1, "summary": "Automate Docker builds", "knowledgeAcquired": ["Automated image building", "Build triggers", "Build optimization", "Build caching", "Parallel builds"]},
+        {"stepNumber": 2, "title": "Testing with Containers", "duration": 1, "summary": "Test applications in containers", "knowledgeAcquired": ["Test environment isolation", "Integration testing", "Test data management", "Test automation", "Quality gates"]},
+        {"stepNumber": 3, "title": "Deployment Automation", "duration": 1, "summary": "Deploy containers automatically", "knowledgeAcquired": ["Deployment strategies", "Rolling updates", "Blue-green deployments", "Canary releases", "Rollback procedures"]}
+      ]
+    },
+    {
+      "courseId": "dc-011",
+      "courseNumber": 11,
+      "title": "Introduction to Kubernetes",
+      "duration": 3,
+      "description": "Get started with Kubernetes container orchestration",
+      "steps": [
+        {"stepNumber": 1, "title": "Kubernetes Architecture", "duration": 1, "summary": "Understand Kubernetes components", "knowledgeAcquired": ["Master and worker nodes", "API server and etcd", "Kubelet and kube-proxy", "Controller manager", "Scheduler components"]},
+        {"stepNumber": 2, "title": "Core Resources", "duration": 1, "summary": "Work with Kubernetes resources", "knowledgeAcquired": ["Pods and containers", "Services and endpoints", "Deployments and ReplicaSets", "Namespaces", "ConfigMaps and Secrets"]},
+        {"stepNumber": 3, "title": "kubectl Commands", "duration": 1, "summary": "Use Kubernetes command line", "knowledgeAcquired": ["Basic kubectl operations", "Resource management", "Debugging commands", "Configuration management", "Context switching"]}
+      ]
+    },
+    {
+      "courseId": "dc-012",
+      "courseNumber": 12,
+      "title": "Kubernetes Deployments",
+      "duration": 3,
+      "description": "Deploy applications on Kubernetes",
+      "steps": [
+        {"stepNumber": 1, "title": "Application Deployment", "duration": 1, "summary": "Deploy containerized applications", "knowledgeAcquired": ["YAML manifests", "Deployment strategies", "Pod specifications", "Resource requirements", "Label selectors"]},
+        {"stepNumber": 2, "title": "Service Exposure", "duration": 1, "summary": "Expose applications to users", "knowledgeAcquired": ["Service types", "Load balancing", "Ingress controllers", "DNS configuration", "TLS termination"]},
+        {"stepNumber": 3, "title": "Configuration Management", "duration": 1, "summary": "Manage application configuration", "knowledgeAcquired": ["Environment variables", "ConfigMap usage", "Secret management", "Volume mounts", "Configuration updates"]}
+      ]
+    },
+    {
+      "courseId": "dc-013",
+      "courseNumber": 13,
+      "title": "Container Orchestration Patterns",
+      "duration": 3,
+      "description": "Implement common orchestration patterns",
+      "steps": [
+        {"stepNumber": 1, "title": "Scaling Patterns", "duration": 1, "summary": "Scale applications effectively", "knowledgeAcquired": ["Horizontal pod autoscaling", "Vertical scaling", "Cluster autoscaling", "Resource-based scaling", "Custom metrics scaling"]},
+        {"stepNumber": 2, "title": "High Availability", "duration": 1, "summary": "Design for high availability", "knowledgeAcquired": ["Multi-zone deployments", "Pod disruption budgets", "Affinity rules", "Fault tolerance", "Disaster recovery"]},
+        {"stepNumber": 3, "title": "Service Mesh Introduction", "duration": 1, "summary": "Understand service mesh concepts", "knowledgeAcquired": ["Service-to-service communication", "Traffic management", "Security policies", "Observability", "Service mesh benefits"]}
+      ]
+    },
+    {
+      "courseId": "dc-014",
+      "courseNumber": 14,
+      "title": "Container Performance Optimization",
+      "duration": 3,
+      "description": "Optimize container and orchestration performance",
+      "steps": [
+        {"stepNumber": 1, "title": "Resource Optimization", "duration": 1, "summary": "Optimize resource usage", "knowledgeAcquired": ["CPU and memory tuning", "Resource requests and limits", "Quality of service", "Node utilization", "Resource monitoring"]},
+        {"stepNumber": 2, "title": "Network Performance", "duration": 1, "summary": "Optimize network performance", "knowledgeAcquired": ["Network plugins", "Bandwidth management", "Latency optimization", "Traffic shaping", "Network monitoring"]},
+        {"stepNumber": 3, "title": "Storage Performance", "duration": 1, "summary": "Optimize storage performance", "knowledgeAcquired": ["Storage classes", "Persistent volumes", "I/O optimization", "Storage monitoring", "Performance tuning"]}
+      ]
+    },
+    {
+      "courseId": "dc-015",
+      "courseNumber": 15,
+      "title": "Production Container Management",
+      "duration": 3,
+      "description": "Manage containers in production environments",
+      "steps": [
+        {"stepNumber": 1, "title": "Production Deployment", "duration": 1, "summary": "Deploy to production safely", "knowledgeAcquired": ["Production readiness checklist", "Environment promotion", "Change management", "Risk mitigation", "Deployment validation"]},
+        {"stepNumber": 2, "title": "Operational Excellence", "duration": 1, "summary": "Operate containers at scale", "knowledgeAcquired": ["SLA management", "Incident response", "Change control", "Capacity planning", "Cost optimization"]},
+        {"stepNumber": 3, "title": "Disaster Recovery", "duration": 1, "summary": "Plan for disaster scenarios", "knowledgeAcquired": ["Backup strategies", "Recovery procedures", "Business continuity", "RTO and RPO planning", "Testing recovery plans"]}
+      ]
+    },
+    {
+      "courseId": "dc-016",
+      "courseNumber": 16,
+      "title": "Container Ecosystem Tools",
+      "duration": 3,
+      "description": "Explore the broader container ecosystem",
+      "steps": [
+        {"stepNumber": 1, "title": "Container Alternatives", "duration": 1, "summary": "Explore other container runtimes", "knowledgeAcquired": ["Podman and Buildah", "containerd", "CRI-O", "LXC/LXD", "Runtime comparison"]},
+        {"stepNumber": 2, "title": "Development Tools", "duration": 1, "summary": "Use container development tools", "knowledgeAcquired": ["Skaffold", "Tilt", "Draft", "DevSpace", "Local development workflows"]},
+        {"stepNumber": 3, "title": "Monitoring and Observability", "duration": 1, "summary": "Monitor containerized systems", "knowledgeAcquired": ["Prometheus and Grafana", "Jaeger tracing", "Fluentd logging", "Observability patterns", "SRE practices"]}
+      ]
+    },
+    {
+      "courseId": "dc-017",
+      "courseNumber": 17,
+      "title": "Microservices with Containers",
+      "duration": 3,
+      "description": "Build microservices architectures with containers",
+      "steps": [
+        {"stepNumber": 1, "title": "Microservices Design", "duration": 1, "summary": "Design microservices architecture", "knowledgeAcquired": ["Service decomposition", "API design", "Data management", "Communication patterns", "Service boundaries"]},
+        {"stepNumber": 2, "title": "Container Packaging", "duration": 1, "summary": "Package microservices in containers", "knowledgeAcquired": ["Service containerization", "Dependency management", "Image optimization", "Build strategies", "Versioning schemes"]},
+        {"stepNumber": 3, "title": "Service Coordination", "duration": 1, "summary": "Coordinate microservices", "knowledgeAcquired": ["Service discovery", "Load balancing", "Circuit breakers", "Retry patterns", "Timeout handling"]}
+      ]
+    },
+    {
+      "courseId": "dc-018",
+      "courseNumber": 18,
+      "title": "Advanced Kubernetes Features",
+      "duration": 3,
+      "description": "Master advanced Kubernetes capabilities",
+      "steps": [
+        {"stepNumber": 1, "title": "Custom Resources", "duration": 1, "summary": "Extend Kubernetes with CRDs", "knowledgeAcquired": ["Custom Resource Definitions", "Operators", "Controller patterns", "API extensions", "Custom controllers"]},
+        {"stepNumber": 2, "title": "Advanced Scheduling", "duration": 1, "summary": "Control pod placement", "knowledgeAcquired": ["Node selectors", "Affinity and anti-affinity", "Taints and tolerations", "Priority classes", "Custom schedulers"]},
+        {"stepNumber": 3, "title": "Networking Deep Dive", "duration": 1, "summary": "Master Kubernetes networking", "knowledgeAcquired": ["CNI plugins", "Network policies", "Ingress routing", "Service mesh integration", "DNS customization"]}
+      ]
+    },
+    {
+      "courseId": "dc-019",
+      "courseNumber": 19,
+      "title": "Container Security Advanced",
+      "duration": 3,
+      "description": "Implement advanced container security practices",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Scanning", "duration": 1, "summary": "Implement comprehensive security scanning", "knowledgeAcquired": ["Vulnerability assessment", "Compliance scanning", "Runtime security", "Policy enforcement", "Security automation"]},
+        {"stepNumber": 2, "title": "Zero-Trust Security", "duration": 1, "summary": "Implement zero-trust principles", "knowledgeAcquired": ["Identity and access management", "Mutual TLS", "Policy as code", "Admission controllers", "Security policies"]},
+        {"stepNumber": 3, "title": "Incident Response", "duration": 1, "summary": "Handle security incidents", "knowledgeAcquired": ["Threat detection", "Incident investigation", "Forensic analysis", "Response procedures", "Security monitoring"]}
+      ]
+    },
+    {
+      "courseId": "dc-020",
+      "courseNumber": 20,
+      "title": "Container Platform Design",
+      "duration": 3,
+      "description": "Design and build container platforms",
+      "steps": [
+        {"stepNumber": 1, "title": "Platform Architecture", "duration": 1, "summary": "Design container platform architecture", "knowledgeAcquired": ["Platform requirements", "Multi-tenancy", "Self-service capabilities", "API design", "Integration points"]},
+        {"stepNumber": 2, "title": "Developer Experience", "duration": 1, "summary": "Optimize developer workflows", "knowledgeAcquired": ["Developer tooling", "CI/CD integration", "Self-service portals", "Documentation", "Training programs"]},
+        {"stepNumber": 3, "title": "Platform Operations", "duration": 1, "summary": "Operate container platforms", "knowledgeAcquired": ["Day 2 operations", "Platform monitoring", "Cost management", "Capacity planning", "Platform evolution"]}
+      ]
+    },
+    {
+      "courseId": "dc-021",
+      "courseNumber": 21,
+      "title": "Cloud-Native Application Development",
+      "duration": 3,
+      "description": "Develop cloud-native applications with containers",
+      "steps": [
+        {"stepNumber": 1, "title": "12-Factor App Principles", "duration": 1, "summary": "Apply cloud-native principles", "knowledgeAcquired": ["Stateless design", "Configuration management", "Backing services", "Process isolation", "Disposability"]},
+        {"stepNumber": 2, "title": "Cloud-Native Patterns", "duration": 1, "summary": "Implement cloud-native patterns", "knowledgeAcquired": ["Sidecar pattern", "Ambassador pattern", "Circuit breaker", "Bulkhead pattern", "Saga pattern"]},
+        {"stepNumber": 3, "title": "Reactive Systems", "duration": 1, "summary": "Build reactive applications", "knowledgeAcquired": ["Event-driven architecture", "Message queues", "Asynchronous processing", "Resilience patterns", "Elastic scaling"]}
+      ]
+    },
+    {
+      "courseId": "dc-022",
+      "courseNumber": 22,
+      "title": "Container Migration Strategies",
+      "duration": 3,
+      "description": "Migrate applications to containers",
+      "steps": [
+        {"stepNumber": 1, "title": "Migration Planning", "duration": 1, "summary": "Plan containerization projects", "knowledgeAcquired": ["Application assessment", "Migration strategies", "Risk analysis", "Timeline planning", "Success criteria"]},
+        {"stepNumber": 2, "title": "Legacy Application Containerization", "duration": 1, "summary": "Containerize legacy applications", "knowledgeAcquired": ["Lift and shift approach", "Application refactoring", "Data migration", "Testing strategies", "Gradual migration"]},
+        {"stepNumber": 3, "title": "Migration Execution", "duration": 1, "summary": "Execute migration projects", "knowledgeAcquired": ["Pilot implementation", "Rollout planning", "Monitoring migration", "Issue resolution", "Post-migration optimization"]}
+      ]
+    },
+    {
+      "courseId": "dc-023",
+      "courseNumber": 23,
+      "title": "Container Cost Optimization",
+      "duration": 3,
+      "description": "Optimize costs in containerized environments",
+      "steps": [
+        {"stepNumber": 1, "title": "Cost Analysis", "duration": 1, "summary": "Analyze container costs", "knowledgeAcquired": ["Cost attribution", "Resource utilization", "Waste identification", "Billing models", "Cost forecasting"]},
+        {"stepNumber": 2, "title": "Optimization Strategies", "duration": 1, "summary": "Implement cost optimization", "knowledgeAcquired": ["Right-sizing", "Spot instances", "Reserved capacity", "Auto-scaling", "Resource sharing"]},
+        {"stepNumber": 3, "title": "FinOps Practices", "duration": 1, "summary": "Implement FinOps for containers", "knowledgeAcquired": ["Cost governance", "Budget management", "Chargeback models", "Cost optimization automation", "ROI measurement"]}
+      ]
+    },
+    {
+      "courseId": "dc-024",
+      "courseNumber": 24,
+      "title": "Future of Containers",
+      "duration": 3,
+      "description": "Explore emerging trends in containerization",
+      "steps": [
+        {"stepNumber": 1, "title": "Emerging Technologies", "duration": 1, "summary": "Explore new container technologies", "knowledgeAcquired": ["WebAssembly containers", "unikernels", "Serverless containers", "Edge computing", "IoT containers"]},
+        {"stepNumber": 2, "title": "Industry Trends", "duration": 1, "summary": "Understand industry direction", "knowledgeAcquired": ["Container standards", "Open source projects", "Vendor solutions", "Market trends", "Technology roadmaps"]},
+        {"stepNumber": 3, "title": "Skills Development", "duration": 1, "summary": "Plan continued learning", "knowledgeAcquired": ["Career development", "Certification paths", "Community involvement", "Continuous learning", "Technology adoption"]}
+      ]
+    },
+    {
+      "courseId": "dc-025",
+      "courseNumber": 25,
+      "title": "Container Mastery Project",
+      "duration": 3,
+      "description": "Demonstrate container expertise through a comprehensive project",
+      "steps": [
+        {"stepNumber": 1, "title": "Project Planning", "duration": 1, "summary": "Plan a comprehensive container project", "knowledgeAcquired": ["Requirements analysis", "Architecture design", "Technology selection", "Implementation planning", "Success metrics"]},
+        {"stepNumber": 2, "title": "Implementation", "duration": 1, "summary": "Build the container solution", "knowledgeAcquired": ["Application containerization", "Orchestration setup", "CI/CD pipeline", "Security implementation", "Monitoring configuration"]},
+        {"stepNumber": 3, "title": "Presentation and Review", "duration": 1, "summary": "Present the complete solution", "knowledgeAcquired": ["Solution documentation", "Technical presentation", "Performance analysis", "Lessons learned", "Future improvements"]}
+      ]
+    },
+    {
+      "courseId": "dc-026",
+      "courseNumber": 26,
+      "title": "Enterprise Container Strategy",
+      "duration": 5,
+      "description": "Develop enterprise container adoption strategies",
+      "steps": [
+        {"stepNumber": 1, "title": "Strategic Planning", "duration": 1, "summary": "Plan enterprise container adoption", "knowledgeAcquired": ["Business case development", "Technology assessment", "Risk management", "Change management", "Stakeholder alignment"]},
+        {"stepNumber": 2, "title": "Implementation Roadmap", "duration": 1, "summary": "Create implementation roadmap", "knowledgeAcquired": ["Phased approach", "Pilot projects", "Scale planning", "Success measurement", "Continuous improvement"]},
+        {"stepNumber": 3, "title": "Organizational Change Management", "duration": 1, "summary": "Manage organizational transformation", "knowledgeAcquired": ["Cultural transformation", "Skills development", "Process reengineering", "Communication strategy", "Resistance management"]},
+        {"stepNumber": 4, "title": "Governance and Standards", "duration": 1, "summary": "Establish container governance", "knowledgeAcquired": ["Governance framework", "Technical standards", "Security policies", "Compliance requirements", "Operational procedures"]},
+        {"stepNumber": 5, "title": "Success Measurement and Optimization", "duration": 1, "summary": "Measure and optimize container adoption", "knowledgeAcquired": ["KPI development", "ROI measurement", "Performance optimization", "Feedback loops", "Continuous improvement"]}
+      ]
+    }
+  ]
+}

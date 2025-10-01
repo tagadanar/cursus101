@@ -1,0 +1,78 @@
+{
+  "nodeId": "s2-m2",
+  "courseName": "Database Fundamentals (SQL + Relational Modeling)",
+  "totalDuration": 3,
+  "overview": "Master the principles of relational databases, SQL querying, and data modeling to design and manage structured data systems effectively.",
+  "learningObjectives": [
+    "Design normalized relational database schemas",
+    "Write complex SQL queries for data retrieval and manipulation",
+    "Understand database constraints, indexes, and performance",
+    "Implement proper data relationships and referential integrity"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Relational Database Design & Normalization",
+      "duration": 1,
+      "summary": "Learn to design efficient relational database schemas using normalization principles and entity-relationship modeling.",
+      "knowledgeAcquired": [
+        "Entity-Relationship (ER) modeling concepts",
+        "Primary keys, foreign keys, and relationships",
+        "Database normalization (1NF, 2NF, 3NF)",
+        "Table design and data type selection",
+        "Constraints (NOT NULL, UNIQUE, CHECK, FK)",
+        "Referential integrity and cascade operations"
+      ],
+      "practicalExercises": [
+        "Design an ER diagram for a blog system",
+        "Normalize database tables to eliminate redundancy",
+        "Create database schema with proper constraints"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "SQL Fundamentals & Data Manipulation",
+      "duration": 1,
+      "summary": "Master SQL syntax for creating, reading, updating, and deleting data in relational databases.",
+      "knowledgeAcquired": [
+        "DDL commands: CREATE, ALTER, DROP for schema management",
+        "DML commands: SELECT, INSERT, UPDATE, DELETE",
+        "WHERE clauses with complex conditions and operators",
+        "JOIN operations (INNER, LEFT, RIGHT, FULL OUTER)",
+        "Aggregate functions (COUNT, SUM, AVG, MIN, MAX)",
+        "GROUP BY and HAVING clauses for data aggregation"
+      ],
+      "practicalExercises": [
+        "Create and populate blog database tables",
+        "Write complex queries with multiple JOINs",
+        "Generate reports using aggregate functions"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Advanced Querying & Database Management",
+      "duration": 1,
+      "summary": "Learn advanced SQL techniques, performance optimization, and database administration basics.",
+      "knowledgeAcquired": [
+        "Subqueries and correlated subqueries",
+        "Views and stored procedures (basics)",
+        "Indexes and query optimization principles",
+        "Transactions and ACID properties",
+        "Database backup and recovery basics",
+        "SQL injection prevention and security"
+      ],
+      "practicalExercises": [
+        "Implement a complete blog database with users, posts, comments, tags",
+        "Optimize queries using indexes and EXPLAIN plans",
+        "Create views for common query patterns"
+      ]
+    }
+  ],
+  "prerequisites": ["Algorithmics & Data Structures (Foundations)", "Math Through Code"],
+  "assessmentMethod": "Design and implement a complete blog relational database with users, posts, comments, and tags",
+  "resources": [
+    "Database System Concepts by Silberschatz",
+    "SQL Tutorial on W3Schools",
+    "PostgreSQL or MySQL documentation"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "nodeId": "s1-m3",
+  "courseName": "Programming in C (Part 1: Basics)",
+  "totalDuration": 3,
+  "overview": "Learn systems programming through C language, understanding memory management, compilation, and low-level programming concepts.",
+  "learningObjectives": [
+    "Write efficient C programs with proper memory management",
+    "Understand compilation process and debugging techniques",
+    "Master pointers, arrays, and function implementation",
+    "Develop problem-solving skills through structured programming"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "C Syntax, Variables & Control Flow",
+      "duration": 1,
+      "summary": "Master basic C language syntax, data types, and program structure.",
+      "knowledgeAcquired": [
+        "C program structure (headers, main function, libraries)",
+        "Primitive data types (int, char, float, double)",
+        "Variable declaration and initialization",
+        "Control structures (if/else, switch, loops)",
+        "Input/output with scanf() and printf()"
+      ],
+      "practicalExercises": [
+        "Write a calculator program with menu system",
+        "Create number guessing game with input validation",
+        "Build simple text-based menu navigation"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Functions, Arrays & String Manipulation",
+      "duration": 1,
+      "summary": "Learn to organize code with functions and handle arrays and strings effectively.",
+      "knowledgeAcquired": [
+        "Function definition, declaration, and calls",
+        "Parameter passing (by value)",
+        "Array declaration, initialization, and indexing",
+        "String handling and library functions (strlen, strcpy, strcmp)",
+        "Multi-dimensional arrays"
+      ],
+      "practicalExercises": [
+        "Create a library of mathematical functions",
+        "Build a simple text adventure with string parsing",
+        "Implement basic sorting algorithms on arrays"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Pointers, Memory & File I/O",
+      "duration": 1,
+      "summary": "Understand memory management and file operations - the power of C programming.",
+      "knowledgeAcquired": [
+        "Pointer declaration, dereferencing, and arithmetic",
+        "Dynamic memory allocation (malloc, free)",
+        "Relationship between arrays and pointers",
+        "File operations (fopen, fread, fwrite, fclose)",
+        "Command line arguments (argc, argv)"
+      ],
+      "practicalExercises": [
+        "Create a dynamic array implementation",
+        "Build a simple file-based database",
+        "Write a program that processes command line options"
+      ]
+    }
+  ],
+  "prerequisites": ["Linux Shell Basics", "Basic Algorithmic Thinking"],
+  "assessmentMethod": "Text-based adventure game with inventory management and file persistence",
+  "resources": [
+    "The C Programming Language by K&R",
+    "C compiler documentation (GCC)",
+    "Debugging tools tutorial (GDB)"
+  ]
+}

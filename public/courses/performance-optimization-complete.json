@@ -1,0 +1,248 @@
+{
+  "moduleId": "s4-m4",
+  "moduleName": "Performance Optimization & Profiling",
+  "totalHours": 60,
+  "overview": "Master performance optimization techniques and profiling tools to build fast, efficient applications. Learn to identify bottlenecks, optimize CPU and memory usage, improve I/O performance, and apply advanced optimization strategies for production systems.",
+  "courses": [
+    {
+      "courseId": "4-001",
+      "courseNumber": 1,
+      "title": "Performance Analysis Fundamentals",
+      "duration": 3,
+      "description": "Understand performance analysis principles and methodologies",
+      "steps": [
+        {"stepNumber": 1, "title": "Performance Metrics and Measurement", "duration": 1, "summary": "Define and measure key performance metrics", "knowledgeAcquired": ["Latency vs throughput vs bandwidth", "Response time and percentiles", "CPU utilization and load", "Memory usage patterns", "Performance baseline establishment"]},
+        {"stepNumber": 2, "title": "Performance Testing Methodologies", "duration": 1, "summary": "Apply systematic performance testing approaches", "knowledgeAcquired": ["Load testing vs stress testing", "Performance test design", "Realistic workload simulation", "Performance test environments", "Bottleneck identification strategies"]},
+        {"stepNumber": 3, "title": "Performance Monitoring and Observability", "duration": 1, "summary": "Monitor performance in production systems", "knowledgeAcquired": ["Real-time performance monitoring", "Performance alerting strategies", "Performance dashboard design", "Historical performance analysis", "Performance regression detection"]}
+      ]
+    },
+    {
+      "courseId": "4-002",
+      "courseNumber": 2,
+      "title": "CPU Performance Optimization",
+      "duration": 3,
+      "description": "Optimize CPU usage and computational performance",
+      "steps": [
+        {"stepNumber": 1, "title": "CPU Profiling and Analysis", "duration": 1, "summary": "Profile and analyze CPU performance", "knowledgeAcquired": ["CPU profiling tools and techniques", "Call graph analysis", "Hot path identification", "Instruction-level profiling", "CPU cache behavior analysis"]},
+        {"stepNumber": 2, "title": "Algorithm and Data Structure Optimization", "duration": 1, "summary": "Optimize algorithms and data structures", "knowledgeAcquired": ["Time complexity optimization", "Space complexity trade-offs", "Cache-friendly data structures", "Algorithm selection strategies", "Micro-optimization techniques"]},
+        {"stepNumber": 3, "title": "Parallel and Concurrent Optimization", "duration": 1, "summary": "Optimize parallel and concurrent code", "knowledgeAcquired": ["Multi-threading optimization", "Lock contention reduction", "Concurrent data structure design", "NUMA-aware programming", "Thread pool optimization"]}
+      ]
+    },
+    {
+      "courseId": "4-003",
+      "courseNumber": 3,
+      "title": "Memory Performance Optimization",
+      "duration": 3,
+      "description": "Optimize memory usage and eliminate memory-related bottlenecks",
+      "steps": [
+        {"stepNumber": 1, "title": "Memory Profiling and Analysis", "duration": 1, "summary": "Profile memory usage and identify issues", "knowledgeAcquired": ["Memory profiling tools", "Heap analysis techniques", "Memory leak detection", "Allocation pattern analysis", "Memory fragmentation identification"]},
+        {"stepNumber": 2, "title": "Memory Access Pattern Optimization", "duration": 1, "summary": "Optimize memory access patterns", "knowledgeAcquired": ["Cache locality optimization", "Memory prefetching techniques", "Data structure layout optimization", "Cache line optimization", "Memory access reduction strategies"]},
+        {"stepNumber": 3, "title": "Garbage Collection Optimization", "duration": 1, "summary": "Optimize garbage collection and memory management", "knowledgeAcquired": ["GC tuning strategies", "Memory pool optimization", "Object lifecycle management", "Weak reference patterns", "Memory mapping optimization"]}
+      ]
+    },
+    {
+      "courseId": "4-004",
+      "courseNumber": 4,
+      "title": "I/O Performance Optimization",
+      "duration": 3,
+      "description": "Optimize I/O operations and eliminate I/O bottlenecks",
+      "steps": [
+        {"stepNumber": 1, "title": "Disk I/O Optimization", "duration": 1, "summary": "Optimize disk I/O operations", "knowledgeAcquired": ["Disk I/O profiling", "Sequential vs random access optimization", "I/O queue depth optimization", "Filesystem optimization", "SSD vs HDD optimization strategies"]},
+        {"stepNumber": 2, "title": "Network I/O Optimization", "duration": 1, "summary": "Optimize network I/O performance", "knowledgeAcquired": ["Network latency optimization", "Bandwidth utilization optimization", "Connection pooling", "Protocol optimization", "Network buffer tuning"]},
+        {"stepNumber": 3, "title": "Asynchronous I/O Patterns", "duration": 1, "summary": "Implement efficient asynchronous I/O", "knowledgeAcquired": ["Non-blocking I/O patterns", "Event-driven I/O optimization", "I/O multiplexing techniques", "Async/await optimization", "Reactive programming patterns"]}
+      ]
+    },
+    {
+      "courseId": "4-005",
+      "courseNumber": 5,
+      "title": "Database Performance Optimization",
+      "duration": 3,
+      "description": "Optimize database queries and database interactions",
+      "steps": [
+        {"stepNumber": 1, "title": "Query Performance Optimization", "duration": 1, "summary": "Optimize database query performance", "knowledgeAcquired": ["Query execution plan analysis", "Index design and optimization", "Query rewriting techniques", "Join optimization strategies", "Subquery optimization"]},
+        {"stepNumber": 2, "title": "Database Connection Optimization", "duration": 1, "summary": "Optimize database connections and transactions", "knowledgeAcquired": ["Connection pooling optimization", "Transaction optimization", "Batch operation optimization", "Statement caching", "Database driver tuning"]},
+        {"stepNumber": 3, "title": "Database Schema Optimization", "duration": 1, "summary": "Optimize database schema for performance", "knowledgeAcquired": ["Normalization vs denormalization", "Partitioning strategies", "Archive data management", "Read replica optimization", "Caching layer integration"]}
+      ]
+    },
+    {
+      "courseId": "4-006",
+      "courseNumber": 6,
+      "title": "Web Application Performance",
+      "duration": 3,
+      "description": "Optimize web application performance end-to-end",
+      "steps": [
+        {"stepNumber": 1, "title": "Frontend Performance Optimization", "duration": 1, "summary": "Optimize client-side performance", "knowledgeAcquired": ["JavaScript optimization techniques", "CSS performance optimization", "DOM manipulation optimization", "Rendering performance", "Bundle size optimization"]},
+        {"stepNumber": 2, "title": "Network Performance Optimization", "duration": 1, "summary": "Optimize network performance for web apps", "knowledgeAcquired": ["HTTP/2 and HTTP/3 optimization", "CDN optimization strategies", "Compression techniques", "Caching strategies", "Resource loading optimization"]},
+        {"stepNumber": 3, "title": "Server-Side Performance", "duration": 1, "summary": "Optimize server-side web performance", "knowledgeAcquired": ["Server-side rendering optimization", "API response optimization", "Session management optimization", "Template engine optimization", "Middleware performance"]}
+      ]
+    },
+    {
+      "courseId": "4-007",
+      "courseNumber": 7,
+      "title": "Caching Strategies and Implementation",
+      "duration": 3,
+      "description": "Implement effective caching strategies for performance",
+      "steps": [
+        {"stepNumber": 1, "title": "Caching Fundamentals", "duration": 1, "summary": "Understand caching principles and patterns", "knowledgeAcquired": ["Cache types and levels", "Cache hit ratio optimization", "Cache invalidation strategies", "Cache coherence patterns", "Cache warming techniques"]},
+        {"stepNumber": 2, "title": "Application-Level Caching", "duration": 1, "summary": "Implement application-level caching", "knowledgeAcquired": ["In-memory caching", "Result caching patterns", "Object caching strategies", "Cache-aside vs write-through", "Distributed caching"]},
+        {"stepNumber": 3, "title": "System-Level Caching", "duration": 1, "summary": "Optimize system-level caching", "knowledgeAcquired": ["Operating system cache tuning", "Database query caching", "Web proxy caching", "Browser caching optimization", "CDN caching strategies"]}
+      ]
+    },
+    {
+      "courseId": "4-008",
+      "courseNumber": 8,
+      "title": "Load Balancing and Scaling",
+      "duration": 3,
+      "description": "Implement load balancing and scaling for performance",
+      "steps": [
+        {"stepNumber": 1, "title": "Load Balancing Strategies", "duration": 1, "summary": "Implement effective load balancing", "knowledgeAcquired": ["Load balancing algorithms", "Health check optimization", "Session affinity management", "Geographic load balancing", "Application-layer load balancing"]},
+        {"stepNumber": 2, "title": "Horizontal Scaling Patterns", "duration": 1, "summary": "Scale applications horizontally", "knowledgeAcquired": ["Stateless application design", "Database sharding for scale", "Microservices scaling patterns", "Container scaling strategies", "Serverless scaling optimization"]},
+        {"stepNumber": 3, "title": "Auto-Scaling Implementation", "duration": 1, "summary": "Implement intelligent auto-scaling", "knowledgeAcquired": ["Predictive scaling algorithms", "Metric-based scaling", "Schedule-based scaling", "Scaling policy optimization", "Cost-aware scaling"]}
+      ]
+    },
+    {
+      "courseId": "4-009",
+      "courseNumber": 9,
+      "title": "Profiling Tools and Techniques",
+      "duration": 3,
+      "description": "Master profiling tools for performance analysis",
+      "steps": [
+        {"stepNumber": 1, "title": "CPU Profiling Tools", "duration": 1, "summary": "Use CPU profiling tools effectively", "knowledgeAcquired": ["perf and Linux profiling tools", "Java profilers (JProfiler, YourKit)", ".NET profiling tools", "Python profiling tools", "Sampling vs instrumentation profiling"]},
+        {"stepNumber": 2, "title": "Memory Profiling Tools", "duration": 1, "summary": "Use memory profiling tools", "knowledgeAcquired": ["Valgrind and memory debugging", "Heap analyzers", "Memory leak detection tools", "Allocation profiling", "Memory usage visualization"]},
+        {"stepNumber": 3, "title": "Application Performance Monitoring Tools", "duration": 1, "summary": "Use APM tools for continuous profiling", "knowledgeAcquired": ["Production profiling strategies", "Continuous profiling implementation", "Profile data analysis", "Performance regression detection", "Profile-guided optimization"]}
+      ]
+    },
+    {
+      "courseId": "4-010",
+      "courseNumber": 10,
+      "title": "JVM Performance Optimization",
+      "duration": 3,
+      "description": "Optimize Java Virtual Machine performance",
+      "steps": [
+        {"stepNumber": 1, "title": "JVM Tuning Fundamentals", "duration": 1, "summary": "Tune JVM for optimal performance", "knowledgeAcquired": ["Heap sizing strategies", "GC algorithm selection", "JIT compiler optimization", "Method area tuning", "Thread stack optimization"]},
+        {"stepNumber": 2, "title": "Garbage Collection Optimization", "duration": 1, "summary": "Optimize garbage collection performance", "knowledgeAcquired": ["G1, ZGC, and Shenandoah tuning", "GC pause time optimization", "Throughput vs latency trade-offs", "GC log analysis", "Memory allocation optimization"]},
+        {"stepNumber": 3, "title": "Java Application Optimization", "duration": 1, "summary": "Optimize Java application performance", "knowledgeAcquired": ["Object allocation reduction", "String optimization techniques", "Collection framework optimization", "Lambda and stream optimization", "Reflection performance optimization"]}
+      ]
+    },
+    {
+      "courseId": "4-011",
+      "courseNumber": 11,
+      "title": "Container Performance Optimization",
+      "duration": 3,
+      "description": "Optimize containerized application performance",
+      "steps": [
+        {"stepNumber": 1, "title": "Container Resource Optimization", "duration": 1, "summary": "Optimize container resource usage", "knowledgeAcquired": ["CPU and memory limits", "Container rightsizing", "Resource sharing optimization", "Container startup optimization", "Multi-stage build optimization"]},
+        {"stepNumber": 2, "title": "Kubernetes Performance Optimization", "duration": 1, "summary": "Optimize Kubernetes workload performance", "knowledgeAcquired": ["Pod resource management", "Node affinity optimization", "HPA and VPA optimization", "Network policy optimization", "Storage performance optimization"]},
+        {"stepNumber": 3, "title": "Container Monitoring and Profiling", "duration": 1, "summary": "Monitor and profile containerized applications", "knowledgeAcquired": ["Container metrics collection", "Application profiling in containers", "Container performance dashboards", "Resource utilization optimization", "Container performance troubleshooting"]}
+      ]
+    },
+    {
+      "courseId": "4-012",
+      "courseNumber": 12,
+      "title": "Microservices Performance Optimization",
+      "duration": 3,
+      "description": "Optimize performance in microservices architectures",
+      "steps": [
+        {"stepNumber": 1, "title": "Service Communication Optimization", "duration": 1, "summary": "Optimize inter-service communication", "knowledgeAcquired": ["Protocol selection optimization", "Service mesh performance", "API gateway optimization", "Circuit breaker optimization", "Bulkhead pattern implementation"]},
+        {"stepNumber": 2, "title": "Distributed System Performance", "duration": 1, "summary": "Optimize distributed system performance", "knowledgeAcquired": ["Latency optimization strategies", "Distributed caching", "Event-driven optimization", "Saga pattern optimization", "Distributed transaction optimization"]},
+        {"stepNumber": 3, "title": "Service Granularity Optimization", "duration": 1, "summary": "Optimize service boundaries and granularity", "knowledgeAcquired": ["Service decomposition strategies", "Data denormalization for performance", "Aggregation service patterns", "Service composition optimization", "Performance-driven service design"]}
+      ]
+    },
+    {
+      "courseId": "4-013",
+      "courseNumber": 13,
+      "title": "Frontend Performance Optimization",
+      "duration": 3,
+      "description": "Optimize frontend application performance",
+      "steps": [
+        {"stepNumber": 1, "title": "JavaScript Performance Optimization", "duration": 1, "summary": "Optimize JavaScript execution performance", "knowledgeAcquired": ["V8 engine optimization", "Event loop optimization", "Memory management in JavaScript", "Async operation optimization", "Web Worker utilization"]},
+        {"stepNumber": 2, "title": "Rendering Performance Optimization", "duration": 1, "summary": "Optimize browser rendering performance", "knowledgeAcquired": ["Critical rendering path optimization", "Layout and paint optimization", "CSS optimization techniques", "Image optimization strategies", "Font loading optimization"]},
+        {"stepNumber": 3, "title": "Modern Frontend Optimization", "duration": 1, "summary": "Optimize modern frontend frameworks", "knowledgeAcquired": ["React performance optimization", "Vue.js performance patterns", "Bundle splitting strategies", "Code splitting and lazy loading", "Progressive Web App optimization"]}
+      ]
+    },
+    {
+      "courseId": "4-014",
+      "courseNumber": 14,
+      "title": "Mobile Application Performance",
+      "duration": 3,
+      "description": "Optimize mobile application performance",
+      "steps": [
+        {"stepNumber": 1, "title": "Mobile Performance Fundamentals", "duration": 1, "summary": "Understand mobile performance constraints", "knowledgeAcquired": ["Mobile CPU and memory constraints", "Battery usage optimization", "Network condition optimization", "Device fragmentation considerations", "Mobile-specific profiling"]},
+        {"stepNumber": 2, "title": "Native Mobile Optimization", "duration": 1, "summary": "Optimize native mobile applications", "knowledgeAcquired": ["iOS performance optimization", "Android performance optimization", "Memory management on mobile", "Background processing optimization", "Native UI optimization"]},
+        {"stepNumber": 3, "title": "Cross-Platform Mobile Optimization", "duration": 1, "summary": "Optimize cross-platform mobile apps", "knowledgeAcquired": ["React Native optimization", "Flutter performance optimization", "Hybrid app optimization", "Bridge optimization", "Platform-specific optimization"]}
+      ]
+    },
+    {
+      "courseId": "4-015",
+      "courseNumber": 15,
+      "title": "Cloud Performance Optimization",
+      "duration": 3,
+      "description": "Optimize performance in cloud environments",
+      "steps": [
+        {"stepNumber": 1, "title": "Cloud Resource Optimization", "duration": 1, "summary": "Optimize cloud resource usage", "knowledgeAcquired": ["Instance type selection", "Auto-scaling optimization", "Reserved vs spot instance strategies", "Multi-region optimization", "Cloud storage optimization"]},
+        {"stepNumber": 2, "title": "Serverless Performance Optimization", "duration": 1, "summary": "Optimize serverless function performance", "knowledgeAcquired": ["Cold start optimization", "Function memory optimization", "Concurrent execution optimization", "Event source optimization", "Serverless monitoring and optimization"]},
+        {"stepNumber": 3, "title": "Cloud-Native Performance Patterns", "duration": 1, "summary": "Apply cloud-native performance patterns", "knowledgeAcquired": ["Distributed caching in cloud", "CDN optimization strategies", "Cloud database optimization", "Message queue optimization", "Cloud monitoring integration"]}
+      ]
+    },
+    {
+      "courseId": "4-016",
+      "courseNumber": 16,
+      "title": "Performance Testing and Benchmarking",
+      "duration": 3,
+      "description": "Implement comprehensive performance testing strategies",
+      "steps": [
+        {"stepNumber": 1, "title": "Performance Test Design", "duration": 1, "summary": "Design effective performance tests", "knowledgeAcquired": ["Load model design", "Performance test scenarios", "Realistic data generation", "Test environment setup", "Performance test automation"]},
+        {"stepNumber": 2, "title": "Benchmarking and Comparison", "duration": 1, "summary": "Benchmark and compare performance", "knowledgeAcquired": ["Micro-benchmarking techniques", "System-level benchmarking", "A/B testing for performance", "Performance regression testing", "Competitive performance analysis"]},
+        {"stepNumber": 3, "title": "Performance Test Analysis", "duration": 1, "summary": "Analyze performance test results", "knowledgeAcquired": ["Statistical analysis of performance data", "Performance trend analysis", "Bottleneck identification", "Performance improvement recommendations", "Performance test reporting"]}
+      ]
+    },
+    {
+      "courseId": "4-017",
+      "courseNumber": 17,
+      "title": "Advanced Optimization Techniques",
+      "duration": 3,
+      "description": "Apply advanced performance optimization techniques",
+      "steps": [
+        {"stepNumber": 1, "title": "Compiler and Runtime Optimization", "duration": 1, "summary": "Leverage compiler and runtime optimizations", "knowledgeAcquired": ["Compiler optimization flags", "Profile-guided optimization", "Link-time optimization", "Runtime optimization techniques", "JIT compilation optimization"]},
+        {"stepNumber": 2, "title": "Hardware-Specific Optimization", "duration": 1, "summary": "Optimize for specific hardware", "knowledgeAcquired": ["CPU architecture optimization", "SIMD instruction utilization", "GPU acceleration techniques", "NUMA optimization", "Hardware-specific profiling"]},
+        {"stepNumber": 3, "title": "Algorithmic Optimization", "duration": 1, "summary": "Apply advanced algorithmic optimizations", "knowledgeAcquired": ["Approximation algorithms", "Probabilistic optimization", "Heuristic optimization techniques", "Machine learning for optimization", "Dynamic optimization strategies"]}
+      ]
+    },
+    {
+      "courseId": "4-018",
+      "courseNumber": 18,
+      "title": "Performance Culture and Practices",
+      "duration": 3,
+      "description": "Build performance-focused culture and practices",
+      "steps": [
+        {"stepNumber": 1, "title": "Performance-Driven Development", "duration": 1, "summary": "Integrate performance into development practices", "knowledgeAcquired": ["Performance budgets", "Performance-driven design", "Performance code reviews", "Performance-first architecture", "Performance testing in CI/CD"]},
+        {"stepNumber": 2, "title": "Team Performance Practices", "duration": 1, "summary": "Establish team performance practices", "knowledgeAcquired": ["Performance training programs", "Performance tooling standardization", "Performance knowledge sharing", "Performance incident response", "Performance improvement processes"]},
+        {"stepNumber": 3, "title": "Organizational Performance Strategy", "duration": 1, "summary": "Drive organizational performance strategy", "knowledgeAcquired": ["Performance governance", "Performance metrics and KPIs", "Performance investment decisions", "Cross-team performance collaboration", "Performance culture evangelism"]}
+      ]
+    },
+    {
+      "courseId": "4-019",
+      "courseNumber": 19,
+      "title": "Real-World Performance Case Studies",
+      "duration": 3,
+      "description": "Analyze real-world performance optimization case studies",
+      "steps": [
+        {"stepNumber": 1, "title": "Large-Scale System Optimization", "duration": 1, "summary": "Study large-scale system performance optimizations", "knowledgeAcquired": ["Facebook, Google, Netflix case studies", "Scaling challenges and solutions", "Performance at internet scale", "Infrastructure optimization lessons", "Technology choice impact on performance"]},
+        {"stepNumber": 2, "title": "Performance Crisis Response", "duration": 1, "summary": "Learn from performance crisis scenarios", "knowledgeAcquired": ["Performance incident analysis", "Emergency optimization techniques", "Crisis communication strategies", "Rapid troubleshooting methods", "Post-incident optimization"]},
+        {"stepNumber": 3, "title": "Industry-Specific Optimization", "duration": 1, "summary": "Study domain-specific performance optimizations", "knowledgeAcquired": ["E-commerce performance optimization", "Financial systems performance", "Gaming performance optimization", "Real-time systems optimization", "IoT performance considerations"]}
+      ]
+    },
+    {
+      "courseId": "4-020",
+      "courseNumber": 20,
+      "title": "Performance Optimization Capstone",
+      "duration": 3,
+      "description": "Apply comprehensive performance optimization to a complex system",
+      "steps": [
+        {"stepNumber": 1, "title": "Performance Analysis and Planning", "duration": 1, "summary": "Analyze system performance and plan optimizations", "knowledgeAcquired": ["Comprehensive performance audit", "Optimization priority matrix", "Performance improvement roadmap", "Resource allocation planning", "Success metrics definition"]},
+        {"stepNumber": 2, "title": "Implementation and Measurement", "duration": 1, "summary": "Implement optimizations and measure results", "knowledgeAcquired": ["Multi-tier optimization implementation", "Before/after performance measurement", "Optimization impact analysis", "Regression prevention strategies", "Performance monitoring setup"]},
+        {"stepNumber": 3, "title": "Documentation and Knowledge Transfer", "duration": 1, "summary": "Document optimizations and transfer knowledge", "knowledgeAcquired": ["Optimization documentation", "Performance playbook creation", "Knowledge transfer planning", "Continuous improvement strategy", "Performance governance implementation"]}
+      ]
+    }
+  ]
+}

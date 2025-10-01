@@ -1,0 +1,405 @@
+{
+  "moduleId": "s3-m2",
+  "moduleName": "Advanced Backend & API Design",
+  "totalHours": 100,
+  "overview": "Master advanced backend development and API design for scalable, production-ready systems. Learn RESTful architecture, GraphQL, microservices, authentication, caching, rate limiting, and performance optimization. Build robust APIs that handle thousands of concurrent users.",
+  "courses": [
+    {
+      "courseId": "2-001",
+      "courseNumber": 1,
+      "title": "Advanced REST API Design Principles",
+      "duration": 3,
+      "description": "Master REST architectural constraints and advanced API design patterns",
+      "steps": [
+        {"stepNumber": 1, "title": "REST Architectural Constraints", "duration": 1, "summary": "Understand true RESTful design principles", "knowledgeAcquired": ["Stateless communication principles", "Uniform interface constraints", "Cacheable response design", "Layered system architecture", "Code-on-demand optional constraint"]},
+        {"stepNumber": 2, "title": "Resource Modeling and URI Design", "duration": 1, "summary": "Design intuitive and consistent resource structures", "knowledgeAcquired": ["Resource identification strategies", "Hierarchical URI design patterns", "Collection vs singular resource naming", "Nested resource relationships", "URI versioning strategies"]},
+        {"stepNumber": 3, "title": "HTTP Methods and Status Codes", "duration": 1, "summary": "Properly use HTTP semantics", "knowledgeAcquired": ["Idempotent vs non-idempotent methods", "Safe method properties", "Appropriate status code selection", "Custom status code considerations", "Method override patterns"]}
+      ]
+    },
+    {
+      "courseId": "2-002",
+      "courseNumber": 2,
+      "title": "API Versioning and Evolution Strategies",
+      "duration": 3,
+      "description": "Manage API evolution while maintaining backward compatibility",
+      "steps": [
+        {"stepNumber": 1, "title": "Versioning Strategies", "duration": 1, "summary": "Choose appropriate API versioning approaches", "knowledgeAcquired": ["URL path versioning", "Header-based versioning", "Content negotiation versioning", "Semantic versioning for APIs", "Deprecation timeline strategies"]},
+        {"stepNumber": 2, "title": "Backward Compatibility", "duration": 1, "summary": "Maintain compatibility across API versions", "knowledgeAcquired": ["Additive vs breaking changes", "Field deprecation strategies", "Default value handling", "Client adaptation patterns", "Migration path design"]},
+        {"stepNumber": 3, "title": "API Evolution Best Practices", "duration": 1, "summary": "Evolve APIs sustainably", "knowledgeAcquired": ["Change management processes", "Client communication strategies", "Sunset policy implementation", "Feature flag integration", "A/B testing for API changes"]}
+      ]
+    },
+    {
+      "courseId": "2-003",
+      "courseNumber": 3,
+      "title": "GraphQL Fundamentals and Schema Design",
+      "duration": 3,
+      "description": "Build flexible APIs with GraphQL query language",
+      "steps": [
+        {"stepNumber": 1, "title": "GraphQL Core Concepts", "duration": 1, "summary": "Understand GraphQL fundamentals", "knowledgeAcquired": ["Query, mutation, and subscription types", "Schema definition language", "Type system and scalars", "Resolver function patterns", "Introspection capabilities"]},
+        {"stepNumber": 2, "title": "Schema Design Patterns", "duration": 1, "summary": "Design effective GraphQL schemas", "knowledgeAcquired": ["Schema-first vs code-first design", "Type relationships and connections", "Input type design", "Interface and union types", "Schema stitching concepts"]},
+        {"stepNumber": 3, "title": "Query Optimization", "duration": 1, "summary": "Optimize GraphQL query performance", "knowledgeAcquired": ["N+1 query problem solutions", "DataLoader pattern implementation", "Query depth limiting", "Query complexity analysis", "Caching strategies for GraphQL"]}
+      ]
+    },
+    {
+      "courseId": "2-004",
+      "courseNumber": 4,
+      "title": "Authentication and Authorization Systems",
+      "duration": 3,
+      "description": "Implement secure authentication and fine-grained authorization",
+      "steps": [
+        {"stepNumber": 1, "title": "Authentication Mechanisms", "duration": 1, "summary": "Implement secure user authentication", "knowledgeAcquired": ["Session-based authentication", "Token-based authentication", "JWT structure and validation", "Multi-factor authentication", "Social login integration"]},
+        {"stepNumber": 2, "title": "Authorization Patterns", "duration": 1, "summary": "Control access to resources", "knowledgeAcquired": ["Role-based access control (RBAC)", "Attribute-based access control (ABAC)", "Permission inheritance", "Resource-level permissions", "Dynamic authorization rules"]},
+        {"stepNumber": 3, "title": "Security Token Management", "duration": 1, "summary": "Manage tokens securely", "knowledgeAcquired": ["Token refresh strategies", "Token revocation mechanisms", "Secure token storage", "Token scope management", "Cross-domain authentication"]}
+      ]
+    },
+    {
+      "courseId": "2-005",
+      "courseNumber": 5,
+      "title": "Rate Limiting and Throttling",
+      "duration": 3,
+      "description": "Protect APIs from abuse and ensure fair usage",
+      "steps": [
+        {"stepNumber": 1, "title": "Rate Limiting Algorithms", "duration": 1, "summary": "Implement effective rate limiting", "knowledgeAcquired": ["Token bucket algorithm", "Leaky bucket algorithm", "Fixed window counters", "Sliding window log", "Sliding window counters"]},
+        {"stepNumber": 2, "title": "Distributed Rate Limiting", "duration": 1, "summary": "Scale rate limiting across multiple servers", "knowledgeAcquired": ["Redis-based rate limiting", "Database-backed counters", "Consistent hashing for distribution", "Rate limit synchronization", "Eventual consistency considerations"]},
+        {"stepNumber": 3, "title": "Advanced Throttling Strategies", "duration": 1, "summary": "Implement sophisticated throttling", "knowledgeAcquired": ["User-based vs IP-based limiting", "API key quota management", "Dynamic rate adjustment", "Circuit breaker patterns", "Graceful degradation strategies"]}
+      ]
+    },
+    {
+      "courseId": "2-006",
+      "courseNumber": 6,
+      "title": "Caching Strategies and Implementation",
+      "duration": 3,
+      "description": "Optimize performance with intelligent caching",
+      "steps": [
+        {"stepNumber": 1, "title": "Cache Types and Patterns", "duration": 1, "summary": "Understand different caching approaches", "knowledgeAcquired": ["In-memory vs persistent caching", "Cache-aside pattern", "Write-through and write-behind", "Cache invalidation strategies", "Multi-level caching"]},
+        {"stepNumber": 2, "title": "HTTP Caching", "duration": 1, "summary": "Leverage HTTP caching mechanisms", "knowledgeAcquired": ["Cache-Control headers", "ETag and Last-Modified", "Conditional requests", "Proxy caching behavior", "CDN integration strategies"]},
+        {"stepNumber": 3, "title": "Distributed Caching", "duration": 1, "summary": "Implement scalable caching solutions", "knowledgeAcquired": ["Redis clustering and sharding", "Memcached distribution", "Cache coherence strategies", "Cache warming techniques", "Performance monitoring"]}
+      ]
+    },
+    {
+      "courseId": "2-007",
+      "courseNumber": 7,
+      "title": "Database Integration and ORM Patterns",
+      "duration": 3,
+      "description": "Efficiently integrate databases with backend services",
+      "steps": [
+        {"stepNumber": 1, "title": "ORM vs Query Builder Patterns", "duration": 1, "summary": "Choose appropriate data access patterns", "knowledgeAcquired": ["ORM benefits and limitations", "Active Record vs Data Mapper", "Query builder advantages", "Raw SQL integration", "Performance trade-offs"]},
+        {"stepNumber": 2, "title": "Database Connection Management", "duration": 1, "summary": "Optimize database connections", "knowledgeAcquired": ["Connection pooling strategies", "Connection lifecycle management", "Read/write split configuration", "Database proxy integration", "Connection health monitoring"]},
+        {"stepNumber": 3, "title": "Transaction Management", "duration": 1, "summary": "Handle complex database transactions", "knowledgeAcquired": ["ACID property implementation", "Transaction isolation levels", "Distributed transaction patterns", "Saga pattern for microservices", "Optimistic vs pessimistic locking"]}
+      ]
+    },
+    {
+      "courseId": "2-008",
+      "courseNumber": 8,
+      "title": "API Testing and Documentation",
+      "duration": 3,
+      "description": "Ensure API reliability through comprehensive testing",
+      "steps": [
+        {"stepNumber": 1, "title": "API Testing Strategies", "duration": 1, "summary": "Test APIs thoroughly", "knowledgeAcquired": ["Unit testing for API endpoints", "Integration testing approaches", "Contract testing principles", "Load testing methodologies", "Security testing techniques"]},
+        {"stepNumber": 2, "title": "Documentation Automation", "duration": 1, "summary": "Generate and maintain API documentation", "knowledgeAcquired": ["OpenAPI specification", "Documentation generation tools", "Interactive API documentation", "Code example generation", "Documentation versioning"]},
+        {"stepNumber": 3, "title": "API Monitoring and Analytics", "duration": 1, "summary": "Monitor API performance and usage", "knowledgeAcquired": ["Response time monitoring", "Error rate tracking", "Usage analytics", "SLA monitoring", "Alert configuration"]}
+      ]
+    },
+    {
+      "courseId": "2-009",
+      "courseNumber": 9,
+      "title": "Microservices Architecture Patterns",
+      "duration": 3,
+      "description": "Design and implement microservices-based systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Service Decomposition", "duration": 1, "summary": "Break monoliths into microservices", "knowledgeAcquired": ["Domain-driven service boundaries", "Service size considerations", "Data ownership patterns", "Service interface design", "Migration strategies"]},
+        {"stepNumber": 2, "title": "Inter-Service Communication", "duration": 1, "summary": "Enable service-to-service communication", "knowledgeAcquired": ["Synchronous vs asynchronous communication", "Service mesh architecture", "API gateway patterns", "Circuit breaker implementation", "Retry and timeout strategies"]},
+        {"stepNumber": 3, "title": "Data Management in Microservices", "duration": 1, "summary": "Handle data consistency across services", "knowledgeAcquired": ["Database per service pattern", "Event sourcing implementation", "CQRS pattern application", "Distributed transaction alternatives", "Data synchronization strategies"]}
+      ]
+    },
+    {
+      "courseId": "2-010",
+      "courseNumber": 10,
+      "title": "Event-Driven Architecture",
+      "duration": 3,
+      "description": "Build responsive systems with event-driven patterns",
+      "steps": [
+        {"stepNumber": 1, "title": "Event Design and Modeling", "duration": 1, "summary": "Design effective event structures", "knowledgeAcquired": ["Event schema design", "Event versioning strategies", "Event sourcing patterns", "Command vs event distinction", "Event granularity considerations"]},
+        {"stepNumber": 2, "title": "Message Broker Integration", "duration": 1, "summary": "Implement reliable message passing", "knowledgeAcquired": ["Message queue patterns", "Publish-subscribe mechanisms", "Message ordering guarantees", "Dead letter queue handling", "Message deduplication"]},
+        {"stepNumber": 3, "title": "Event Processing Patterns", "duration": 1, "summary": "Process events efficiently", "knowledgeAcquired": ["Event handler design", "Saga orchestration", "Event choreography", "Stream processing concepts", "Event replay mechanisms"]}
+      ]
+    },
+    {
+      "courseId": "2-011",
+      "courseNumber": 11,
+      "title": "API Gateway and Service Mesh",
+      "duration": 3,
+      "description": "Manage API traffic and service communication",
+      "steps": [
+        {"stepNumber": 1, "title": "API Gateway Patterns", "duration": 1, "summary": "Centralize API management", "knowledgeAcquired": ["Request routing strategies", "Protocol translation", "Authentication delegation", "Response transformation", "Backend aggregation"]},
+        {"stepNumber": 2, "title": "Service Mesh Architecture", "duration": 1, "summary": "Manage service-to-service communication", "knowledgeAcquired": ["Sidecar proxy patterns", "Traffic management", "Security policy enforcement", "Observability integration", "Service discovery"]},
+        {"stepNumber": 3, "title": "Load Balancing and Failover", "duration": 1, "summary": "Ensure high availability", "knowledgeAcquired": ["Load balancing algorithms", "Health check implementation", "Failover strategies", "Circuit breaker patterns", "Bulkhead isolation"]}
+      ]
+    },
+    {
+      "courseId": "2-012",
+      "courseNumber": 12,
+      "title": "Real-time Communication",
+      "duration": 3,
+      "description": "Implement real-time features with WebSockets and Server-Sent Events",
+      "steps": [
+        {"stepNumber": 1, "title": "WebSocket Implementation", "duration": 1, "summary": "Build bidirectional real-time communication", "knowledgeAcquired": ["WebSocket protocol understanding", "Connection lifecycle management", "Message framing and protocols", "Heartbeat and reconnection", "Scaling WebSocket connections"]},
+        {"stepNumber": 2, "title": "Server-Sent Events", "duration": 1, "summary": "Implement server-to-client streaming", "knowledgeAcquired": ["SSE protocol implementation", "Event stream formatting", "Connection management", "Fallback strategies", "Browser compatibility"]},
+        {"stepNumber": 3, "title": "Real-time Architecture Patterns", "duration": 1, "summary": "Design scalable real-time systems", "knowledgeAcquired": ["Pub/Sub architecture", "Message broadcasting", "Room-based communication", "Presence management", "Real-time data synchronization"]}
+      ]
+    },
+    {
+      "courseId": "2-013",
+      "courseNumber": 13,
+      "title": "File Upload and Media Handling",
+      "duration": 3,
+      "description": "Handle file uploads and media processing efficiently",
+      "steps": [
+        {"stepNumber": 1, "title": "File Upload Strategies", "duration": 1, "summary": "Implement robust file upload", "knowledgeAcquired": ["Multipart form data handling", "Chunked upload implementation", "Upload progress tracking", "File validation and sanitization", "Upload resumption strategies"]},
+        {"stepNumber": 2, "title": "Media Processing", "duration": 1, "summary": "Process and optimize media files", "knowledgeAcquired": ["Image resizing and optimization", "Video transcoding basics", "Thumbnail generation", "Format conversion", "Metadata extraction"]},
+        {"stepNumber": 3, "title": "Storage and CDN Integration", "duration": 1, "summary": "Store and serve media efficiently", "knowledgeAcquired": ["Cloud storage integration", "CDN configuration", "Signed URL generation", "Storage lifecycle management", "Bandwidth optimization"]}
+      ]
+    },
+    {
+      "courseId": "2-014",
+      "courseNumber": 14,
+      "title": "Search and Filtering Systems",
+      "duration": 3,
+      "description": "Implement advanced search and filtering capabilities",
+      "steps": [
+        {"stepNumber": 1, "title": "Full-Text Search", "duration": 1, "summary": "Implement search functionality", "knowledgeAcquired": ["Search index design", "Relevance scoring", "Fuzzy matching algorithms", "Search result ranking", "Auto-complete implementation"]},
+        {"stepNumber": 2, "title": "Advanced Filtering", "duration": 1, "summary": "Build complex filtering systems", "knowledgeAcquired": ["Dynamic query building", "Faceted search implementation", "Range and date filtering", "Geographic search", "Filter combination logic"]},
+        {"stepNumber": 3, "title": "Search Performance Optimization", "duration": 1, "summary": "Optimize search performance", "knowledgeAcquired": ["Index optimization strategies", "Search result caching", "Query optimization", "Pagination strategies", "Search analytics"]}
+      ]
+    },
+    {
+      "courseId": "2-015",
+      "courseNumber": 15,
+      "title": "Pagination and Data Streaming",
+      "duration": 3,
+      "description": "Handle large datasets efficiently",
+      "steps": [
+        {"stepNumber": 1, "title": "Pagination Strategies", "duration": 1, "summary": "Implement efficient pagination", "knowledgeAcquired": ["Offset-based pagination", "Cursor-based pagination", "Keyset pagination", "Infinite scroll implementation", "Pagination metadata"]},
+        {"stepNumber": 2, "title": "Data Streaming", "duration": 1, "summary": "Stream large datasets", "knowledgeAcquired": ["Streaming response implementation", "Chunked transfer encoding", "Backpressure handling", "Stream error recovery", "Memory-efficient processing"]},
+        {"stepNumber": 3, "title": "Large Dataset Optimization", "duration": 1, "summary": "Optimize for large data volumes", "knowledgeAcquired": ["Database query optimization", "Index strategy for pagination", "Caching paginated results", "Async processing patterns", "Resource usage monitoring"]}
+      ]
+    },
+    {
+      "courseId": "2-016",
+      "courseNumber": 16,
+      "title": "API Security Best Practices",
+      "duration": 3,
+      "description": "Secure APIs against common vulnerabilities",
+      "steps": [
+        {"stepNumber": 1, "title": "Input Validation and Sanitization", "duration": 1, "summary": "Prevent injection attacks", "knowledgeAcquired": ["SQL injection prevention", "NoSQL injection protection", "XSS prevention in APIs", "Input validation strategies", "Data sanitization techniques"]},
+        {"stepNumber": 2, "title": "HTTPS and Transport Security", "duration": 1, "summary": "Secure data in transit", "knowledgeAcquired": ["TLS configuration best practices", "Certificate management", "HSTS implementation", "Certificate pinning", "Security header configuration"]},
+        {"stepNumber": 3, "title": "API Attack Prevention", "duration": 1, "summary": "Defend against API-specific attacks", "knowledgeAcquired": ["CSRF protection for APIs", "Clickjacking prevention", "API enumeration protection", "Timing attack mitigation", "Information disclosure prevention"]}
+      ]
+    },
+    {
+      "courseId": "2-017",
+      "courseNumber": 17,
+      "title": "Logging and Monitoring",
+      "duration": 3,
+      "description": "Implement comprehensive observability",
+      "steps": [
+        {"stepNumber": 1, "title": "Structured Logging", "duration": 1, "summary": "Implement effective logging", "knowledgeAcquired": ["Structured logging formats", "Log level management", "Contextual logging", "Log aggregation strategies", "Sensitive data handling"]},
+        {"stepNumber": 2, "title": "Metrics and Alerting", "duration": 1, "summary": "Monitor system health", "knowledgeAcquired": ["Key performance indicators", "Custom metrics implementation", "Alerting strategies", "Dashboard design", "SLA monitoring"]},
+        {"stepNumber": 3, "title": "Distributed Tracing", "duration": 1, "summary": "Trace requests across services", "knowledgeAcquired": ["Trace context propagation", "Span creation and management", "Sampling strategies", "Performance bottleneck identification", "Trace analysis techniques"]}
+      ]
+    },
+    {
+      "courseId": "2-018",
+      "courseNumber": 18,
+      "title": "Performance Optimization",
+      "duration": 3,
+      "description": "Optimize backend performance for scale",
+      "steps": [
+        {"stepNumber": 1, "title": "Database Performance", "duration": 1, "summary": "Optimize database interactions", "knowledgeAcquired": ["Query optimization techniques", "Index strategy design", "Database connection optimization", "Query result caching", "Database profiling"]},
+        {"stepNumber": 2, "title": "Application Performance", "duration": 1, "summary": "Optimize application code", "knowledgeAcquired": ["Algorithmic optimization", "Memory usage optimization", "CPU profiling techniques", "Async processing patterns", "Resource pooling"]},
+        {"stepNumber": 3, "title": "Network Performance", "duration": 1, "summary": "Optimize network communications", "knowledgeAcquired": ["Response compression", "Keep-alive connections", "Connection multiplexing", "Protocol optimization", "Bandwidth management"]}
+      ]
+    },
+    {
+      "courseId": "2-019",
+      "courseNumber": 19,
+      "title": "Scalability Patterns",
+      "duration": 3,
+      "description": "Design systems that scale horizontally",
+      "steps": [
+        {"stepNumber": 1, "title": "Horizontal Scaling", "duration": 1, "summary": "Scale systems across multiple servers", "knowledgeAcquired": ["Stateless service design", "Load balancing strategies", "Service replication patterns", "Data partitioning", "Consistent hashing"]},
+        {"stepNumber": 2, "title": "Auto-scaling Implementation", "duration": 1, "summary": "Automatically scale based on demand", "knowledgeAcquired": ["Scaling metrics and triggers", "Auto-scaling policies", "Scale-up and scale-down strategies", "Resource prediction", "Cost optimization"]},
+        {"stepNumber": 3, "title": "Performance Under Load", "duration": 1, "summary": "Maintain performance at scale", "knowledgeAcquired": ["Load testing strategies", "Capacity planning", "Performance degradation patterns", "Graceful degradation", "Circuit breaker implementation"]}
+      ]
+    },
+    {
+      "courseId": "2-020",
+      "courseNumber": 20,
+      "title": "Configuration and Environment Management",
+      "duration": 3,
+      "description": "Manage application configuration across environments",
+      "steps": [
+        {"stepNumber": 1, "title": "Configuration Patterns", "duration": 1, "summary": "Design flexible configuration systems", "knowledgeAcquired": ["Configuration hierarchy", "Environment-specific config", "Configuration validation", "Secret management", "Runtime configuration updates"]},
+        {"stepNumber": 2, "title": "Environment Management", "duration": 1, "summary": "Manage multiple deployment environments", "knowledgeAcquired": ["Environment parity", "Configuration per environment", "Feature flags implementation", "Environment isolation", "Configuration deployment"]},
+        {"stepNumber": 3, "title": "Secret and Credential Management", "duration": 1, "summary": "Securely manage sensitive configuration", "knowledgeAcquired": ["Secret storage systems", "Credential rotation", "Access control for secrets", "Encryption at rest", "Audit logging for secrets"]}
+      ]
+    },
+    {
+      "courseId": "2-021",
+      "courseNumber": 21,
+      "title": "Deployment and Release Management",
+      "duration": 3,
+      "description": "Deploy and release backend services safely",
+      "steps": [
+        {"stepNumber": 1, "title": "Deployment Strategies", "duration": 1, "summary": "Implement safe deployment patterns", "knowledgeAcquired": ["Blue-green deployment", "Canary releases", "Rolling deployments", "Feature toggles", "Rollback strategies"]},
+        {"stepNumber": 2, "title": "Health Checks and Readiness", "duration": 1, "summary": "Ensure service health", "knowledgeAcquired": ["Health check implementation", "Readiness vs liveness probes", "Graceful shutdown", "Dependency health monitoring", "Service registration"]},
+        {"stepNumber": 3, "title": "Release Automation", "duration": 1, "summary": "Automate release processes", "knowledgeAcquired": ["CI/CD pipeline integration", "Automated testing in deployment", "Release approval workflows", "Deployment monitoring", "Post-deployment validation"]}
+      ]
+    },
+    {
+      "courseId": "2-022",
+      "courseNumber": 22,
+      "title": "Error Handling and Resilience",
+      "duration": 3,
+      "description": "Build resilient systems that handle failures gracefully",
+      "steps": [
+        {"stepNumber": 1, "title": "Error Handling Strategies", "duration": 1, "summary": "Handle errors systematically", "knowledgeAcquired": ["Error classification", "Error response formatting", "Error propagation patterns", "User-friendly error messages", "Error recovery strategies"]},
+        {"stepNumber": 2, "title": "Resilience Patterns", "duration": 1, "summary": "Build fault-tolerant systems", "knowledgeAcquired": ["Circuit breaker implementation", "Retry with exponential backoff", "Timeout configuration", "Bulkhead isolation", "Graceful degradation"]},
+        {"stepNumber": 3, "title": "Chaos Engineering", "duration": 1, "summary": "Test system resilience", "knowledgeAcquired": ["Failure injection techniques", "Chaos testing strategies", "System behavior under stress", "Recovery time measurement", "Resilience improvement"]}
+      ]
+    },
+    {
+      "courseId": "2-023",
+      "courseNumber": 23,
+      "title": "Data Validation and Schema Management",
+      "duration": 3,
+      "description": "Validate data and manage evolving schemas",
+      "steps": [
+        {"stepNumber": 1, "title": "Request Validation", "duration": 1, "summary": "Validate incoming data", "knowledgeAcquired": ["Schema-based validation", "Custom validation rules", "Validation error handling", "Sanitization techniques", "Type coercion strategies"]},
+        {"stepNumber": 2, "title": "Schema Evolution", "duration": 1, "summary": "Evolve data schemas safely", "knowledgeAcquired": ["Schema versioning strategies", "Backward compatibility", "Migration patterns", "Schema registry", "Breaking change management"]},
+        {"stepNumber": 3, "title": "Data Integrity", "duration": 1, "summary": "Ensure data consistency", "knowledgeAcquired": ["Constraint validation", "Referential integrity", "Data quality checks", "Duplicate detection", "Data correction strategies"]}
+      ]
+    },
+    {
+      "courseId": "2-024",
+      "courseNumber": 24,
+      "title": "Internationalization and Localization",
+      "duration": 3,
+      "description": "Build globally accessible APIs",
+      "steps": [
+        {"stepNumber": 1, "title": "Internationalization Design", "duration": 1, "summary": "Design for multiple languages and regions", "knowledgeAcquired": ["Unicode handling", "Locale-aware processing", "Currency and number formatting", "Date and time handling", "Text sorting and collation"]},
+        {"stepNumber": 2, "title": "Content Localization", "duration": 1, "summary": "Manage localized content", "knowledgeAcquired": ["Translation management", "Content versioning per locale", "Fallback language strategies", "Right-to-left text support", "Regional content variations"]},
+        {"stepNumber": 3, "title": "Global API Design", "duration": 1, "summary": "Design APIs for global usage", "knowledgeAcquired": ["Timezone handling", "Regional compliance", "Content delivery optimization", "Localized error messages", "Cultural considerations"]}
+      ]
+    },
+    {
+      "courseId": "2-025",
+      "courseNumber": 25,
+      "title": "API Analytics and Business Intelligence",
+      "duration": 3,
+      "description": "Implement analytics and BI for API-driven applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Usage Analytics", "duration": 1, "summary": "Track API usage patterns", "knowledgeAcquired": ["Request/response analytics", "User behavior tracking", "Feature usage statistics", "Performance metrics", "Geographic usage patterns"]},
+        {"stepNumber": 2, "title": "Business Metrics", "duration": 1, "summary": "Extract business insights from API data", "knowledgeAcquired": ["KPI definition and tracking", "Conversion funnel analysis", "Revenue attribution", "Customer journey mapping", "Churn prediction"]},
+        {"stepNumber": 3, "title": "Reporting and Dashboards", "duration": 1, "summary": "Present data insights effectively", "knowledgeAcquired": ["Real-time dashboard design", "Report generation", "Data visualization", "Alert configuration", "Automated reporting"]}
+      ]
+    },
+    {
+      "courseId": "2-026",
+      "courseNumber": 26,
+      "title": "Legacy System Integration",
+      "duration": 3,
+      "description": "Integrate modern APIs with legacy systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Legacy System Analysis", "duration": 1, "summary": "Understand legacy system constraints", "knowledgeAcquired": ["Legacy technology assessment", "Data format analysis", "Integration point identification", "Performance limitations", "Security considerations"]},
+        {"stepNumber": 2, "title": "Integration Patterns", "duration": 1, "summary": "Connect legacy and modern systems", "knowledgeAcquired": ["Adapter pattern implementation", "Message translation", "Protocol bridging", "Data transformation", "Synchronization strategies"]},
+        {"stepNumber": 3, "title": "Modernization Strategies", "duration": 1, "summary": "Gradually modernize legacy systems", "knowledgeAcquired": ["Strangler fig pattern", "Anti-corruption layer", "Database synchronization", "Phased migration", "Risk mitigation"]}
+      ]
+    },
+    {
+      "courseId": "2-027",
+      "courseNumber": 27,
+      "title": "Compliance and Regulatory Requirements",
+      "duration": 3,
+      "description": "Build APIs that meet regulatory requirements",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Privacy Compliance", "duration": 1, "summary": "Implement privacy-compliant APIs", "knowledgeAcquired": ["GDPR compliance requirements", "Data minimization principles", "Consent management", "Right to be forgotten", "Privacy by design"]},
+        {"stepNumber": 2, "title": "Security Compliance", "duration": 1, "summary": "Meet security standards", "knowledgeAcquired": ["PCI DSS compliance", "SOC 2 requirements", "ISO 27001 considerations", "Audit trail implementation", "Security documentation"]},
+        {"stepNumber": 3, "title": "Industry-Specific Regulations", "duration": 1, "summary": "Address sector-specific requirements", "knowledgeAcquired": ["HIPAA for healthcare", "SOX for financial services", "Industry data standards", "Regulatory reporting", "Compliance monitoring"]}
+      ]
+    },
+    {
+      "courseId": "2-028",
+      "courseNumber": 28,
+      "title": "WebSocket and Real-time Advanced Patterns",
+      "duration": 3,
+      "description": "Master advanced real-time communication patterns",
+      "steps": [
+        {"stepNumber": 1, "title": "Advanced WebSocket Patterns", "duration": 1, "summary": "Implement sophisticated WebSocket features", "knowledgeAcquired": ["Sub-protocol negotiation", "Extension support", "Compression implementation", "Authentication over WebSocket", "Connection multiplexing"]},
+        {"stepNumber": 2, "title": "Real-time Data Synchronization", "duration": 1, "summary": "Synchronize data across clients", "knowledgeAcquired": ["Operational transformation", "Conflict resolution", "State synchronization", "Collaborative editing", "Real-time conflict detection"]},
+        {"stepNumber": 3, "title": "Scalable Real-time Architecture", "duration": 1, "summary": "Scale real-time systems", "knowledgeAcquired": ["WebSocket clustering", "Sticky session management", "Message fan-out patterns", "Real-time load balancing", "Connection state management"]}
+      ]
+    },
+    {
+      "courseId": "2-029",
+      "courseNumber": 29,
+      "title": "Advanced Database Patterns",
+      "duration": 3,
+      "description": "Implement sophisticated database integration patterns",
+      "steps": [
+        {"stepNumber": 1, "title": "Multi-tenant Database Design", "duration": 1, "summary": "Design for multiple tenants", "knowledgeAcquired": ["Tenant isolation strategies", "Shared vs dedicated schemas", "Data partitioning by tenant", "Tenant-specific migrations", "Security isolation"]},
+        {"stepNumber": 2, "title": "Database Sharding", "duration": 1, "summary": "Distribute data across multiple databases", "knowledgeAcquired": ["Sharding key selection", "Cross-shard queries", "Shard rebalancing", "Consistent hashing", "Distributed transactions"]},
+        {"stepNumber": 3, "title": "CQRS Implementation", "duration": 1, "summary": "Separate read and write models", "knowledgeAcquired": ["Command and query separation", "Event sourcing integration", "Read model projection", "Eventual consistency", "Snapshot strategies"]}
+      ]
+    },
+    {
+      "courseId": "2-030",
+      "courseNumber": 30,
+      "title": "Advanced Authentication Patterns",
+      "duration": 3,
+      "description": "Implement sophisticated authentication systems",
+      "steps": [
+        {"stepNumber": 1, "title": "OAuth 2.0 and OpenID Connect", "duration": 1, "summary": "Implement modern authentication flows", "knowledgeAcquired": ["OAuth 2.0 flow types", "PKCE implementation", "OpenID Connect integration", "Token introspection", "Scope management"]},
+        {"stepNumber": 2, "title": "Single Sign-On (SSO)", "duration": 1, "summary": "Enable cross-application authentication", "knowledgeAcquired": ["SAML integration", "Identity provider configuration", "Federated authentication", "Session management across domains", "Logout coordination"]},
+        {"stepNumber": 3, "title": "Zero-Trust Security Model", "duration": 1, "summary": "Implement zero-trust principles", "knowledgeAcquired": ["Continuous authentication", "Device trust verification", "Network micro-segmentation", "Adaptive access control", "Behavioral analysis"]}
+      ]
+    },
+    {
+      "courseId": "2-031",
+      "courseNumber": 31,
+      "title": "API Ecosystem and Platform Design",
+      "duration": 3,
+      "description": "Design API platforms and ecosystems",
+      "steps": [
+        {"stepNumber": 1, "title": "API Platform Architecture", "duration": 1, "summary": "Design comprehensive API platforms", "knowledgeAcquired": ["Platform vs product APIs", "API marketplace design", "Developer portal creation", "API lifecycle management", "Self-service onboarding"]},
+        {"stepNumber": 2, "title": "Partner and Third-party Integration", "duration": 1, "summary": "Enable external integrations", "knowledgeAcquired": ["Partner API design", "Webhook implementation", "API key management", "Usage-based billing", "Partner onboarding"]},
+        {"stepNumber": 3, "title": "API Governance", "duration": 1, "summary": "Govern API development and usage", "knowledgeAcquired": ["API standards enforcement", "Design review processes", "Lifecycle governance", "Deprecation policies", "Quality metrics"]}
+      ]
+    },
+    {
+      "courseId": "2-032",
+      "courseNumber": 32,
+      "title": "Advanced Performance Optimization",
+      "duration": 3,
+      "description": "Master advanced performance optimization techniques",
+      "steps": [
+        {"stepNumber": 1, "title": "Profiling and Benchmarking", "duration": 1, "summary": "Measure and analyze performance", "knowledgeAcquired": ["CPU profiling techniques", "Memory profiling", "I/O bottleneck identification", "Database query analysis", "Network latency measurement"]},
+        {"stepNumber": 2, "title": "Advanced Caching Strategies", "duration": 1, "summary": "Implement sophisticated caching", "knowledgeAcquired": ["Cache warming strategies", "Intelligent cache eviction", "Cache stampede prevention", "Multi-layer caching", "Cache coherence protocols"]},
+        {"stepNumber": 3, "title": "Resource Optimization", "duration": 1, "summary": "Optimize resource utilization", "knowledgeAcquired": ["Memory pool management", "Thread pool optimization", "Async I/O patterns", "Resource lifecycle management", "Garbage collection tuning"]}
+      ]
+    },
+    {
+      "courseId": "2-033",
+      "courseNumber": 33,
+      "title": "Backend System Capstone Project",
+      "duration": 4,
+      "description": "Build a comprehensive backend system applying all learned concepts",
+      "steps": [
+        {"stepNumber": 1, "title": "System Architecture Design", "duration": 1, "summary": "Design comprehensive system architecture", "knowledgeAcquired": ["Requirements analysis and planning", "Microservices architecture design", "Database schema design", "API contract definition", "Security architecture planning"]},
+        {"stepNumber": 2, "title": "Core Implementation", "duration": 1, "summary": "Implement core backend services", "knowledgeAcquired": ["Authentication service implementation", "Core business logic services", "Database integration", "API endpoint development", "Service communication setup"]},
+        {"stepNumber": 3, "title": "Performance and Security", "duration": 1, "summary": "Optimize performance and implement security", "knowledgeAcquired": ["Caching implementation", "Rate limiting setup", "Security testing", "Performance monitoring", "Load testing"]},
+        {"stepNumber": 4, "title": "Deployment and Documentation", "duration": 1, "summary": "Deploy and document the complete system", "knowledgeAcquired": ["Production deployment", "CI/CD pipeline setup", "API documentation", "System monitoring setup", "Maintenance procedures"]}
+      ]
+    }
+  ]
+}

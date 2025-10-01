@@ -1,0 +1,488 @@
+{
+  "moduleId": "s1-m8",
+  "moduleName": "Git & Version Control",
+  "totalHours": 30,
+  "overview": "Master Git version control system from basics to advanced topics. Learn collaborative development workflows, branching strategies, and professional version control practices essential for software development.",
+  "courses": [
+    {
+      "courseId": "8-001",
+      "courseNumber": 1,
+      "title": "Version Control Fundamentals",
+      "duration": 3,
+      "description": "Understand version control concepts and Git installation",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Version Control Concepts",
+          "duration": 1,
+          "summary": "Understand why version control is essential",
+          "knowledgeAcquired": [
+            "Problems solved by version control",
+            "Centralized vs distributed version control",
+            "Repository, working directory, and staging concepts",
+            "Snapshot vs delta-based version control",
+            "Git vs other version control systems"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Git Installation and Configuration",
+          "duration": 1,
+          "summary": "Install and configure Git for first use",
+          "knowledgeAcquired": [
+            "Git installation on different platforms",
+            "Initial configuration with git config",
+            "Setting up user identity and email",
+            "Configuring default editor and tools",
+            "Understanding Git configuration levels"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Git Workflow Overview",
+          "duration": 1,
+          "summary": "Understand the basic Git workflow",
+          "knowledgeAcquired": [
+            "Working directory, staging area, repository",
+            "File lifecycle in Git (untracked, modified, staged)",
+            "Basic Git command overview",
+            "Getting help with Git commands",
+            "Command structure and common options"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-002",
+      "courseNumber": 2,
+      "title": "Repository Initialization and Basic Commands",
+      "duration": 3,
+      "description": "Create repositories and master fundamental Git commands",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Creating and Cloning Repositories",
+          "duration": 1,
+          "summary": "Initialize new repositories and clone existing ones",
+          "knowledgeAcquired": [
+            "git init for new repository creation",
+            "git clone for copying repositories",
+            "Repository structure and .git directory",
+            "Cloning from different sources (HTTPS, SSH)",
+            "Understanding clone vs fork concepts"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "File Tracking and Staging",
+          "duration": 1,
+          "summary": "Track files and manage the staging area",
+          "knowledgeAcquired": [
+            "git add for staging files",
+            "git status for repository state",
+            "Staging individual files vs all changes",
+            "git rm for removing files",
+            "git mv for renaming and moving files"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Committing Changes",
+          "duration": 1,
+          "summary": "Create commits and manage commit history",
+          "knowledgeAcquired": [
+            "git commit for saving changes",
+            "Writing effective commit messages",
+            "git commit -m vs editor-based commits",
+            "git commit --amend for modifying commits",
+            "Understanding commit objects and SHA hashes"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-003",
+      "courseNumber": 3,
+      "title": "Viewing History and Changes",
+      "duration": 3,
+      "description": "Master Git tools for examining repository history and changes",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Commit History and Logs",
+          "duration": 1,
+          "summary": "View and analyze commit history",
+          "knowledgeAcquired": [
+            "git log for viewing commit history",
+            "Log formatting options and filters",
+            "git log --oneline, --graph, --decorate",
+            "Filtering by author, date, and message",
+            "git show for detailed commit information"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Comparing Changes",
+          "duration": 1,
+          "summary": "Compare different versions and states",
+          "knowledgeAcquired": [
+            "git diff for comparing changes",
+            "Comparing working directory vs staging",
+            "Comparing commits and branches",
+            "git diff --cached for staged changes",
+            "Understanding diff output format"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "File Annotations and History",
+          "duration": 1,
+          "summary": "Track file changes and authorship",
+          "knowledgeAcquired": [
+            "git blame for line-by-line annotations",
+            "git log --follow for file history",
+            "Finding when changes were introduced",
+            "git log -p for patch format",
+            "Searching through commit content"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-004",
+      "courseNumber": 4,
+      "title": "Undoing Changes and Error Recovery",
+      "duration": 3,
+      "description": "Master techniques for undoing changes and recovering from mistakes",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Working Directory and Staging Undo",
+          "duration": 1,
+          "summary": "Undo changes in working directory and staging area",
+          "knowledgeAcquired": [
+            "git checkout -- for discarding file changes",
+            "git reset for unstaging files",
+            "git clean for removing untracked files",
+            "git restore for modern undo operations",
+            "Safe vs destructive undo operations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Commit-Level Undo Operations",
+          "duration": 1,
+          "summary": "Undo and modify committed changes",
+          "knowledgeAcquired": [
+            "git reset --soft, --mixed, --hard",
+            "git revert for safe public history changes",
+            "git commit --amend for recent commit fixes",
+            "Understanding when to use each method",
+            "Recovering from reset operations"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Recovery Techniques",
+          "duration": 1,
+          "summary": "Recover from complex Git mistakes",
+          "knowledgeAcquired": [
+            "git reflog for reference history",
+            "Recovering lost commits and branches",
+            "git fsck for repository integrity",
+            "Understanding dangling objects",
+            "Git garbage collection and recovery"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-005",
+      "courseNumber": 5,
+      "title": "Branching Fundamentals",
+      "duration": 3,
+      "description": "Master Git's powerful branching capabilities",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Creating and Managing Branches",
+          "duration": 1,
+          "summary": "Create, switch, and manage Git branches",
+          "knowledgeAcquired": [
+            "git branch for listing and creating branches",
+            "git checkout vs git switch for branch switching",
+            "Understanding branch pointers and HEAD",
+            "git branch -d for deleting branches",
+            "Branch naming conventions and strategies"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Branch Workflows and Strategies",
+          "duration": 1,
+          "summary": "Implement effective branching strategies",
+          "knowledgeAcquired": [
+            "Feature branch workflow principles",
+            "Topic branches for isolated development",
+            "Long-running branches (main, develop)",
+            "Release branches and hotfix branches",
+            "Choosing appropriate branching models"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Branch Visualization and Management",
+          "duration": 1,
+          "summary": "Visualize and organize branch structures",
+          "knowledgeAcquired": [
+            "git log --graph for branch visualization",
+            "Understanding branch divergence and convergence",
+            "Branch tracking and upstream relationships",
+            "Organizing branches for team collaboration",
+            "Branch cleanup and maintenance"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-006",
+      "courseNumber": 6,
+      "title": "Merging and Integration",
+      "duration": 3,
+      "description": "Master branch merging and integration techniques",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fast-Forward and Three-Way Merges",
+          "duration": 1,
+          "summary": "Understand different merge types and mechanisms",
+          "knowledgeAcquired": [
+            "Fast-forward merge conditions and execution",
+            "Three-way merge algorithm understanding",
+            "git merge command and options",
+            "Merge commit creation and messages",
+            "No-fast-forward merges for history clarity"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Merge Conflict Resolution",
+          "duration": 1,
+          "summary": "Handle and resolve merge conflicts effectively",
+          "knowledgeAcquired": [
+            "Understanding conflict markers and formats",
+            "Manual conflict resolution techniques",
+            "Using merge tools and editors",
+            "git mergetool for assisted resolution",
+            "Preventing and minimizing conflicts"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Merge Strategies",
+          "duration": 1,
+          "summary": "Apply advanced merging techniques",
+          "knowledgeAcquired": [
+            "Merge strategies (recursive, octopus, ours)",
+            "Cherry-picking specific commits",
+            "Squash merging for clean history",
+            "Merge vs rebase decision making",
+            "Handling complex merge scenarios"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-007",
+      "courseNumber": 7,
+      "title": "Rebasing and History Rewriting",
+      "duration": 3,
+      "description": "Master rebasing for clean, linear history management",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Basic Rebasing Operations",
+          "duration": 1,
+          "summary": "Understand and perform basic rebasing",
+          "knowledgeAcquired": [
+            "git rebase for linear history creation",
+            "Rebase vs merge trade-offs",
+            "Rebasing feature branches onto main",
+            "Understanding rebase replay mechanism",
+            "When to use rebase vs merge"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Interactive Rebasing",
+          "duration": 1,
+          "summary": "Use interactive rebase for history editing",
+          "knowledgeAcquired": [
+            "git rebase -i for interactive mode",
+            "Squashing commits for cleaner history",
+            "Reordering and editing commit messages",
+            "Splitting commits and combining changes",
+            "Dropping unwanted commits safely"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Rebase Techniques",
+          "duration": 1,
+          "summary": "Master complex rebasing scenarios",
+          "knowledgeAcquired": [
+            "Handling rebase conflicts and resolution",
+            "git rebase --onto for complex operations",
+            "Rebasing shared history considerations",
+            "git pull --rebase for clean updates",
+            "Recovery from failed rebase operations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-008",
+      "courseNumber": 8,
+      "title": "Remote Repositories and Collaboration",
+      "duration": 3,
+      "description": "Master working with remote repositories and team collaboration",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Remote Repository Management",
+          "duration": 1,
+          "summary": "Manage connections to remote repositories",
+          "knowledgeAcquired": [
+            "git remote for managing remote connections",
+            "Adding, removing, and renaming remotes",
+            "Understanding origin and upstream",
+            "Remote URL protocols (HTTPS, SSH, Git)",
+            "Multiple remote repository workflows"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Pushing and Pulling Changes",
+          "duration": 1,
+          "summary": "Synchronize changes with remote repositories",
+          "knowledgeAcquired": [
+            "git push for uploading changes",
+            "git pull for downloading and merging",
+            "git fetch for downloading without merging",
+            "Tracking branches and upstream setup",
+            "Handling push rejections and conflicts"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Collaboration Workflows",
+          "duration": 1,
+          "summary": "Implement effective team collaboration patterns",
+          "knowledgeAcquired": [
+            "Centralized workflow for small teams",
+            "Feature branch workflow implementation",
+            "Forking workflow for open source",
+            "Gitflow workflow for release management",
+            "Pull request and code review processes"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-009",
+      "courseNumber": 9,
+      "title": "Tagging and Release Management",
+      "duration": 3,
+      "description": "Master tagging for version marking and release management",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Creating and Managing Tags",
+          "duration": 1,
+          "summary": "Create and manage Git tags for versioning",
+          "knowledgeAcquired": [
+            "Lightweight vs annotated tags",
+            "git tag for creating and listing tags",
+            "Tagging specific commits and history",
+            "Tag naming conventions (semantic versioning)",
+            "Signing tags for verification"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Release Workflows",
+          "duration": 1,
+          "summary": "Implement systematic release management",
+          "knowledgeAcquired": [
+            "Version numbering strategies",
+            "Release branch creation and management",
+            "Change log generation and maintenance",
+            "Pre-release and release candidate tagging",
+            "Hotfix and patch release processes"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Distribution and Deployment",
+          "duration": 1,
+          "summary": "Distribute tagged releases effectively",
+          "knowledgeAcquired": [
+            "git push --tags for sharing tags",
+            "Creating release archives",
+            "Integration with CI/CD pipelines",
+            "Automated release processes",
+            "Release documentation and communication"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-010",
+      "courseNumber": 10,
+      "title": "Git Configuration and Customization",
+      "duration": 3,
+      "description": "Customize Git for optimal productivity and workflow",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Advanced Configuration Options",
+          "duration": 1,
+          "summary": "Master Git configuration for efficiency",
+          "knowledgeAcquired": [
+            "Global, repository, and system config levels",
+            "Configuring aliases for common commands",
+            "Editor and diff tool configuration",
+            "Line ending and whitespace handling",
+            "Performance and behavior optimization"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Git Hooks and Automation",
+          "duration": 1,
+          "summary": "Automate workflows with Git hooks",
+          "knowledgeAcquired": [
+            "Client-side hooks (pre-commit, pre-push)",
+            "Server-side hooks (pre-receive, post-receive)",
+            "Hook script creation and management",
+            "Code quality enforcement with hooks",
+            "Sharing hooks across team members"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Git Templates and Standards",
+          "duration": 1,
+          "summary": "Standardize Git usage across projects",
+          "knowledgeAcquired": [
+            "Repository templates and initialization",
+            "Commit message templates and standards",
+            "gitignore patterns and best practices",
+            "gitattributes for file handling",
+            "Team workflow documentation"
+          ]
+        }
+      ]
+    }
+  ]
+}

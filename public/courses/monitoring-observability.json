@@ -1,0 +1,78 @@
+{
+  "nodeId": "s4-m3",
+  "courseName": "Monitoring, Observability & Logging",
+  "totalDuration": 3,
+  "overview": "Gain complete visibility into your systems using modern observability practices, metrics collection, distributed tracing, and comprehensive logging strategies.",
+  "learningObjectives": [
+    "Implement comprehensive monitoring with metrics, logs, and traces",
+    "Design effective alerting systems and incident response procedures",
+    "Build observability into applications from the ground up",
+    "Create actionable dashboards and performance monitoring systems"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Metrics Collection & Monitoring Fundamentals",
+      "duration": 1,
+      "summary": "Learn to collect, store, and analyze application and infrastructure metrics for system health monitoring.",
+      "knowledgeAcquired": [
+        "The four golden signals: latency, traffic, errors, saturation",
+        "Prometheus metrics collection and time series data",
+        "Metric types: counters, gauges, histograms, summaries",
+        "Infrastructure monitoring: CPU, memory, disk, network",
+        "Application performance monitoring (APM) principles",
+        "Service level indicators (SLIs) and objectives (SLOs)"
+      ],
+      "practicalExercises": [
+        "Instrument application with Prometheus metrics",
+        "Set up system monitoring for infrastructure components",
+        "Define SLIs and SLOs for service reliability"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Distributed Tracing & Application Observability",
+      "duration": 1,
+      "summary": "Implement distributed tracing and application-level observability for complex microservice architectures.",
+      "knowledgeAcquired": [
+        "OpenTelemetry and distributed tracing concepts",
+        "Trace spans, baggage, and context propagation",
+        "Jaeger and Zipkin for trace visualization",
+        "Application logging best practices and structured logs",
+        "Error tracking and exception monitoring",
+        "Correlation IDs and request tracing across services"
+      ],
+      "practicalExercises": [
+        "Add distributed tracing to multi-service application",
+        "Implement structured logging with correlation IDs",
+        "Set up error tracking and exception aggregation"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Alerting, Dashboards & Incident Response",
+      "duration": 1,
+      "summary": "Create actionable alerts and visual dashboards while establishing effective incident response procedures.",
+      "knowledgeAcquired": [
+        "Grafana dashboard creation and best practices",
+        "Alert manager configuration and routing rules",
+        "Runbook automation and incident response procedures",
+        "On-call rotation and escalation policies",
+        "Post-incident review and blameless culture",
+        "Capacity planning and trend analysis"
+      ],
+      "practicalExercises": [
+        "Build comprehensive Grafana dashboards",
+        "Set up intelligent alerting with Prometheus AlertManager",
+        "Create automated runbooks for common issues"
+      ]
+    }
+  ],
+  "prerequisites": ["Containers & DevOps Foundations", "Distributed Systems", "Cloud Fundamentals"],
+  "assessmentMethod": "Instrument app with Prometheus and Grafana, build custom dashboards for performance and error monitoring",
+  "resources": [
+    "Site Reliability Engineering by Google",
+    "Prometheus and Grafana documentation",
+    "OpenTelemetry specification and best practices"
+  ]
+}

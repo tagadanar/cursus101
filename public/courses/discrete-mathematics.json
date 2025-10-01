@@ -1,0 +1,75 @@
+{
+  "nodeId": "node-1",
+  "courseName": "Discrete Mathematics",
+  "totalDuration": 3,
+  "overview": "Build mathematical foundations essential for computer science, focusing on discrete structures, logic, and proof techniques.",
+  "learningObjectives": [
+    "Master Boolean algebra and logic operations",
+    "Understand set theory and its applications in CS",
+    "Learn proof techniques and mathematical reasoning",
+    "Apply discrete math concepts to programming problems"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Boolean Algebra & Logic Gates",
+      "duration": 1,
+      "summary": "Learn the fundamentals of Boolean logic and its digital implementation.",
+      "knowledgeAcquired": [
+        "Boolean operations (AND, OR, NOT, XOR)",
+        "Truth tables construction and analysis",
+        "Logic gate symbols and behavior",
+        "Boolean expression simplification",
+        "De Morgan's laws and logical equivalences"
+      ],
+      "practicalExercises": [
+        "Design logic circuits for simple problems",
+        "Build truth tables for complex expressions",
+        "Simplify Boolean expressions using algebra"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Set Theory & Mathematical Proofs",
+      "duration": 1,
+      "summary": "Explore set operations and fundamental proof techniques used in computer science.",
+      "knowledgeAcquired": [
+        "Set definitions and notation",
+        "Set operations (union, intersection, complement)",
+        "Venn diagrams and set visualization",
+        "Direct proof technique",
+        "Proof by contradiction and contrapositive"
+      ],
+      "practicalExercises": [
+        "Solve set theory problems with multiple operations",
+        "Write formal mathematical proofs",
+        "Apply set theory to data structure problems"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Combinatorics & Discrete Probability",
+      "duration": 1,
+      "summary": "Learn counting principles and basic probability theory for algorithm analysis.",
+      "knowledgeAcquired": [
+        "Fundamental counting principle",
+        "Permutations and combinations",
+        "Basic probability rules and calculations",
+        "Conditional probability",
+        "Applications in algorithm complexity"
+      ],
+      "practicalExercises": [
+        "Calculate probabilities in card games",
+        "Analyze algorithm performance using combinatorics",
+        "Solve practical counting problems"
+      ]
+    }
+  ],
+  "prerequisites": [],
+  "assessmentMethod": "Problem-solving exercises and formal proof writing",
+  "resources": [
+    "Discrete Mathematics and Its Applications by Kenneth Rosen",
+    "Mathematical reasoning worksheets",
+    "Logic gate simulation software"
+  ]
+}

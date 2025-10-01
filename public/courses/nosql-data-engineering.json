@@ -1,0 +1,78 @@
+{
+  "nodeId": "s4-m5",
+  "courseName": "NoSQL Databases & Data Engineering (Intro)",
+  "totalDuration": 3,
+  "overview": "Explore non-relational databases for high-scale applications and learn data engineering principles for processing and transforming large datasets.",
+  "learningObjectives": [
+    "Understand NoSQL database types and their appropriate use cases",
+    "Design and implement applications using document and key-value stores",
+    "Build ETL pipelines for data processing and transformation",
+    "Apply data engineering principles for scalable data architectures"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "NoSQL Database Fundamentals & Types",
+      "duration": 1,
+      "summary": "Learn different NoSQL database types and understand when to choose each for specific application requirements.",
+      "knowledgeAcquired": [
+        "NoSQL vs SQL: trade-offs and use case comparison",
+        "Document databases: MongoDB, CouchDB architecture",
+        "Key-value stores: Redis, DynamoDB characteristics",
+        "Column-family: Cassandra, HBase for wide-column data",
+        "Graph databases: Neo4j for relationship-heavy applications",
+        "CAP theorem applications in NoSQL systems"
+      ],
+      "practicalExercises": [
+        "Design data models for different NoSQL database types",
+        "Compare performance characteristics of SQL vs NoSQL",
+        "Implement same application using different database types"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Document Database Design & Implementation",
+      "duration": 1,
+      "summary": "Master document database design patterns and build applications optimized for NoSQL characteristics.",
+      "knowledgeAcquired": [
+        "MongoDB document modeling and schema design",
+        "Indexing strategies for document databases",
+        "Aggregation pipelines and complex queries",
+        "Horizontal scaling and sharding strategies",
+        "Replication and consistency in distributed databases",
+        "Performance optimization for document stores"
+      ],
+      "practicalExercises": [
+        "Design and implement messaging app backend with MongoDB",
+        "Create efficient aggregation pipelines for analytics",
+        "Set up sharding and replication for scalability"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "ETL Pipelines & Data Processing",
+      "duration": 1,
+      "summary": "Build data processing pipelines that extract, transform, and load data for analytics and reporting.",
+      "knowledgeAcquired": [
+        "ETL vs ELT pipeline design patterns",
+        "Data extraction from various sources (APIs, databases, files)",
+        "Data transformation and cleaning techniques",
+        "Batch processing vs stream processing considerations",
+        "Data validation and quality assurance",
+        "Scheduling and monitoring data pipelines"
+      ],
+      "practicalExercises": [
+        "Build real-time messaging app with MongoDB/Redis backend",
+        "Create scheduled ETL pipeline with CSV export functionality",
+        "Implement data validation and error handling"
+      ]
+    }
+  ],
+  "prerequisites": ["Database Fundamentals", "Distributed Systems", "Performance Optimization"],
+  "assessmentMethod": "Real-time messaging app backend with MongoDB or Redis, plus export-to-CSV via scheduled batch job",
+  "resources": [
+    "MongoDB: The Definitive Guide",
+    "Designing Data-Intensive Applications by Kleppmann",
+    "Redis documentation and use case patterns"
+  ]
+}

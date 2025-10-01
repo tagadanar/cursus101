@@ -1,0 +1,78 @@
+{
+  "nodeId": "s3-m1",
+  "courseName": "Object-Oriented Programming & Software Design Patterns",
+  "totalDuration": 3,
+  "overview": "Transform your programming from procedural spaghetti code to well-structured, maintainable software using OOP principles and proven design patterns.",
+  "learningObjectives": [
+    "Master the four pillars of OOP (encapsulation, inheritance, polymorphism, abstraction)",
+    "Apply proven design patterns to solve common software problems",
+    "Refactor legacy code using OOP principles and patterns",
+    "Design scalable software architectures with proper separation of concerns"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "OOP Fundamentals & Class Design",
+      "duration": 1,
+      "summary": "Master object-oriented programming principles and learn to design effective classes and object hierarchies.",
+      "knowledgeAcquired": [
+        "Classes, objects, and instance vs class members",
+        "Encapsulation and data hiding with access modifiers",
+        "Inheritance hierarchies and is-a relationships",
+        "Polymorphism through method overriding and interfaces",
+        "Abstraction and abstract classes/interfaces",
+        "Composition vs inheritance (has-a vs is-a)"
+      ],
+      "practicalExercises": [
+        "Design class hierarchies for real-world systems",
+        "Implement polymorphic behavior with interfaces",
+        "Refactor procedural code into object-oriented design"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Creational & Structural Design Patterns",
+      "duration": 1,
+      "summary": "Learn fundamental design patterns that solve object creation and composition problems.",
+      "knowledgeAcquired": [
+        "Singleton pattern and global state management",
+        "Factory Method and Abstract Factory patterns",
+        "Builder pattern for complex object construction",
+        "Adapter pattern for interface compatibility",
+        "Decorator pattern for extending functionality",
+        "Facade pattern for simplified interfaces"
+      ],
+      "practicalExercises": [
+        "Implement Factory pattern for object creation",
+        "Use Decorator to add features without inheritance",
+        "Create Facade to simplify complex subsystem access"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Behavioral Patterns & Architecture",
+      "duration": 1,
+      "summary": "Master behavioral patterns and apply them to create flexible, maintainable software architectures.",
+      "knowledgeAcquired": [
+        "Observer pattern for event-driven programming",
+        "Strategy pattern for algorithm selection",
+        "Command pattern for request encapsulation",
+        "Model-View-Controller (MVC) architecture",
+        "SOLID principles and clean code practices",
+        "When to use patterns vs when they're overkill"
+      ],
+      "practicalExercises": [
+        "Refactor Semester 2 project using OOP and 3 design patterns",
+        "Implement MVC architecture for web application",
+        "Apply SOLID principles to improve code maintainability"
+      ]
+    }
+  ],
+  "prerequisites": ["Backend Programming", "Database Fundamentals", "Algorithmics (Intermediate)"],
+  "assessmentMethod": "Refactor previous project using OOP principles and implement 3 design patterns with justification",
+  "resources": [
+    "Design Patterns: Elements of Reusable Object-Oriented Software (Gang of Four)",
+    "Clean Code by Robert C. Martin",
+    "Refactoring: Improving the Design of Existing Code by Martin Fowler"
+  ]
+}

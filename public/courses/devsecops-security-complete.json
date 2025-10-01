@@ -1,0 +1,248 @@
+{
+  "moduleId": "s4-m6",
+  "moduleName": "DevSecOps & Security Engineering",
+  "totalHours": 60,
+  "overview": "Integrate security throughout the software development lifecycle using DevSecOps practices. Learn to implement security automation, perform threat modeling, secure CI/CD pipelines, and build security-first applications with modern security engineering techniques.",
+  "courses": [
+    {
+      "courseId": "6-001",
+      "courseNumber": 1,
+      "title": "DevSecOps Fundamentals",
+      "duration": 3,
+      "description": "Understand DevSecOps principles and security integration",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Shift-Left Principles", "duration": 1, "summary": "Integrate security early in development lifecycle", "knowledgeAcquired": ["Shift-left security mindset", "Security as code principles", "Developer security responsibility", "Security automation benefits", "Cultural transformation for security"]},
+        {"stepNumber": 2, "title": "DevSecOps Toolchain Integration", "duration": 1, "summary": "Build integrated DevSecOps toolchains", "knowledgeAcquired": ["Security tool integration", "Pipeline security gates", "Automated security testing", "Security feedback loops", "Tool chain optimization"]},
+        {"stepNumber": 3, "title": "Security Metrics and KPIs", "duration": 1, "summary": "Measure and improve security practices", "knowledgeAcquired": ["Security metrics definition", "Vulnerability tracking", "Security debt measurement", "Compliance reporting", "Continuous security improvement"]}
+      ]
+    },
+    {
+      "courseId": "6-002",
+      "courseNumber": 2,
+      "title": "Threat Modeling and Risk Assessment",
+      "duration": 3,
+      "description": "Identify and analyze security threats systematically",
+      "steps": [
+        {"stepNumber": 1, "title": "Threat Modeling Methodologies", "duration": 1, "summary": "Apply systematic threat modeling approaches", "knowledgeAcquired": ["STRIDE threat model", "PASTA methodology", "Attack tree analysis", "Data flow diagram analysis", "Asset-based threat modeling"]},
+        {"stepNumber": 2, "title": "Risk Assessment and Prioritization", "duration": 1, "summary": "Assess and prioritize security risks", "knowledgeAcquired": ["Risk calculation methodologies", "CVSS scoring system", "Business impact assessment", "Risk matrix development", "Risk mitigation strategies"]},
+        {"stepNumber": 3, "title": "Automated Threat Intelligence", "duration": 1, "summary": "Integrate threat intelligence into development", "knowledgeAcquired": ["Threat intelligence feeds", "IOC integration", "Automated threat detection", "Threat hunting techniques", "Intelligence-driven security"]}
+      ]
+    },
+    {
+      "courseId": "6-003",
+      "courseNumber": 3,
+      "title": "Secure Code Development",
+      "duration": 3,
+      "description": "Write secure code and implement secure coding practices",
+      "steps": [
+        {"stepNumber": 1, "title": "Secure Coding Standards", "duration": 1, "summary": "Apply secure coding standards and practices", "knowledgeAcquired": ["OWASP secure coding guidelines", "Language-specific security patterns", "Input validation techniques", "Output encoding methods", "Error handling security"]},
+        {"stepNumber": 2, "title": "Common Vulnerability Prevention", "duration": 1, "summary": "Prevent common security vulnerabilities", "knowledgeAcquired": ["SQL injection prevention", "XSS attack mitigation", "CSRF protection implementation", "Insecure deserialization prevention", "Authentication bypass prevention"]},
+        {"stepNumber": 3, "title": "Cryptographic Implementation", "duration": 1, "summary": "Implement cryptography correctly and securely", "knowledgeAcquired": ["Symmetric and asymmetric encryption", "Hash function implementation", "Digital signature usage", "Key management practices", "Cryptographic protocol security"]}
+      ]
+    },
+    {
+      "courseId": "6-004",
+      "courseNumber": 4,
+      "title": "Static Application Security Testing (SAST)",
+      "duration": 3,
+      "description": "Implement static code analysis for security",
+      "steps": [
+        {"stepNumber": 1, "title": "SAST Tool Implementation", "duration": 1, "summary": "Integrate static analysis tools in development", "knowledgeAcquired": ["SonarQube security rules", "Checkmarx implementation", "Veracode static analysis", "CodeQL custom queries", "IDE security plugins"]},
+        {"stepNumber": 2, "title": "Custom Security Rules", "duration": 1, "summary": "Create custom security analysis rules", "knowledgeAcquired": ["Rule development for SAST tools", "Pattern matching for vulnerabilities", "False positive reduction", "Custom vulnerability detection", "Security policy as code"]},
+        {"stepNumber": 3, "title": "SAST Integration and Automation", "duration": 1, "summary": "Automate static security analysis", "knowledgeAcquired": ["CI/CD SAST integration", "Pre-commit hook analysis", "Automated reporting", "Baseline and trending", "Developer workflow integration"]}
+      ]
+    },
+    {
+      "courseId": "6-005",
+      "courseNumber": 5,
+      "title": "Dynamic Application Security Testing (DAST)",
+      "duration": 3,
+      "description": "Implement dynamic security testing for running applications",
+      "steps": [
+        {"stepNumber": 1, "title": "DAST Tool Configuration", "duration": 1, "summary": "Configure and run dynamic security scans", "knowledgeAcquired": ["OWASP ZAP automation", "Burp Suite Enterprise", "Web application scanners", "API security testing", "Authentication context setup"]},
+        {"stepNumber": 2, "title": "Interactive Application Security Testing", "duration": 1, "summary": "Implement IAST for runtime security analysis", "knowledgeAcquired": ["IAST agent deployment", "Runtime vulnerability detection", "Code coverage for security", "Performance impact management", "Continuous security monitoring"]},
+        {"stepNumber": 3, "title": "Security Test Automation", "duration": 1, "summary": "Automate security testing in pipelines", "knowledgeAcquired": ["Automated DAST in CI/CD", "Security test orchestration", "Environment-specific testing", "Test result correlation", "Security regression testing"]}
+      ]
+    },
+    {
+      "courseId": "6-006",
+      "courseNumber": 6,
+      "title": "Dependency and Supply Chain Security",
+      "duration": 3,
+      "description": "Secure software dependencies and supply chains",
+      "steps": [
+        {"stepNumber": 1, "title": "Dependency Vulnerability Scanning", "duration": 1, "summary": "Scan and manage vulnerable dependencies", "knowledgeAcquired": ["Snyk dependency scanning", "OWASP Dependency-Check", "GitHub security advisories", "Vulnerability database integration", "License compliance checking"]},
+        {"stepNumber": 2, "title": "Software Bill of Materials (SBOM)", "duration": 1, "summary": "Generate and manage software bills of materials", "knowledgeAcquired": ["SBOM generation tools", "Component inventory management", "Supply chain transparency", "Compliance reporting", "Third-party risk assessment"]},
+        {"stepNumber": 3, "title": "Supply Chain Attack Prevention", "duration": 1, "summary": "Prevent and detect supply chain attacks", "knowledgeAcquired": ["Package integrity verification", "Dependency pinning strategies", "Private package repositories", "Code signing verification", "Supply chain monitoring"]}
+      ]
+    },
+    {
+      "courseId": "6-007",
+      "courseNumber": 7,
+      "title": "Container and Infrastructure Security",
+      "duration": 3,
+      "description": "Secure containerized applications and infrastructure",
+      "steps": [
+        {"stepNumber": 1, "title": "Container Image Security", "duration": 1, "summary": "Secure container images and builds", "knowledgeAcquired": ["Base image security scanning", "Dockerfile security best practices", "Multi-stage build security", "Image signing and verification", "Registry security configuration"]},
+        {"stepNumber": 2, "title": "Kubernetes Security", "duration": 1, "summary": "Implement Kubernetes security controls", "knowledgeAcquired": ["Pod security standards", "Network policy implementation", "RBAC configuration", "Service mesh security", "Secret management in K8s"]},
+        {"stepNumber": 3, "title": "Infrastructure as Code Security", "duration": 1, "summary": "Secure infrastructure as code", "knowledgeAcquired": ["Terraform security scanning", "CloudFormation security", "Policy as code implementation", "Configuration drift detection", "Compliance automation"]}
+      ]
+    },
+    {
+      "courseId": "6-008",
+      "courseNumber": 8,
+      "title": "Secrets Management and Encryption",
+      "duration": 3,
+      "description": "Implement comprehensive secrets management",
+      "steps": [
+        {"stepNumber": 1, "title": "Secrets Management Systems", "duration": 1, "summary": "Implement enterprise secrets management", "knowledgeAcquired": ["HashiCorp Vault implementation", "AWS Secrets Manager", "Azure Key Vault", "Kubernetes secrets", "Secret rotation automation"]},
+        {"stepNumber": 2, "title": "Application-Level Encryption", "duration": 1, "summary": "Implement encryption in applications", "knowledgeAcquired": ["Data-at-rest encryption", "Data-in-transit encryption", "Application-level encryption", "Key derivation functions", "Envelope encryption patterns"]},
+        {"stepNumber": 3, "title": "Key Management and PKI", "duration": 1, "summary": "Manage cryptographic keys and certificates", "knowledgeAcquired": ["Public key infrastructure", "Certificate lifecycle management", "Key rotation strategies", "Hardware security modules", "Certificate transparency"]}
+      ]
+    },
+    {
+      "courseId": "6-009",
+      "courseNumber": 9,
+      "title": "Identity and Access Management",
+      "duration": 3,
+      "description": "Implement robust identity and access controls",
+      "steps": [
+        {"stepNumber": 1, "title": "Authentication Systems", "duration": 1, "summary": "Implement secure authentication mechanisms", "knowledgeAcquired": ["Multi-factor authentication", "OAuth 2.0 and OpenID Connect", "SAML federation", "Passwordless authentication", "Biometric authentication"]},
+        {"stepNumber": 2, "title": "Authorization and RBAC", "duration": 1, "summary": "Implement fine-grained authorization", "knowledgeAcquired": ["Role-based access control", "Attribute-based access control", "Policy-based authorization", "Just-in-time access", "Privileged access management"]},
+        {"stepNumber": 3, "title": "Identity Federation and SSO", "duration": 1, "summary": "Implement identity federation solutions", "knowledgeAcquired": ["Single sign-on implementation", "Identity provider integration", "Cross-domain authentication", "Session management", "Identity governance"]}
+      ]
+    },
+    {
+      "courseId": "6-010",
+      "courseNumber": 10,
+      "title": "API Security Implementation",
+      "duration": 3,
+      "description": "Secure APIs and microservices communications",
+      "steps": [
+        {"stepNumber": 1, "title": "API Authentication and Authorization", "duration": 1, "summary": "Secure API access and authorization", "knowledgeAcquired": ["JWT token security", "API key management", "OAuth for APIs", "Rate limiting implementation", "API gateway security"]},
+        {"stepNumber": 2, "title": "API Input Validation and Sanitization", "duration": 1, "summary": "Validate and sanitize API inputs", "knowledgeAcquired": ["Schema validation", "Input sanitization", "Parameter pollution prevention", "Content type validation", "Request size limiting"]},
+        {"stepNumber": 3, "title": "API Security Monitoring", "duration": 1, "summary": "Monitor API security and detect threats", "knowledgeAcquired": ["API traffic monitoring", "Anomaly detection", "Bot detection", "API abuse prevention", "Security event correlation"]}
+      ]
+    },
+    {
+      "courseId": "6-011",
+      "courseNumber": 11,
+      "title": "Cloud Security Implementation",
+      "duration": 3,
+      "description": "Implement security in cloud environments",
+      "steps": [
+        {"stepNumber": 1, "title": "Cloud Security Fundamentals", "duration": 1, "summary": "Understand cloud security principles", "knowledgeAcquired": ["Shared responsibility model", "Cloud security frameworks", "Multi-tenancy security", "Data residency and sovereignty", "Cloud compliance requirements"]},
+        {"stepNumber": 2, "title": "Cloud-Native Security Controls", "duration": 1, "summary": "Implement cloud-native security", "knowledgeAcquired": ["Cloud IAM implementation", "Network security groups", "Cloud encryption services", "Security monitoring tools", "Incident response in cloud"]},
+        {"stepNumber": 3, "title": "Multi-Cloud Security", "duration": 1, "summary": "Secure multi-cloud environments", "knowledgeAcquired": ["Cross-cloud security policies", "Unified security management", "Cloud security posture management", "Workload protection", "Cloud security orchestration"]}
+      ]
+    },
+    {
+      "courseId": "6-012",
+      "courseNumber": 12,
+      "title": "Security Monitoring and SIEM",
+      "duration": 3,
+      "description": "Implement security monitoring and incident detection",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Event Collection", "duration": 1, "summary": "Collect and aggregate security events", "knowledgeAcquired": ["Log aggregation for security", "Event normalization", "Security data sources", "Real-time event streaming", "Event retention policies"]},
+        {"stepNumber": 2, "title": "SIEM Implementation and Tuning", "duration": 1, "summary": "Implement and optimize SIEM systems", "knowledgeAcquired": ["SIEM rule development", "False positive reduction", "Correlation rule optimization", "Dashboard and alerting", "SIEM performance tuning"]},
+        {"stepNumber": 3, "title": "Security Analytics and ML", "duration": 1, "summary": "Apply analytics and ML to security", "knowledgeAcquired": ["User behavior analytics", "Machine learning for threat detection", "Anomaly detection algorithms", "Predictive security analytics", "AI-powered security operations"]}
+      ]
+    },
+    {
+      "courseId": "6-013",
+      "courseNumber": 13,
+      "title": "Incident Response and Forensics",
+      "duration": 3,
+      "description": "Implement incident response and digital forensics",
+      "steps": [
+        {"stepNumber": 1, "title": "Incident Response Planning", "duration": 1, "summary": "Develop comprehensive incident response plans", "knowledgeAcquired": ["Incident response frameworks", "Response team structure", "Communication procedures", "Escalation matrices", "Business continuity planning"]},
+        {"stepNumber": 2, "title": "Digital Forensics and Investigation", "duration": 1, "summary": "Perform digital forensics and investigations", "knowledgeAcquired": ["Evidence collection procedures", "Forensic imaging techniques", "Timeline analysis", "Malware analysis basics", "Chain of custody maintenance"]},
+        {"stepNumber": 3, "title": "Automated Incident Response", "duration": 1, "summary": "Automate incident response processes", "knowledgeAcquired": ["SOAR platform implementation", "Automated threat hunting", "Response orchestration", "Playbook automation", "Incident metrics and improvement"]}
+      ]
+    },
+    {
+      "courseId": "6-014",
+      "courseNumber": 14,
+      "title": "Vulnerability Management",
+      "duration": 3,
+      "description": "Implement comprehensive vulnerability management",
+      "steps": [
+        {"stepNumber": 1, "title": "Vulnerability Assessment", "duration": 1, "summary": "Assess vulnerabilities across infrastructure", "knowledgeAcquired": ["Vulnerability scanning tools", "Asset discovery and inventory", "Risk-based vulnerability prioritization", "False positive management", "Continuous assessment strategies"]},
+        {"stepNumber": 2, "title": "Patch Management", "duration": 1, "summary": "Implement effective patch management", "knowledgeAcquired": ["Patch testing procedures", "Automated patch deployment", "Emergency patching processes", "Rollback procedures", "Patch compliance tracking"]},
+        {"stepNumber": 3, "title": "Zero-Day and Advanced Threats", "duration": 1, "summary": "Handle zero-day and advanced threats", "knowledgeAcquired": ["Zero-day response procedures", "Virtual patching techniques", "Threat hunting methodologies", "Advanced persistent threat detection", "Threat intelligence integration"]}
+      ]
+    },
+    {
+      "courseId": "6-015",
+      "courseNumber": 15,
+      "title": "Security Testing and Penetration Testing",
+      "duration": 3,
+      "description": "Perform security testing and penetration testing",
+      "steps": [
+        {"stepNumber": 1, "title": "Web Application Penetration Testing", "duration": 1, "summary": "Test web application security", "knowledgeAcquired": ["OWASP testing methodology", "Manual testing techniques", "Automated security scanning", "Exploit development basics", "Report writing and remediation"]},
+        {"stepNumber": 2, "title": "Network and Infrastructure Testing", "duration": 1, "summary": "Test network and infrastructure security", "knowledgeAcquired": ["Network scanning techniques", "Service enumeration", "Configuration testing", "Wireless security testing", "Social engineering testing"]},
+        {"stepNumber": 3, "title": "Red Team Operations", "duration": 1, "summary": "Conduct red team security exercises", "knowledgeAcquired": ["Attack simulation methodologies", "Adversary emulation", "Purple team collaboration", "Continuous security validation", "Security control effectiveness"]}
+      ]
+    },
+    {
+      "courseId": "6-016",
+      "courseNumber": 16,
+      "title": "Compliance and Governance",
+      "duration": 3,
+      "description": "Implement security compliance and governance",
+      "steps": [
+        {"stepNumber": 1, "title": "Regulatory Compliance", "duration": 1, "summary": "Implement regulatory compliance frameworks", "knowledgeAcquired": ["GDPR compliance implementation", "SOX security controls", "HIPAA security requirements", "PCI DSS compliance", "ISO 27001 implementation"]},
+        {"stepNumber": 2, "title": "Security Policy and Procedures", "duration": 1, "summary": "Develop security policies and procedures", "knowledgeAcquired": ["Security policy development", "Procedure documentation", "Security awareness training", "Policy enforcement mechanisms", "Governance frameworks"]},
+        {"stepNumber": 3, "title": "Audit and Assessment", "duration": 1, "summary": "Conduct security audits and assessments", "knowledgeAcquired": ["Security audit procedures", "Control testing methodologies", "Gap analysis techniques", "Remediation planning", "Continuous compliance monitoring"]}
+      ]
+    },
+    {
+      "courseId": "6-017",
+      "courseNumber": 17,
+      "title": "DevSecOps Pipeline Implementation",
+      "duration": 3,
+      "description": "Build secure CI/CD pipelines",
+      "steps": [
+        {"stepNumber": 1, "title": "Secure Pipeline Design", "duration": 1, "summary": "Design security-integrated CI/CD pipelines", "knowledgeAcquired": ["Security gate implementation", "Pipeline security controls", "Artifact security scanning", "Secure deployment strategies", "Environment security"]},
+        {"stepNumber": 2, "title": "Automated Security Testing", "duration": 1, "summary": "Automate security testing in pipelines", "knowledgeAcquired": ["SAST/DAST pipeline integration", "Container security scanning", "Infrastructure security testing", "Compliance checking automation", "Security test orchestration"]},
+        {"stepNumber": 3, "title": "Security Feedback and Metrics", "duration": 1, "summary": "Implement security feedback mechanisms", "knowledgeAcquired": ["Security metrics dashboards", "Developer security feedback", "Security debt tracking", "Continuous improvement processes", "Security culture development"]}
+      ]
+    },
+    {
+      "courseId": "6-018",
+      "courseNumber": 18,
+      "title": "Privacy Engineering",
+      "duration": 3,
+      "description": "Implement privacy by design principles",
+      "steps": [
+        {"stepNumber": 1, "title": "Privacy by Design", "duration": 1, "summary": "Implement privacy engineering principles", "knowledgeAcquired": ["Privacy impact assessments", "Data minimization techniques", "Purpose limitation implementation", "Consent management systems", "Privacy-preserving technologies"]},
+        {"stepNumber": 2, "title": "Data Protection and Anonymization", "duration": 1, "summary": "Protect and anonymize personal data", "knowledgeAcquired": ["Data anonymization techniques", "Differential privacy", "Data masking strategies", "Pseudonymization methods", "Privacy risk assessment"]},
+        {"stepNumber": 3, "title": "Privacy Compliance Automation", "duration": 1, "summary": "Automate privacy compliance processes", "knowledgeAcquired": ["Automated consent management", "Data subject rights automation", "Privacy policy enforcement", "Breach notification automation", "Privacy monitoring and reporting"]}
+      ]
+    },
+    {
+      "courseId": "6-019",
+      "courseNumber": 19,
+      "title": "Security Culture and Training",
+      "duration": 3,
+      "description": "Build security culture and awareness",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Awareness Programs", "duration": 1, "summary": "Develop comprehensive security awareness", "knowledgeAcquired": ["Security training program design", "Phishing simulation programs", "Security awareness metrics", "Behavioral change strategies", "Gamification of security training"]},
+        {"stepNumber": 2, "title": "Developer Security Training", "duration": 1, "summary": "Train developers in secure coding", "knowledgeAcquired": ["Secure coding workshops", "Hands-on security labs", "Code review training", "Threat modeling workshops", "Security champion programs"]},
+        {"stepNumber": 3, "title": "Security Culture Transformation", "duration": 1, "summary": "Transform organizational security culture", "knowledgeAcquired": ["Culture assessment and measurement", "Leadership engagement strategies", "Security evangelism", "Incentive programs", "Continuous culture improvement"]}
+      ]
+    },
+    {
+      "courseId": "6-020",
+      "courseNumber": 20,
+      "title": "DevSecOps Capstone Project",
+      "duration": 3,
+      "description": "Implement comprehensive DevSecOps solution",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Architecture Design", "duration": 1, "summary": "Design comprehensive security architecture", "knowledgeAcquired": ["End-to-end security design", "Threat model development", "Security control selection", "Risk assessment and mitigation", "Compliance framework mapping"]},
+        {"stepNumber": 2, "title": "DevSecOps Pipeline Implementation", "duration": 1, "summary": "Implement complete DevSecOps pipeline", "knowledgeAcquired": ["Automated security integration", "Multi-stage security testing", "Security monitoring setup", "Incident response integration", "Continuous security improvement"]},
+        {"stepNumber": 3, "title": "Security Program Optimization", "duration": 1, "summary": "Optimize and mature security program", "knowledgeAcquired": ["Security metrics and KPIs", "Program maturity assessment", "Continuous improvement planning", "Stakeholder communication", "Future security roadmap"]}
+      ]
+    }
+  ]
+}

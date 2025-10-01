@@ -1,0 +1,78 @@
+{
+  "nodeId": "s1-m4",
+  "courseName": "Algorithmics & Data Structures (Foundations)",
+  "totalDuration": 3,
+  "overview": "Develop computational thinking skills by understanding fundamental algorithms and data structures that make software efficient and correct.",
+  "learningObjectives": [
+    "Analyze algorithm complexity using Big O notation",
+    "Implement and compare fundamental sorting algorithms",
+    "Master basic data structures (arrays, lists, stacks, queues)",
+    "Design efficient solutions to computational problems"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Algorithm Analysis & Complexity",
+      "duration": 1,
+      "summary": "Learn to measure and compare algorithm performance using mathematical analysis and Big O notation.",
+      "knowledgeAcquired": [
+        "Big O, Big Θ, and Big Ω notation fundamentals",
+        "Time vs space complexity trade-offs",
+        "Best case, worst case, and average case analysis",
+        "Recursive complexity analysis (Master Theorem basics)",
+        "Empirical performance measurement techniques",
+        "Algorithm design strategies (brute force, divide & conquer)"
+      ],
+      "practicalExercises": [
+        "Measure actual performance of different algorithms",
+        "Calculate Big O for common code patterns",
+        "Compare theoretical vs empirical complexity"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Fundamental Data Structures",
+      "duration": 1,
+      "summary": "Implement core data structures and understand their performance characteristics.",
+      "knowledgeAcquired": [
+        "Arrays vs dynamic arrays (vectors/lists)",
+        "Linked lists (singly, doubly, circular)",
+        "Stacks (LIFO) and queue (FIFO) operations",
+        "Stack applications (expression evaluation, function calls)",
+        "Queue applications (BFS, task scheduling)",
+        "Memory management and pointer manipulation"
+      ],
+      "practicalExercises": [
+        "Implement a dynamic array from scratch",
+        "Build a calculator using stacks for expression evaluation",
+        "Create a task queue system with priority handling"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Sorting Algorithms & Search Techniques",
+      "duration": 1,
+      "summary": "Master classic sorting algorithms and search techniques with hands-on implementation and comparison.",
+      "knowledgeAcquired": [
+        "Comparison-based sorts: bubble, selection, insertion",
+        "Efficient sorting: merge sort, quicksort fundamentals",
+        "Linear search vs binary search on sorted data",
+        "Search optimization techniques and boundary conditions",
+        "Stable vs unstable sorting algorithms",
+        "When to use which algorithm (practical considerations)"
+      ],
+      "practicalExercises": [
+        "Implement and benchmark 5 different sorting algorithms",
+        "Build a binary search with proper edge case handling",
+        "Create a hybrid sort that chooses algorithm based on input size"
+      ]
+    }
+  ],
+  "prerequisites": ["Programming in C (Part 1: Basics)", "Discrete Mathematics"],
+  "assessmentMethod": "Sorting algorithm comparison project with empirical analysis and binary search implementation",
+  "resources": [
+    "Introduction to Algorithms (CLRS) - Chapters 1-6",
+    "Algorithm visualization tools (VisuAlgo)",
+    "Big O Cheat Sheet reference"
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "moduleId": "s2-m2",
+  "moduleName": "Database Fundamentals (SQL + Relational Modeling)",
+  "totalHours": 80,
+  "overview": "Master relational database concepts, SQL programming, and database design principles. Learn to create, query, and manage databases effectively for real-world applications.",
+  "courses": [
+    {
+      "courseId": "2-001",
+      "courseNumber": 1,
+      "title": "Database Concepts and Fundamentals",
+      "duration": 3,
+      "description": "Understand core database concepts and terminology",
+      "steps": [
+        {"stepNumber": 1, "title": "Introduction to Databases", "duration": 1, "summary": "Learn what databases are and why they're essential", "knowledgeAcquired": ["What is a database and DBMS", "Types of databases (relational, NoSQL, etc.)", "Database vs file systems", "Database applications and use cases", "Database terminology and concepts"]},
+        {"stepNumber": 2, "title": "Relational Database Model", "duration": 1, "summary": "Understand the relational model foundation", "knowledgeAcquired": ["Relations, tuples, and attributes", "Primary and foreign keys", "Entity-relationship concepts", "Relational model rules", "Advantages of relational databases"]},
+        {"stepNumber": 3, "title": "Database Management Systems", "duration": 1, "summary": "Explore different DBMS options", "knowledgeAcquired": ["Popular DBMS options (MySQL, PostgreSQL, SQLite)", "DBMS features and capabilities", "Client-server vs embedded databases", "Database licensing considerations", "Choosing the right DBMS"]}
+      ]
+    },
+    {
+      "courseId": "2-002",
+      "courseNumber": 2,
+      "title": "SQL Fundamentals and Syntax",
+      "duration": 3,
+      "description": "Learn SQL basics and query structure",
+      "steps": [
+        {"stepNumber": 1, "title": "SQL Overview and Categories", "duration": 1, "summary": "Understand SQL language structure", "knowledgeAcquired": ["SQL history and standards", "DDL, DML, DCL, and TCL categories", "SQL syntax rules and conventions", "Case sensitivity and naming rules", "SQL comments and formatting"]},
+        {"stepNumber": 2, "title": "Basic SQL Statements", "duration": 1, "summary": "Write simple SQL queries", "knowledgeAcquired": ["SELECT statement structure", "FROM clause and table selection", "Basic WHERE conditions", "Column selection and aliases", "Simple sorting with ORDER BY"]},
+        {"stepNumber": 3, "title": "SQL Data Types", "duration": 1, "summary": "Work with different SQL data types", "knowledgeAcquired": ["Numeric data types", "String/text data types", "Date and time data types", "Boolean and binary types", "NULL values and handling"]}
+      ]
+    },
+    {
+      "courseId": "2-003",
+      "courseNumber": 3,
+      "title": "Creating and Managing Tables",
+      "duration": 3,
+      "description": "Design and create database tables",
+      "steps": [
+        {"stepNumber": 1, "title": "CREATE TABLE Fundamentals", "duration": 1, "summary": "Create basic database tables", "knowledgeAcquired": ["CREATE TABLE syntax", "Column definitions and constraints", "Primary key definition", "NOT NULL and DEFAULT constraints", "Table naming conventions"]},
+        {"stepNumber": 2, "title": "Table Constraints and Integrity", "duration": 1, "summary": "Implement data integrity rules", "knowledgeAcquired": ["CHECK constraints", "UNIQUE constraints", "Foreign key relationships", "Referential integrity", "Constraint naming and management"]},
+        {"stepNumber": 3, "title": "Modifying Table Structure", "duration": 1, "summary": "Alter existing tables safely", "knowledgeAcquired": ["ALTER TABLE operations", "Adding and dropping columns", "Modifying column definitions", "Adding and removing constraints", "DROP TABLE considerations"]}
+      ]
+    },
+    {
+      "courseId": "2-004",
+      "courseNumber": 4,
+      "title": "Basic Data Retrieval with SELECT",
+      "duration": 3,
+      "description": "Master fundamental data querying techniques",
+      "steps": [
+        {"stepNumber": 1, "title": "Simple SELECT Queries", "duration": 1, "summary": "Retrieve data from single tables", "knowledgeAcquired": ["SELECT all columns vs specific columns", "Column aliases and expressions", "Calculated fields", "String concatenation", "Basic arithmetic operations"]},
+        {"stepNumber": 2, "title": "Filtering Data with WHERE", "duration": 1, "summary": "Filter results with conditions", "knowledgeAcquired": ["Comparison operators (=, <>, <, >, <=, >=)", "Logical operators (AND, OR, NOT)", "IN and NOT IN operators", "BETWEEN operator", "IS NULL and IS NOT NULL"]},
+        {"stepNumber": 3, "title": "Sorting and Limiting Results", "duration": 1, "summary": "Control result ordering and size", "knowledgeAcquired": ["ORDER BY single and multiple columns", "ASC and DESC sorting", "LIMIT and OFFSET for pagination", "TOP/FIRST clauses", "Handling NULL values in sorting"]}
+      ]
+    },
+    {
+      "courseId": "2-005",
+      "courseNumber": 5,
+      "title": "String and Pattern Matching",
+      "duration": 3,
+      "description": "Work with text data and pattern matching",
+      "steps": [
+        {"stepNumber": 1, "title": "String Functions and Operations", "duration": 1, "summary": "Manipulate string data", "knowledgeAcquired": ["CONCAT and string concatenation", "SUBSTRING and string extraction", "LENGTH and LEN functions", "UPPER, LOWER, and TRIM functions", "String replacement functions"]},
+        {"stepNumber": 2, "title": "Pattern Matching with LIKE", "duration": 1, "summary": "Find patterns in text data", "knowledgeAcquired": ["LIKE operator with wildcards", "Percent (%) and underscore (_) wildcards", "ESCAPE clause for literal wildcards", "Case sensitivity in pattern matching", "NOT LIKE for exclusion"]},
+        {"stepNumber": 3, "title": "Regular Expressions", "duration": 1, "summary": "Advanced pattern matching techniques", "knowledgeAcquired": ["Regular expression basics", "REGEXP/RLIKE operators", "Common regex patterns", "Character classes and quantifiers", "Regex performance considerations"]}
+      ]
+    },
+    {
+      "courseId": "2-006",
+      "courseNumber": 6,
+      "title": "Working with Dates and Numbers",
+      "duration": 3,
+      "description": "Handle temporal and numeric data effectively",
+      "steps": [
+        {"stepNumber": 1, "title": "Date and Time Functions", "duration": 1, "summary": "Work with temporal data", "knowledgeAcquired": ["Current date/time functions", "Date arithmetic and intervals", "Date formatting and parsing", "Extracting date parts", "Time zone considerations"]},
+        {"stepNumber": 2, "title": "Numeric Functions and Operations", "duration": 1, "summary": "Perform mathematical operations", "knowledgeAcquired": ["Mathematical functions (ROUND, CEIL, FLOOR)", "Aggregate functions preview", "Random number generation", "Mathematical constants", "Precision and scale considerations"]},
+        {"stepNumber": 3, "title": "Data Type Conversion", "duration": 1, "summary": "Convert between different data types", "knowledgeAcquired": ["CAST and CONVERT functions", "Implicit vs explicit conversion", "String to number conversion", "Date conversion and formatting", "Handling conversion errors"]}
+      ]
+    },
+    {
+      "courseId": "2-007",
+      "courseNumber": 7,
+      "title": "Inserting and Modifying Data",
+      "duration": 3,
+      "description": "Add and update data in database tables",
+      "steps": [
+        {"stepNumber": 1, "title": "Inserting Data with INSERT", "duration": 1, "summary": "Add new records to tables", "knowledgeAcquired": ["INSERT INTO syntax", "Inserting specific vs all columns", "Multiple row inserts", "INSERT with subqueries", "Default values and auto-increment"]},
+        {"stepNumber": 2, "title": "Updating Existing Data", "duration": 1, "summary": "Modify existing records safely", "knowledgeAcquired": ["UPDATE statement syntax", "WHERE clause in updates", "Multiple column updates", "UPDATE with joins", "Safe update practices"]},
+        {"stepNumber": 3, "title": "Deleting Data Safely", "duration": 1, "summary": "Remove records from tables", "knowledgeAcquired": ["DELETE statement syntax", "WHERE clause importance in DELETE", "Cascading deletes", "TRUNCATE vs DELETE", "Backup before deletion strategies"]}
+      ]
+    },
+    {
+      "courseId": "2-008",
+      "courseNumber": 8,
+      "title": "Aggregate Functions and Grouping",
+      "duration": 3,
+      "description": "Summarize and analyze data with aggregations",
+      "steps": [
+        {"stepNumber": 1, "title": "Basic Aggregate Functions", "duration": 1, "summary": "Calculate summary statistics", "knowledgeAcquired": ["COUNT, SUM, AVG functions", "MIN and MAX functions", "Handling NULL values in aggregates", "COUNT(*) vs COUNT(column)", "DISTINCT with aggregates"]},
+        {"stepNumber": 2, "title": "GROUP BY Fundamentals", "duration": 1, "summary": "Group data for aggregation", "knowledgeAcquired": ["GROUP BY clause syntax", "Grouping by single and multiple columns", "SELECT clause rules with GROUP BY", "Common GROUP BY patterns", "Performance considerations"]},
+        {"stepNumber": 3, "title": "Filtering Groups with HAVING", "duration": 1, "summary": "Filter aggregated results", "knowledgeAcquired": ["HAVING vs WHERE differences", "HAVING with aggregate conditions", "Complex HAVING conditions", "Order of execution: WHERE, GROUP BY, HAVING", "Performance optimization tips"]}
+      ]
+    },
+    {
+      "courseId": "2-009",
+      "courseNumber": 9,
+      "title": "Advanced Aggregation Techniques",
+      "duration": 3,
+      "description": "Master complex aggregation and analytical functions",
+      "steps": [
+        {"stepNumber": 1, "title": "Window Functions Introduction", "duration": 1, "summary": "Learn analytical window functions", "knowledgeAcquired": ["Window function concept", "OVER clause syntax", "ROW_NUMBER, RANK, DENSE_RANK", "Partitioning and ordering", "Window frames basics"]},
+        {"stepNumber": 2, "title": "Rolling Calculations", "duration": 1, "summary": "Implement moving averages and totals", "knowledgeAcquired": ["Running totals and averages", "LAG and LEAD functions", "FIRST_VALUE and LAST_VALUE", "Window frame specifications", "Performance with large datasets"]},
+        {"stepNumber": 3, "title": "Advanced Grouping", "duration": 1, "summary": "Use advanced grouping techniques", "knowledgeAcquired": ["ROLLUP and CUBE operations", "GROUPING SETS", "Subtotals and grand totals", "GROUPING function", "Hierarchical data analysis"]}
+      ]
+    },
+    {
+      "courseId": "2-010",
+      "courseNumber": 10,
+      "title": "Table Joins and Relationships",
+      "duration": 3,
+      "description": "Combine data from multiple tables",
+      "steps": [
+        {"stepNumber": 1, "title": "Inner Joins", "duration": 1, "summary": "Join tables on matching conditions", "knowledgeAcquired": ["INNER JOIN syntax", "Join conditions with ON clause", "Equijoins and non-equijoins", "Table aliases in joins", "Multiple table joins"]},
+        {"stepNumber": 2, "title": "Outer Joins", "duration": 1, "summary": "Include unmatched rows in results", "knowledgeAcquired": ["LEFT, RIGHT, and FULL OUTER JOINs", "Understanding NULL values in outer joins", "When to use each join type", "Join order and performance", "Filtering in outer joins"]},
+        {"stepNumber": 3, "title": "Special Join Types", "duration": 1, "summary": "Use specialized join techniques", "knowledgeAcquired": ["Self joins and recursive relationships", "Cross joins and Cartesian products", "Natural joins and using clause", "Semi-joins and anti-joins", "Join performance optimization"]}
+      ]
+    },
+    {
+      "courseId": "2-011",
+      "courseNumber": 11,
+      "title": "Subqueries and Nested Queries",
+      "duration": 3,
+      "description": "Write complex queries with subqueries",
+      "steps": [
+        {"stepNumber": 1, "title": "Basic Subqueries", "duration": 1, "summary": "Use subqueries in different clauses", "knowledgeAcquired": ["Subquery in WHERE clause", "Subquery in SELECT clause", "Subquery in FROM clause", "Single-row vs multiple-row subqueries", "Correlated vs non-correlated subqueries"]},
+        {"stepNumber": 2, "title": "Advanced Subquery Operators", "duration": 1, "summary": "Use specialized subquery operators", "knowledgeAcquired": ["EXISTS and NOT EXISTS", "IN and NOT IN with subqueries", "ANY, ALL, and SOME operators", "Subquery performance considerations", "Converting subqueries to joins"]},
+        {"stepNumber": 3, "title": "Common Table Expressions", "duration": 1, "summary": "Use CTEs for complex queries", "knowledgeAcquired": ["WITH clause and CTE syntax", "Recursive CTEs", "Multiple CTEs in one query", "CTE vs subquery comparison", "CTE performance characteristics"]}
+      ]
+    },
+    {
+      "courseId": "2-012",
+      "courseNumber": 12,
+      "title": "Database Design Principles",
+      "duration": 3,
+      "description": "Learn fundamental database design concepts",
+      "steps": [
+        {"stepNumber": 1, "title": "Entity-Relationship Modeling", "duration": 1, "summary": "Design data models with ER diagrams", "knowledgeAcquired": ["Entities, attributes, and relationships", "One-to-one, one-to-many, many-to-many relationships", "ER diagram notation", "Weak entities and identifying relationships", "Business rule representation"]},
+        {"stepNumber": 2, "title": "Logical Database Design", "duration": 1, "summary": "Convert conceptual models to logical design", "knowledgeAcquired": ["ER to relational mapping", "Table and column naming conventions", "Data type selection criteria", "Constraint implementation", "Logical model documentation"]},
+        {"stepNumber": 3, "title": "Physical Database Design", "duration": 1, "summary": "Optimize for performance and storage", "knowledgeAcquired": ["Physical storage considerations", "Index planning and design", "Partitioning strategies", "Storage and performance trade-offs", "Database file organization"]}
+      ]
+    },
+    {
+      "courseId": "2-013",
+      "courseNumber": 13,
+      "title": "Normalization and Data Integrity",
+      "duration": 3,
+      "description": "Organize data to reduce redundancy and ensure integrity",
+      "steps": [
+        {"stepNumber": 1, "title": "First and Second Normal Forms", "duration": 1, "summary": "Eliminate basic redundancy", "knowledgeAcquired": ["First Normal Form (1NF) rules", "Atomic values and repeating groups", "Second Normal Form (2NF) rules", "Partial dependency elimination", "Primary key importance"]},
+        {"stepNumber": 2, "title": "Third Normal Form and Beyond", "duration": 1, "summary": "Advanced normalization techniques", "knowledgeAcquired": ["Third Normal Form (3NF) rules", "Transitive dependency elimination", "Boyce-Codd Normal Form (BCNF)", "Higher normal forms overview", "When to stop normalizing"]},
+        {"stepNumber": 3, "title": "Denormalization and Trade-offs", "duration": 1, "summary": "Balance normalization with performance", "knowledgeAcquired": ["Reasons for denormalization", "Performance vs storage trade-offs", "Controlled redundancy", "Materialized views", "Maintenance overhead considerations"]}
+      ]
+    },
+    {
+      "courseId": "2-014",
+      "courseNumber": 14,
+      "title": "Indexes and Query Optimization",
+      "duration": 3,
+      "description": "Improve query performance with proper indexing",
+      "steps": [
+        {"stepNumber": 1, "title": "Index Fundamentals", "duration": 1, "summary": "Understand how indexes work", "knowledgeAcquired": ["What are indexes and how they work", "Clustered vs non-clustered indexes", "Index storage and structure", "Primary key automatic indexing", "Index overhead and maintenance"]},
+        {"stepNumber": 2, "title": "Creating and Managing Indexes", "duration": 1, "summary": "Design effective indexing strategies", "knowledgeAcquired": ["CREATE INDEX syntax", "Single-column vs composite indexes", "Unique indexes and constraints", "Partial and conditional indexes", "Dropping and rebuilding indexes"]},
+        {"stepNumber": 3, "title": "Query Performance Analysis", "duration": 1, "summary": "Analyze and optimize query performance", "knowledgeAcquired": ["Query execution plans", "Index usage analysis", "Performance monitoring tools", "Query optimization techniques", "When indexes help vs hurt"]}
+      ]
+    },
+    {
+      "courseId": "2-015",
+      "courseNumber": 15,
+      "title": "Views and Virtual Tables",
+      "duration": 3,
+      "description": "Create and manage database views",
+      "steps": [
+        {"stepNumber": 1, "title": "Creating and Using Views", "duration": 1, "summary": "Implement virtual tables with views", "knowledgeAcquired": ["CREATE VIEW syntax", "View vs table differences", "Simple and complex views", "View naming conventions", "Security benefits of views"]},
+        {"stepNumber": 2, "title": "Updatable Views", "duration": 1, "summary": "Modify data through views", "knowledgeAcquired": ["When views are updatable", "INSERT, UPDATE, DELETE through views", "View update restrictions", "INSTEAD OF triggers", "Data validation in views"]},
+        {"stepNumber": 3, "title": "Advanced View Concepts", "duration": 1, "summary": "Implement advanced view features", "knowledgeAcquired": ["Materialized views", "Indexed views", "View dependencies", "View performance considerations", "Views in database security"]}
+      ]
+    },
+    {
+      "courseId": "2-016",
+      "courseNumber": 16,
+      "title": "Stored Procedures and Functions",
+      "duration": 3,
+      "description": "Create reusable database code",
+      "steps": [
+        {"stepNumber": 1, "title": "Introduction to Stored Procedures", "duration": 1, "summary": "Create and execute stored procedures", "knowledgeAcquired": ["Stored procedure benefits", "CREATE PROCEDURE syntax", "Input and output parameters", "Calling stored procedures", "Procedure vs function differences"]},
+        {"stepNumber": 2, "title": "Control Flow in Procedures", "duration": 1, "summary": "Implement logic in database code", "knowledgeAcquired": ["IF-ELSE statements", "WHILE and FOR loops", "CASE statements", "Exception handling", "Variable declaration and scope"]},
+        {"stepNumber": 3, "title": "User-Defined Functions", "duration": 1, "summary": "Create custom database functions", "knowledgeAcquired": ["Scalar vs table-valued functions", "CREATE FUNCTION syntax", "Function parameters and return types", "Deterministic vs non-deterministic functions", "Function performance considerations"]}
+      ]
+    },
+    {
+      "courseId": "2-017",
+      "courseNumber": 17,
+      "title": "Triggers and Automated Actions",
+      "duration": 3,
+      "description": "Implement automated database responses",
+      "steps": [
+        {"stepNumber": 1, "title": "Trigger Fundamentals", "duration": 1, "summary": "Understand trigger concepts and types", "knowledgeAcquired": ["What are triggers and when to use them", "DML triggers (INSERT, UPDATE, DELETE)", "DDL and logon triggers", "Trigger timing (BEFORE, AFTER, INSTEAD OF)", "Trigger security considerations"]},
+        {"stepNumber": 2, "title": "Creating and Managing Triggers", "duration": 1, "summary": "Implement trigger logic", "knowledgeAcquired": ["CREATE TRIGGER syntax", "Accessing OLD and NEW values", "Multiple triggers on same table", "Trigger execution order", "Disabling and dropping triggers"]},
+        {"stepNumber": 3, "title": "Trigger Best Practices", "duration": 1, "summary": "Use triggers effectively and safely", "knowledgeAcquired": ["When to use triggers vs application logic", "Performance impact of triggers", "Avoiding recursive triggers", "Error handling in triggers", "Trigger documentation and maintenance"]}
+      ]
+    },
+    {
+      "courseId": "2-018",
+      "courseNumber": 18,
+      "title": "Database Security and User Management",
+      "duration": 3,
+      "description": "Secure databases and manage user access",
+      "steps": [
+        {"stepNumber": 1, "title": "User Accounts and Authentication", "duration": 1, "summary": "Manage database users and authentication", "knowledgeAcquired": ["Creating and managing user accounts", "Password policies and management", "Authentication methods", "User account best practices", "Account lockout and security"]},
+        {"stepNumber": 2, "title": "Privileges and Permissions", "duration": 1, "summary": "Control access to database objects", "knowledgeAcquired": ["GRANT and REVOKE statements", "Object-level permissions", "System privileges", "Role-based access control", "Principle of least privilege"]},
+        {"stepNumber": 3, "title": "Database Security Best Practices", "duration": 1, "summary": "Implement comprehensive security measures", "knowledgeAcquired": ["SQL injection prevention", "Data encryption strategies", "Audit trails and logging", "Connection security", "Regular security assessments"]}
+      ]
+    },
+    {
+      "courseId": "2-019",
+      "courseNumber": 19,
+      "title": "Backup and Recovery Strategies",
+      "duration": 3,
+      "description": "Protect data with backup and recovery planning",
+      "steps": [
+        {"stepNumber": 1, "title": "Backup Types and Strategies", "duration": 1, "summary": "Plan comprehensive backup strategies", "knowledgeAcquired": ["Full, incremental, and differential backups", "Backup scheduling and automation", "Hot vs cold backups", "Backup storage considerations", "Testing backup integrity"]},
+        {"stepNumber": 2, "title": "Recovery Planning and Procedures", "duration": 1, "summary": "Implement recovery procedures", "knowledgeAcquired": ["Recovery time and point objectives", "Point-in-time recovery", "Recovery scenarios and procedures", "Database repair and consistency checks", "Disaster recovery planning"]},
+        {"stepNumber": 3, "title": "High Availability and Replication", "duration": 1, "summary": "Ensure database availability", "knowledgeAcquired": ["Replication concepts and types", "Failover and clustering", "Load balancing strategies", "Monitoring and alerting", "Business continuity planning"]}
+      ]
+    },
+    {
+      "courseId": "2-020",
+      "courseNumber": 20,
+      "title": "Database Performance Monitoring",
+      "duration": 3,
+      "description": "Monitor and optimize database performance",
+      "steps": [
+        {"stepNumber": 1, "title": "Performance Metrics and Monitoring", "duration": 1, "summary": "Track key performance indicators", "knowledgeAcquired": ["Key performance metrics", "Monitoring tools and utilities", "Performance baselines", "Alert thresholds and notifications", "Regular performance reviews"]},
+        {"stepNumber": 2, "title": "Query Performance Analysis", "duration": 1, "summary": "Identify and resolve performance issues", "knowledgeAcquired": ["Slow query identification", "Execution plan analysis", "Resource usage monitoring", "Lock and blocking analysis", "Performance tuning techniques"]},
+        {"stepNumber": 3, "title": "Capacity Planning and Scaling", "duration": 1, "summary": "Plan for future growth", "knowledgeAcquired": ["Capacity planning methodologies", "Growth trend analysis", "Hardware scaling considerations", "Vertical vs horizontal scaling", "Cost-benefit analysis"]}
+      ]
+    },
+    {
+      "courseId": "2-021",
+      "courseNumber": 21,
+      "title": "Transaction Management and ACID Properties",
+      "duration": 3,
+      "description": "Ensure data consistency with transactions",
+      "steps": [
+        {"stepNumber": 1, "title": "Transaction Fundamentals", "duration": 1, "summary": "Understand transaction concepts", "knowledgeAcquired": ["What are transactions", "ACID properties (Atomicity, Consistency, Isolation, Durability)", "Transaction boundaries", "Auto-commit vs explicit transactions", "Transaction logs and recovery"]},
+        {"stepNumber": 2, "title": "Transaction Control Statements", "duration": 1, "summary": "Manage transactions explicitly", "knowledgeAcquired": ["BEGIN, COMMIT, ROLLBACK statements", "Savepoints and partial rollbacks", "Transaction nesting", "Error handling in transactions", "Long-running transaction considerations"]},
+        {"stepNumber": 3, "title": "Concurrency and Locking", "duration": 1, "summary": "Handle concurrent access", "knowledgeAcquired": ["Isolation levels and phenomena", "Lock types and granularity", "Deadlock detection and resolution", "Optimistic vs pessimistic locking", "Performance impact of locking"]}
+      ]
+    },
+    {
+      "courseId": "2-022",
+      "courseNumber": 22,
+      "title": "Database Integration and APIs",
+      "duration": 3,
+      "description": "Connect databases to applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Database Connectivity", "duration": 1, "summary": "Connect applications to databases", "knowledgeAcquired": ["Database drivers and connectors", "Connection strings and parameters", "Connection pooling", "Connection security", "Error handling in connections"]},
+        {"stepNumber": 2, "title": "Database APIs and ORMs", "duration": 1, "summary": "Use database abstraction layers", "knowledgeAcquired": ["SQL vs NoSQL APIs", "Object-Relational Mapping (ORM) concepts", "Query builders and frameworks", "Database abstraction benefits", "Performance considerations"]},
+        {"stepNumber": 3, "title": "Data Import and Export", "duration": 1, "summary": "Transfer data between systems", "knowledgeAcquired": ["CSV and delimited file handling", "XML and JSON data exchange", "ETL (Extract, Transform, Load) basics", "Data validation during import", "Bulk data operations"]}
+      ]
+    },
+    {
+      "courseId": "2-023",
+      "courseNumber": 23,
+      "title": "Data Warehousing and Analytics",
+      "duration": 3,
+      "description": "Design databases for analytical workloads",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Warehouse Concepts", "duration": 1, "summary": "Understand analytical database design", "knowledgeAcquired": ["OLTP vs OLAP differences", "Data warehouse architecture", "Star and snowflake schemas", "Fact and dimension tables", "Slowly changing dimensions"]},
+        {"stepNumber": 2, "title": "ETL and Data Pipeline Design", "duration": 1, "summary": "Move data for analytics", "knowledgeAcquired": ["ETL process design", "Data cleansing and transformation", "Incremental vs full loads", "Data quality and validation", "Pipeline monitoring and error handling"]},
+        {"stepNumber": 3, "title": "Analytical Queries and Reporting", "duration": 1, "summary": "Query data for business insights", "knowledgeAcquired": ["Dimensional query patterns", "Aggregation and summarization", "Time-series analysis", "Reporting and dashboard design", "Performance optimization for analytics"]}
+      ]
+    },
+    {
+      "courseId": "2-024",
+      "courseNumber": 24,
+      "title": "Advanced SQL Techniques",
+      "duration": 3,
+      "description": "Master advanced SQL programming techniques",
+      "steps": [
+        {"stepNumber": 1, "title": "Advanced Analytical Functions", "duration": 1, "summary": "Use sophisticated analytical capabilities", "knowledgeAcquired": ["Percentile and statistical functions", "Advanced window functions", "Pivot and unpivot operations", "Hierarchical queries", "Recursive common table expressions"]},
+        {"stepNumber": 2, "title": "Dynamic SQL and Metaprogramming", "duration": 1, "summary": "Generate SQL code programmatically", "knowledgeAcquired": ["Dynamic SQL construction", "Parameterized queries", "SQL injection prevention", "Metadata queries", "Code generation techniques"]},
+        {"stepNumber": 3, "title": "Performance Optimization Techniques", "duration": 1, "summary": "Optimize complex queries", "knowledgeAcquired": ["Query rewriting techniques", "Hint usage and query plans", "Parallel query execution", "Memory and disk optimization", "Advanced indexing strategies"]}
+      ]
+    },
+    {
+      "courseId": "2-025",
+      "courseNumber": 25,
+      "title": "Database Administration Essentials",
+      "duration": 3,
+      "description": "Learn core database administration tasks",
+      "steps": [
+        {"stepNumber": 1, "title": "Database Installation and Configuration", "duration": 1, "summary": "Set up database systems", "knowledgeAcquired": ["Installation planning and prerequisites", "Configuration file management", "Memory and storage configuration", "Network and security setup", "Initial database creation"]},
+        {"stepNumber": 2, "title": "Maintenance and Monitoring", "duration": 1, "summary": "Maintain database health", "knowledgeAcquired": ["Regular maintenance tasks", "Statistics updates and optimization", "Log file management", "Space management", "Health monitoring and alerting"]},
+        {"stepNumber": 3, "title": "Troubleshooting and Problem Resolution", "duration": 1, "summary": "Diagnose and resolve issues", "knowledgeAcquired": ["Common database problems", "Diagnostic tools and techniques", "Log analysis and interpretation", "Performance troubleshooting", "When to seek expert help"]}
+      ]
+    },
+    {
+      "courseId": "2-026",
+      "courseNumber": 26,
+      "title": "Database Development Best Practices",
+      "duration": 3,
+      "description": "Follow industry best practices for database development",
+      "steps": [
+        {"stepNumber": 1, "title": "Development Methodology", "duration": 1, "summary": "Apply structured development approaches", "knowledgeAcquired": ["Database development lifecycle", "Version control for database objects", "Testing strategies for databases", "Code review processes", "Documentation standards"]},
+        {"stepNumber": 2, "title": "Standards and Conventions", "duration": 1, "summary": "Follow consistent naming and coding standards", "knowledgeAcquired": ["Naming conventions for objects", "SQL coding standards", "Comment and documentation guidelines", "Error handling standards", "Code organization principles"]},
+        {"stepNumber": 3, "title": "Quality Assurance and Testing", "duration": 1, "summary": "Ensure database quality and reliability", "knowledgeAcquired": ["Unit testing for database code", "Integration testing strategies", "Performance testing approaches", "Data validation techniques", "Continuous integration for databases"]}
+      ]
+    },
+    {
+      "courseId": "2-027",
+      "courseNumber": 27,
+      "title": "Blog Database Project - Complete Implementation",
+      "duration": 2,
+      "description": "Design and implement a complete blog database system",
+      "steps": [
+        {"stepNumber": 1, "title": "Blog Database Design and Implementation", "duration": 1, "summary": "Create a complete blog database from scratch", "knowledgeAcquired": ["Requirements analysis and modeling", "Table design with proper relationships", "Constraint implementation", "Sample data creation", "Testing and validation"]},
+        {"stepNumber": 2, "title": "Advanced Features and Optimization", "duration": 1, "summary": "Add advanced features and optimize performance", "knowledgeAcquired": ["Search functionality implementation", "User role and permission system", "Comment threading and moderation", "Performance optimization", "Backup and maintenance procedures"]}
+      ]
+    }
+  ]
+}

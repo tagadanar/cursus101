@@ -1,0 +1,78 @@
+{
+  "nodeId": "s3-m8",
+  "courseName": "Git Advanced & Team Practices",
+  "totalDuration": 3,
+  "overview": "Master advanced Git techniques for large-scale projects including submodules, hooks, conflict resolution, and enterprise-level team collaboration workflows.",
+  "learningObjectives": [
+    "Manage complex multi-repository projects with Git submodules",
+    "Implement automated workflows with Git hooks and CI integration",
+    "Handle sophisticated merge conflicts and repository recovery",
+    "Lead technical teams with advanced collaboration practices"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Advanced Repository Management",
+      "duration": 1,
+      "summary": "Master complex repository structures and advanced Git operations for enterprise-level projects.",
+      "knowledgeAcquired": [
+        "Git submodules for multi-repo project management",
+        "Git subtrees as alternative to submodules",
+        "Repository mirroring and backup strategies",
+        "Large file handling with Git LFS",
+        "Repository cleanup and history optimization",
+        "Monorepo vs multi-repo architectural decisions"
+      ],
+      "practicalExercises": [
+        "Set up multi-repo project with submodules",
+        "Implement repository backup and mirroring",
+        "Optimize repository size and performance"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Git Hooks & Automation",
+      "duration": 1,
+      "summary": "Implement automated quality gates and workflow automation using Git hooks and CI integration.",
+      "knowledgeAcquired": [
+        "Client-side hooks: pre-commit, pre-push, post-merge",
+        "Server-side hooks: pre-receive, post-receive, update",
+        "Hook scripting for code quality enforcement",
+        "Integration with CI/CD systems and external tools",
+        "Automated code formatting and linting",
+        "Security scanning and vulnerability checking"
+      ],
+      "practicalExercises": [
+        "Create pre-commit hooks for code quality checks",
+        "Set up automated testing on push with hooks",
+        "Implement security scanning in Git workflow"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Advanced Conflict Resolution & Team Leadership",
+      "duration": 1,
+      "summary": "Handle complex merge scenarios and lead development teams with advanced Git practices.",
+      "knowledgeAcquired": [
+        "Complex three-way merge conflict resolution",
+        "Interactive rebase and history editing",
+        "Git bisect for automated bug hunting",
+        "Repository disaster recovery and data restoration",
+        "Team workflow design and enforcement",
+        "Code review processes and quality standards"
+      ],
+      "practicalExercises": [
+        "Resolve complex multi-file merge conflicts",
+        "Lead multi-repo project with team collaboration",
+        "Implement enterprise Git workflow with quality gates"
+      ]
+    }
+  ],
+  "prerequisites": ["Git & Collaboration", "Containers & DevOps Foundations", "OOP & Design Patterns"],
+  "assessmentMethod": "Manage multi-repo project with main + API + frontend and conduct comprehensive peer reviews",
+  "resources": [
+    "Pro Git book - Expert-level chapters",
+    "Git internals and advanced workflows",
+    "Enterprise Git workflow documentation"
+  ]
+}

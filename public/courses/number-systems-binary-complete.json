@@ -1,0 +1,488 @@
+{
+  "moduleId": "s1-m6",
+  "moduleName": "Number Systems & Binary Arithmetic",
+  "totalHours": 30,
+  "overview": "Master number systems, binary arithmetic, and digital data representation essential for computer science. Learn to work with different number bases, implement arithmetic algorithms, and understand how computers process numerical data.",
+  "courses": [
+    {
+      "courseId": "6-001",
+      "courseNumber": 1,
+      "title": "Number System Fundamentals",
+      "duration": 3,
+      "description": "Master different number systems and base conversions",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Positional Number Systems",
+          "duration": 1,
+          "summary": "Understand positional notation and place value systems",
+          "knowledgeAcquired": [
+            "Decimal (base-10) system fundamentals",
+            "Positional notation principles",
+            "Place value and weight calculation",
+            "Polynomial representation of numbers",
+            "General base-n number systems"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Binary and Octal Systems",
+          "duration": 1,
+          "summary": "Master binary (base-2) and octal (base-8) systems",
+          "knowledgeAcquired": [
+            "Binary number system principles",
+            "Binary counting and place values",
+            "Octal number system and notation",
+            "Binary to octal conversion shortcuts",
+            "Practical applications of binary/octal"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Hexadecimal System and Applications",
+          "duration": 1,
+          "summary": "Master hexadecimal (base-16) system",
+          "knowledgeAcquired": [
+            "Hexadecimal notation and digits (0-F)",
+            "Hex counting and arithmetic basics",
+            "Binary to hexadecimal conversion",
+            "Memory addressing with hexadecimal",
+            "Color codes and hex applications"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "6-002",
+      "courseNumber": 2,
+      "title": "Base Conversion Algorithms",
+      "duration": 3,
+      "description": "Implement efficient algorithms for number base conversions",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Decimal to Binary Conversion",
+          "duration": 1,
+          "summary": "Implement algorithms for decimal to binary conversion",
+          "knowledgeAcquired": [
+            "Division by 2 method implementation",
+            "Remainder collection algorithm",
+            "Recursive conversion approach",
+            "Handling fractional numbers",
+            "Optimization techniques for conversion"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Binary to Decimal Conversion",
+          "duration": 1,
+          "summary": "Master binary to decimal conversion methods",
+          "knowledgeAcquired": [
+            "Powers of 2 multiplication method",
+            "Horner's method for efficiency",
+            "Bit manipulation techniques",
+            "Handling large binary numbers",
+            "Fractional binary conversion"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "General Base Conversion",
+          "duration": 1,
+          "summary": "Implement conversions between arbitrary bases",
+          "knowledgeAcquired": [
+            "Generic base conversion algorithm",
+            "Direct conversion between non-decimal bases",
+            "Efficiency analysis of conversion methods",
+            "Error handling and validation",
+            "Conversion accuracy considerations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "6-003",
+      "courseNumber": 3,
+      "title": "Binary Arithmetic Operations",
+      "duration": 3,
+      "description": "Master fundamental binary arithmetic operations",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Binary Addition and Subtraction",
+          "duration": 1,
+          "summary": "Implement binary addition and subtraction algorithms",
+          "knowledgeAcquired": [
+            "Binary addition rules and carry handling",
+            "Multi-bit addition implementation",
+            "Binary subtraction using borrowing",
+            "Two's complement subtraction method",
+            "Overflow detection and handling"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Binary Multiplication Algorithms",
+          "duration": 1,
+          "summary": "Implement various binary multiplication methods",
+          "knowledgeAcquired": [
+            "Shift-and-add multiplication algorithm",
+            "Booth's multiplication algorithm",
+            "Array multiplier implementation",
+            "Partial product generation",
+            "Multiplication optimization techniques"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Binary Division Methods",
+          "duration": 1,
+          "summary": "Master binary division algorithms",
+          "knowledgeAcquired": [
+            "Long division in binary",
+            "Restoring division algorithm",
+            "Non-restoring division method",
+            "Quotient and remainder calculation",
+            "Division by zero handling"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "6-004",
+      "courseNumber": 4,
+      "title": "Signed Number Representation",
+      "duration": 3,
+      "description": "Master different methods for representing signed numbers",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Sign-Magnitude Representation",
+          "duration": 1,
+          "summary": "Understand sign-magnitude number representation",
+          "knowledgeAcquired": [
+            "Sign bit and magnitude encoding",
+            "Positive and negative number representation",
+            "Arithmetic operations with sign-magnitude",
+            "Zero representation issues",
+            "Range and precision limitations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "One's Complement System",
+          "duration": 1,
+          "summary": "Master one's complement representation",
+          "knowledgeAcquired": [
+            "One's complement formation rules",
+            "Arithmetic operations in one's complement",
+            "End-around carry handling",
+            "Dual zero problem",
+            "Comparison with other systems"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Two's Complement Mastery",
+          "duration": 1,
+          "summary": "Master the standard two's complement system",
+          "knowledgeAcquired": [
+            "Two's complement formation algorithm",
+            "Arithmetic operations simplification",
+            "Overflow detection methods",
+            "Range calculation for n-bit numbers",
+            "Hardware implementation advantages"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "6-005",
+      "courseNumber": 5,
+      "title": "Floating-Point Number Systems",
+      "duration": 3,
+      "description": "Master floating-point representation and arithmetic",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Floating-Point Representation",
+          "duration": 1,
+          "summary": "Understand IEEE 754 floating-point format",
+          "knowledgeAcquired": [
+            "Scientific notation in binary",
+            "Sign, exponent, and mantissa fields",
+            "IEEE 754 single and double precision",
+            "Normalized and denormalized numbers",
+            "Special values (infinity, NaN)"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Floating-Point Arithmetic",
+          "duration": 1,
+          "summary": "Implement floating-point arithmetic operations",
+          "knowledgeAcquired": [
+            "Floating-point addition algorithm",
+            "Mantissa alignment and normalization",
+            "Floating-point multiplication method",
+            "Division algorithm implementation",
+            "Rounding modes and precision control"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Precision and Error Analysis",
+          "duration": 1,
+          "summary": "Analyze floating-point precision and errors",
+          "knowledgeAcquired": [
+            "Representational errors and precision limits",
+            "Accumulation of rounding errors",
+            "Catastrophic cancellation problems",
+            "Numerical stability considerations",
+            "Error minimization techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "6-006",
+      "courseNumber": 6,
+      "title": "Boolean Algebra and Logic Operations",
+      "duration": 3,
+      "description": "Master Boolean algebra and digital logic operations",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Boolean Algebra Fundamentals",
+          "duration": 1,
+          "summary": "Master Boolean algebra laws and operations",
+          "knowledgeAcquired": [
+            "Boolean variables and constants",
+            "Basic Boolean operations (AND, OR, NOT)",
+            "Boolean algebra laws and theorems",
+            "De Morgan's laws application",
+            "Boolean expression simplification"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Bitwise Operations Implementation",
+          "duration": 1,
+          "summary": "Implement bitwise operations and applications",
+          "knowledgeAcquired": [
+            "Bitwise AND, OR, XOR operations",
+            "Bit shifting (left and right)",
+            "Bit rotation and circular shifts",
+            "Bit masking techniques",
+            "Flag manipulation using bitwise ops"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Logic Circuit Design",
+          "duration": 1,
+          "summary": "Design and analyze digital logic circuits",
+          "knowledgeAcquired": [
+            "Truth table to circuit conversion",
+            "Logic gate implementation",
+            "Combinational circuit design",
+            "Circuit optimization techniques",
+            "Karnaugh map simplification"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "6-007",
+      "courseNumber": 7,
+      "title": "Data Representation and Encoding",
+      "duration": 3,
+      "description": "Master different data encoding and representation schemes",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Character Encoding Systems",
+          "duration": 1,
+          "summary": "Understand character encoding and text representation",
+          "knowledgeAcquired": [
+            "ASCII character encoding",
+            "Unicode and UTF-8 encoding",
+            "Extended ASCII and code pages",
+            "Character set conversion algorithms",
+            "Text processing considerations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Binary Coded Decimal (BCD)",
+          "duration": 1,
+          "summary": "Master BCD and packed decimal representations",
+          "knowledgeAcquired": [
+            "BCD encoding principles",
+            "Packed and unpacked BCD formats",
+            "BCD arithmetic operations",
+            "BCD to binary conversion",
+            "Applications in financial calculations"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Gray Code and Alternative Encodings",
+          "duration": 1,
+          "summary": "Explore specialized encoding schemes",
+          "knowledgeAcquired": [
+            "Gray code properties and generation",
+            "Binary to Gray code conversion",
+            "Error minimization with Gray code",
+            "Excess-3 and other BCD variants",
+            "Application-specific encodings"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "6-008",
+      "courseNumber": 8,
+      "title": "Computer Arithmetic Algorithms",
+      "duration": 3,
+      "description": "Implement advanced computer arithmetic algorithms",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fast Multiplication Algorithms",
+          "duration": 1,
+          "summary": "Implement efficient multiplication algorithms",
+          "knowledgeAcquired": [
+            "Karatsuba multiplication algorithm",
+            "Wallace tree multiplier concepts",
+            "Parallel multiplication techniques",
+            "Multiplication algorithm complexity",
+            "Hardware vs software trade-offs"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Division Algorithm Optimization",
+          "duration": 1,
+          "summary": "Master advanced division algorithms",
+          "knowledgeAcquired": [
+            "Newton-Raphson division method",
+            "Goldschmidt division algorithm",
+            "SRT division techniques",
+            "Division speedup techniques",
+            "Reciprocal approximation methods"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Square Root and Transcendental Functions",
+          "duration": 1,
+          "summary": "Implement square root and other mathematical functions",
+          "knowledgeAcquired": [
+            "Binary square root algorithms",
+            "CORDIC algorithm implementation",
+            "Taylor series computation",
+            "Lookup table methods",
+            "Function approximation techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "6-009",
+      "courseNumber": 9,
+      "title": "Error Detection and Correction",
+      "duration": 3,
+      "description": "Master error detection and correction in digital systems",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Parity and Simple Error Detection",
+          "duration": 1,
+          "summary": "Implement basic error detection schemes",
+          "knowledgeAcquired": [
+            "Even and odd parity calculation",
+            "Parity bit generation and checking",
+            "Checksum calculation methods",
+            "Simple error detection limitations",
+            "Multi-dimensional parity schemes"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Hamming Codes",
+          "duration": 1,
+          "summary": "Implement Hamming error correction codes",
+          "knowledgeAcquired": [
+            "Hamming code construction principles",
+            "Single error correction implementation",
+            "Hamming distance calculation",
+            "Syndrome decoding algorithms",
+            "Extended Hamming codes (SECDED)"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Error Correction Codes",
+          "duration": 1,
+          "summary": "Explore advanced error correction techniques",
+          "knowledgeAcquired": [
+            "Cyclic redundancy check (CRC) algorithms",
+            "Reed-Solomon code basics",
+            "Block vs convolutional codes",
+            "Forward error correction (FEC)",
+            "Error correction performance analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "6-010",
+      "courseNumber": 10,
+      "title": "Bit Manipulation Techniques",
+      "duration": 3,
+      "description": "Master advanced bit manipulation and optimization techniques",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Fundamental Bit Manipulation",
+          "duration": 1,
+          "summary": "Master basic bit manipulation operations",
+          "knowledgeAcquired": [
+            "Setting and clearing individual bits",
+            "Bit testing and toggling",
+            "Bit counting algorithms",
+            "Finding first/last set bit",
+            "Bit reversal techniques"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Advanced Bit Tricks",
+          "duration": 1,
+          "summary": "Learn advanced bit manipulation tricks",
+          "knowledgeAcquired": [
+            "Power of 2 detection and manipulation",
+            "Bit-parallel algorithms",
+            "Population count optimization",
+            "Bit interleaving and deinterleaving",
+            "Gray code manipulation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Bitwise Algorithm Optimization",
+          "duration": 1,
+          "summary": "Apply bit manipulation for algorithm optimization",
+          "knowledgeAcquired": [
+            "Bitwise arithmetic shortcuts",
+            "Bit-level parallelism exploitation",
+            "Memory-efficient data structures",
+            "Bit manipulation in cryptography",
+            "Performance analysis of bit operations"
+          ]
+        }
+      ]
+    }
+  ]
+}

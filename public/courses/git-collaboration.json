@@ -1,0 +1,78 @@
+{
+  "nodeId": "s2-m8",
+  "courseName": "Git & Collaboration",
+  "totalDuration": 3,
+  "overview": "Move beyond solo development to professional team collaboration using advanced Git workflows, code reviews, and distributed development practices.",
+  "learningObjectives": [
+    "Master Git workflows for team collaboration",
+    "Implement code review processes and quality gates",
+    "Handle complex merge scenarios and conflict resolution",
+    "Contribute effectively to open source and team projects"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Advanced Git Workflows & Branching Strategies",
+      "duration": 1,
+      "summary": "Master professional Git workflows including GitFlow, feature branches, and release management.",
+      "knowledgeAcquired": [
+        "Git workflow models: GitFlow, GitHub Flow, GitLab Flow",
+        "Feature branch workflow and branch naming conventions",
+        "Release branches and hotfix management",
+        "Semantic versioning and tagging strategies",
+        "Branch protection rules and merge policies",
+        "Git aliases and workflow automation"
+      ],
+      "practicalExercises": [
+        "Set up GitFlow workflow for a project",
+        "Create feature branches with proper naming",
+        "Manage releases with proper version tagging"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Code Reviews & Pull Request Management",
+      "duration": 1,
+      "summary": "Learn to conduct effective code reviews and manage pull requests for quality assurance and knowledge sharing.",
+      "knowledgeAcquired": [
+        "Pull request creation and best practices",
+        "Code review guidelines and checklist",
+        "Inline comments and suggestion management",
+        "Review approval workflows and merge requirements",
+        "Continuous Integration with pull requests",
+        "Documentation and commit message standards"
+      ],
+      "practicalExercises": [
+        "Create detailed pull requests with proper descriptions",
+        "Conduct thorough code reviews with constructive feedback",
+        "Set up automated checks for pull requests"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Team Collaboration & Conflict Resolution",
+      "duration": 1,
+      "summary": "Handle complex collaboration scenarios including merge conflicts, shared repositories, and team coordination.",
+      "knowledgeAcquired": [
+        "Advanced merge conflict resolution techniques",
+        "Collaborative debugging and pair programming",
+        "Shared repository management and permissions",
+        "Issue tracking integration with Git commits",
+        "Git hooks for team automation and quality gates",
+        "Contributing to open source projects"
+      ],
+      "practicalExercises": [
+        "Resolve complex three-way merge conflicts",
+        "Contribute to another student's repository via fork and PR",
+        "Set up team development environment with shared standards"
+      ]
+    }
+  ],
+  "prerequisites": ["Git & Version Control", "Backend Programming", "Application Security Basics"],
+  "assessmentMethod": "Contribute to another student's repository using feature branches, pull requests, and code reviews",
+  "resources": [
+    "Pro Git book - Advanced chapters",
+    "GitHub/GitLab documentation on workflows",
+    "Open source contribution guides"
+  ]
+}

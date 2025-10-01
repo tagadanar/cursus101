@@ -1,0 +1,78 @@
+{
+  "nodeId": "s2-m5",
+  "courseName": "Networking Fundamentals (OSI Model + TCP/IP)",
+  "totalDuration": 3,
+  "overview": "Understand the invisible infrastructure that connects everything in the digital world, from packets and protocols to the complete web request lifecycle.",
+  "learningObjectives": [
+    "Understand the OSI model and TCP/IP protocol stack",
+    "Analyze network traffic and troubleshoot connectivity issues",
+    "Implement basic network protocols and socket programming",
+    "Explain how web requests travel from client to server"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "OSI Model & Network Layering",
+      "duration": 1,
+      "summary": "Master the seven-layer OSI model and understand how data travels through network protocol stacks.",
+      "knowledgeAcquired": [
+        "OSI 7-layer model (Physical to Application)",
+        "TCP/IP 4-layer model and protocol mapping",
+        "Data encapsulation and de-encapsulation process",
+        "Headers added at each network layer",
+        "Network devices: hubs, switches, routers, firewalls",
+        "MAC addresses vs IP addresses vs port numbers"
+      ],
+      "practicalExercises": [
+        "Trace data flow through OSI layers for web request",
+        "Analyze packet headers at different layers",
+        "Map real protocols to OSI/TCP-IP layers"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "TCP/IP Protocol Suite & Internet Infrastructure",
+      "duration": 1,
+      "summary": "Deep dive into TCP, UDP, IP addressing, and the protocols that power the modern internet.",
+      "knowledgeAcquired": [
+        "IP addressing (IPv4/IPv6) and subnetting basics",
+        "TCP vs UDP: connection-oriented vs connectionless",
+        "TCP three-way handshake and connection management",
+        "Port numbers and socket addressing",
+        "DNS resolution and domain name system",
+        "DHCP, NAT, and local network management"
+      ],
+      "practicalExercises": [
+        "Implement TCP three-way handshake simulation",
+        "Calculate subnet masks and network ranges",
+        "Trace DNS resolution process step-by-step"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Network Programming & Traffic Analysis",
+      "duration": 1,
+      "summary": "Learn to program network applications and analyze real network traffic using professional tools.",
+      "knowledgeAcquired": [
+        "Socket programming: client-server communication",
+        "HTTP protocol deep dive and request/response cycle",
+        "Network troubleshooting tools (ping, traceroute, netstat)",
+        "Packet capture and analysis with Wireshark",
+        "Common network problems and debugging techniques",
+        "Network security basics (firewalls, VPNs)"
+      ],
+      "practicalExercises": [
+        "Write basic HTTP client using raw sockets",
+        "Capture and analyze HTTP traffic with Wireshark",
+        "Build network diagnostic tools (ping implementation)"
+      ]
+    }
+  ],
+  "prerequisites": ["Computer Architecture (Intro)", "Programming in C (Part 1: Basics)"],
+  "assessmentMethod": "Basic HTTP client implementation and TCP handshake simulation with traffic analysis",
+  "resources": [
+    "Computer Networks by Tanenbaum & Wetherall",
+    "Wireshark documentation and tutorials",
+    "RFC specifications for TCP, UDP, HTTP"
+  ]
+}

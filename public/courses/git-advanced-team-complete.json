@@ -1,0 +1,91 @@
+{
+  "moduleId": "s3-m8",
+  "moduleName": "Git Advanced & Team Practices",
+  "totalHours": 20,
+  "overview": "Master advanced Git workflows and team collaboration practices. Learn Git submodules, hooks, code reviews, conflict resolution, and enterprise Git strategies. Build skills for managing complex projects with large development teams.",
+  "courses": [
+    {
+      "courseId": "8-001",
+      "courseNumber": 1,
+      "title": "Advanced Git Workflows and Branching Strategies",
+      "duration": 3,
+      "description": "Master sophisticated Git workflows for team development",
+      "steps": [
+        {"stepNumber": 1, "title": "Git Flow and GitHub Flow", "duration": 1, "summary": "Implement standardized branching models", "knowledgeAcquired": ["Git Flow feature development", "Release branch management", "Hotfix procedures", "GitHub Flow simplicity", "Workflow selection criteria"]},
+        {"stepNumber": 2, "title": "Advanced Branching Techniques", "duration": 1, "summary": "Use sophisticated branching strategies", "knowledgeAcquired": ["Feature branch isolation", "Integration branch patterns", "Release candidate workflows", "Branch protection rules", "Parallel development coordination"]},
+        {"stepNumber": 3, "title": "Merge vs Rebase Strategies", "duration": 1, "summary": "Choose appropriate integration methods", "knowledgeAcquired": ["When to merge vs rebase", "Interactive rebase for cleanup", "Squash merging benefits", "Preserving commit history", "Linear history maintenance"]}
+      ]
+    },
+    {
+      "courseId": "8-002",
+      "courseNumber": 2,
+      "title": "Git Submodules and Subtrees",
+      "duration": 3,
+      "description": "Manage complex projects with multiple repositories",
+      "steps": [
+        {"stepNumber": 1, "title": "Git Submodules", "duration": 1, "summary": "Include external repositories", "knowledgeAcquired": ["Submodule initialization", "Updating submodules", "Submodule workflow patterns", "Recursive submodule operations", "Submodule versioning"]},
+        {"stepNumber": 2, "title": "Git Subtrees", "duration": 1, "summary": "Merge external projects", "knowledgeAcquired": ["Subtree addition and updates", "Subtree vs submodule comparison", "Push and pull strategies", "Subtree merge conflicts", "Repository organization"]},
+        {"stepNumber": 3, "title": "Multi-Repository Management", "duration": 1, "summary": "Coordinate multiple repositories", "knowledgeAcquired": ["Monorepo vs multi-repo strategies", "Cross-repository dependencies", "Synchronized releases", "Dependency management", "Build system integration"]}
+      ]
+    },
+    {
+      "courseId": "8-003",
+      "courseNumber": 3,
+      "title": "Advanced Conflict Resolution",
+      "duration": 3,
+      "description": "Resolve complex merge conflicts and Git issues",
+      "steps": [
+        {"stepNumber": 1, "title": "Complex Merge Conflicts", "duration": 1, "summary": "Resolve sophisticated conflicts", "knowledgeAcquired": ["Three-way merge understanding", "Binary file conflicts", "Directory structure conflicts", "Rename and move conflicts", "Semantic conflict resolution"]},
+        {"stepNumber": 2, "title": "Advanced Merge Tools", "duration": 1, "summary": "Use sophisticated merge tools", "knowledgeAcquired": ["Merge tool configuration", "Visual diff and merge tools", "Command-line merge strategies", "Custom merge drivers", "Automated conflict detection"]},
+        {"stepNumber": 3, "title": "Git Recovery Techniques", "duration": 1, "summary": "Recover from Git disasters", "knowledgeAcquired": ["Reflog for history recovery", "Lost commit retrieval", "Branch recovery", "Repository corruption repair", "Data archaeology techniques"]}
+      ]
+    },
+    {
+      "courseId": "8-004",
+      "courseNumber": 4,
+      "title": "Git Hooks and Automation",
+      "duration": 3,
+      "description": "Automate workflows with Git hooks and scripts",
+      "steps": [
+        {"stepNumber": 1, "title": "Client-Side Hooks", "duration": 1, "summary": "Implement local Git automation", "knowledgeAcquired": ["Pre-commit hook implementation", "Commit message validation", "Pre-push checks", "Post-merge automation", "Hook script development"]},
+        {"stepNumber": 2, "title": "Server-Side Hooks", "duration": 1, "summary": "Enforce policies on Git server", "knowledgeAcquired": ["Pre-receive hook policies", "Update hook validation", "Post-receive notifications", "Branch protection enforcement", "Access control hooks"]},
+        {"stepNumber": 3, "title": "Hook Management and Distribution", "duration": 1, "summary": "Manage hooks across teams", "knowledgeAcquired": ["Hook sharing strategies", "Template repository setup", "Hook version control", "Team hook synchronization", "Hook testing frameworks"]}
+      ]
+    },
+    {
+      "courseId": "8-005",
+      "courseNumber": 5,
+      "title": "Code Review Best Practices",
+      "duration": 3,
+      "description": "Implement effective code review processes",
+      "steps": [
+        {"stepNumber": 1, "title": "Pull Request Workflow", "duration": 1, "summary": "Structure effective code reviews", "knowledgeAcquired": ["Pull request creation", "Review assignment strategies", "Review checklist development", "Feedback delivery techniques", "Review approval workflows"]},
+        {"stepNumber": 2, "title": "Review Quality and Standards", "duration": 1, "summary": "Maintain high review standards", "knowledgeAcquired": ["Code quality criteria", "Security review practices", "Performance review focus", "Documentation review", "Test coverage validation"]},
+        {"stepNumber": 3, "title": "Review Tools and Integration", "duration": 1, "summary": "Use tools to enhance reviews", "knowledgeAcquired": ["GitHub/GitLab review features", "Automated review tools", "CI/CD integration", "Review metrics tracking", "Review bot configuration"]}
+      ]
+    },
+    {
+      "courseId": "8-006",
+      "courseNumber": 6,
+      "title": "Enterprise Git Management",
+      "duration": 3,
+      "description": "Manage Git in large enterprise environments",
+      "steps": [
+        {"stepNumber": 1, "title": "Git at Scale", "duration": 1, "summary": "Handle large repositories and teams", "knowledgeAcquired": ["Large repository optimization", "Git LFS for large files", "Partial clone and sparse checkout", "Scaling Git workflows", "Performance optimization"]},
+        {"stepNumber": 2, "title": "Security and Compliance", "duration": 1, "summary": "Implement Git security measures", "knowledgeAcquired": ["Access control strategies", "Signed commits and tags", "Audit trail maintenance", "Compliance requirements", "Security scanning integration"]},
+        {"stepNumber": 3, "title": "Migration and Integration", "duration": 1, "summary": "Migrate to Git and integrate systems", "knowledgeAcquired": ["Legacy VCS migration", "Git server deployment", "Backup and disaster recovery", "Integration with enterprise tools", "Change management"]}
+      ]
+    },
+    {
+      "courseId": "8-007",
+      "courseNumber": 7,
+      "title": "Git Team Collaboration Capstone",
+      "duration": 2,
+      "description": "Implement a comprehensive Git collaboration strategy",
+      "steps": [
+        {"stepNumber": 1, "title": "Team Workflow Design and Implementation", "duration": 1, "summary": "Design and implement complete team Git workflow", "knowledgeAcquired": ["Workflow strategy selection", "Branching model implementation", "Code review process setup", "Automation and hook configuration", "Team training and adoption"]},
+        {"stepNumber": 2, "title": "Process Optimization and Documentation", "duration": 1, "summary": "Optimize and document the collaboration process", "knowledgeAcquired": ["Workflow performance monitoring", "Process improvement identification", "Comprehensive documentation creation", "Troubleshooting guide development", "Best practices documentation"]}
+      ]
+    }
+  ]
+}

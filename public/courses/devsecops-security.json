@@ -1,0 +1,78 @@
+{
+  "nodeId": "s4-m6",
+  "courseName": "DevSecOps & Security Engineering",
+  "totalDuration": 3,
+  "overview": "Integrate security into development and deployment pipelines, implementing security testing, dependency scanning, and advanced authentication systems.",
+  "learningObjectives": [
+    "Integrate security testing into CI/CD pipelines",
+    "Implement advanced authentication and authorization systems",
+    "Apply security scanning and vulnerability management in DevOps workflows",
+    "Design secure infrastructure and deployment practices"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Security in CI/CD Pipelines",
+      "duration": 1,
+      "summary": "Integrate automated security testing and vulnerability scanning into development workflows.",
+      "knowledgeAcquired": [
+        "Static Application Security Testing (SAST) integration",
+        "Dynamic Application Security Testing (DAST) automation",
+        "Dependency scanning and Software Composition Analysis (SCA)",
+        "Container security scanning and image vulnerability assessment",
+        "Infrastructure as Code (IaC) security scanning",
+        "Security testing in pull request workflows"
+      ],
+      "practicalExercises": [
+        "Add SAST/DAST scanning to CI pipeline",
+        "Implement dependency vulnerability checking",
+        "Set up container security scanning workflow"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Advanced Authentication & Zero Trust",
+      "duration": 1,
+      "summary": "Implement enterprise-grade authentication systems including multi-factor authentication and zero-trust principles.",
+      "knowledgeAcquired": [
+        "Multi-factor authentication (MFA) implementation",
+        "OAuth 2.0 and OpenID Connect (OIDC) advanced flows",
+        "JSON Web Tokens (JWT) security best practices",
+        "Zero-trust architecture principles",
+        "Identity and Access Management (IAM) integration",
+        "Single Sign-On (SSO) and federation"
+      ],
+      "practicalExercises": [
+        "Implement 2FA login with TOTP/SMS verification",
+        "Build OAuth 2.0 provider with proper security",
+        "Add SSO integration with external identity providers"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Infrastructure Security & Compliance",
+      "duration": 1,
+      "summary": "Secure infrastructure deployment and implement compliance frameworks for production systems.",
+      "knowledgeAcquired": [
+        "Infrastructure hardening and configuration management",
+        "Secrets management and key rotation strategies",
+        "Network security and microsegmentation",
+        "Compliance frameworks (SOC 2, GDPR, HIPAA basics)",
+        "Security incident response and forensics",
+        "Security metrics and continuous compliance monitoring"
+      ],
+      "practicalExercises": [
+        "Harden deployment infrastructure with security controls",
+        "Implement secrets management with automatic rotation",
+        "Add comprehensive security monitoring and alerting"
+      ]
+    }
+  ],
+  "prerequisites": ["Web & Network Security", "Containers & DevOps Foundations", "Monitoring & Observability"],
+  "assessmentMethod": "Add security tests, dependency scanning, and 2FA login to previous application with comprehensive security monitoring",
+  "resources": [
+    "The DevSecOps Handbook",
+    "OWASP DevSecOps Guideline",
+    "NIST Cybersecurity Framework"
+  ]
+}

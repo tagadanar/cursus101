@@ -1,0 +1,248 @@
+{
+  "moduleId": "security-fundamentals",
+  "moduleName": "Security Fundamentals",
+  "totalHours": 60,
+  "overview": "Master essential cybersecurity concepts including network security, application security, cryptography, and risk management. Learn to identify, assess, and mitigate security threats in modern computing environments.",
+  "courses": [
+    {
+      "courseId": "sf-001",
+      "courseNumber": 1,
+      "title": "Introduction to Cybersecurity",
+      "duration": 3,
+      "description": "Understand fundamental cybersecurity concepts and principles",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Principles", "duration": 1, "summary": "Learn core security concepts", "knowledgeAcquired": ["Confidentiality, Integrity, Availability (CIA triad)", "Authentication and authorization", "Non-repudiation", "Defense in depth", "Least privilege principle"]},
+        {"stepNumber": 2, "title": "Threat Landscape", "duration": 1, "summary": "Understand modern security threats", "knowledgeAcquired": ["Types of cyber threats", "Threat actors and motivations", "Attack vectors", "Current threat trends", "Security incident examples"]},
+        {"stepNumber": 3, "title": "Risk Management", "duration": 1, "summary": "Assess and manage security risks", "knowledgeAcquired": ["Risk assessment methodologies", "Risk analysis and evaluation", "Risk mitigation strategies", "Business impact analysis", "Compliance requirements"]}
+      ]
+    },
+    {
+      "courseId": "sf-002",
+      "courseNumber": 2,
+      "title": "Network Security Fundamentals",
+      "duration": 3,
+      "description": "Secure network infrastructure and communications",
+      "steps": [
+        {"stepNumber": 1, "title": "Network Security Architecture", "duration": 1, "summary": "Design secure network architectures", "knowledgeAcquired": ["Network segmentation", "DMZ configuration", "VLAN security", "Network access control", "Perimeter security"]},
+        {"stepNumber": 2, "title": "Firewalls and Access Control", "duration": 1, "summary": "Implement network access controls", "knowledgeAcquired": ["Firewall types and configurations", "Access control lists (ACLs)", "Intrusion detection systems", "Intrusion prevention systems", "Network monitoring"]},
+        {"stepNumber": 3, "title": "Wireless Security", "duration": 1, "summary": "Secure wireless networks", "knowledgeAcquired": ["Wi-Fi security protocols", "WPA/WPA2/WPA3", "Wireless attack methods", "Enterprise wireless security", "Mobile device security"]}
+      ]
+    },
+    {
+      "courseId": "sf-003",
+      "courseNumber": 3,
+      "title": "Cryptography and Encryption",
+      "duration": 3,
+      "description": "Understand cryptographic principles and applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Symmetric Encryption", "duration": 1, "summary": "Implement symmetric encryption systems", "knowledgeAcquired": ["Block ciphers and stream ciphers", "AES encryption", "Key management", "Encryption modes", "Performance considerations"]},
+        {"stepNumber": 2, "title": "Asymmetric Encryption", "duration": 1, "summary": "Work with public key cryptography", "knowledgeAcquired": ["RSA algorithm", "Elliptic curve cryptography", "Key exchange protocols", "Digital signatures", "Certificate authorities"]},
+        {"stepNumber": 3, "title": "Hashing and Integrity", "duration": 1, "summary": "Ensure data integrity", "knowledgeAcquired": ["Cryptographic hash functions", "Message authentication codes", "Digital signatures", "Hash-based message authentication", "Integrity verification"]}
+      ]
+    },
+    {
+      "courseId": "sf-004",
+      "courseNumber": 4,
+      "title": "Application Security",
+      "duration": 3,
+      "description": "Secure software applications and development practices",
+      "steps": [
+        {"stepNumber": 1, "title": "Secure Coding Practices", "duration": 1, "summary": "Write secure code", "knowledgeAcquired": ["Input validation", "Output encoding", "Error handling", "Secure authentication", "Session management"]},
+        {"stepNumber": 2, "title": "Web Application Security", "duration": 1, "summary": "Secure web applications", "knowledgeAcquired": ["OWASP Top 10", "SQL injection prevention", "Cross-site scripting (XSS)", "Cross-site request forgery (CSRF)", "Security headers"]},
+        {"stepNumber": 3, "title": "Application Testing", "duration": 1, "summary": "Test applications for security", "knowledgeAcquired": ["Static application security testing", "Dynamic application security testing", "Penetration testing", "Code review", "Vulnerability assessment"]}
+      ]
+    },
+    {
+      "courseId": "sf-005",
+      "courseNumber": 5,
+      "title": "Identity and Access Management",
+      "duration": 3,
+      "description": "Manage user identities and access controls",
+      "steps": [
+        {"stepNumber": 1, "title": "Authentication Systems", "duration": 1, "summary": "Implement strong authentication", "knowledgeAcquired": ["Multi-factor authentication", "Single sign-on (SSO)", "Biometric authentication", "Password policies", "Account lockout mechanisms"]},
+        {"stepNumber": 2, "title": "Authorization and Access Control", "duration": 1, "summary": "Control access to resources", "knowledgeAcquired": ["Role-based access control (RBAC)", "Attribute-based access control", "Mandatory access control", "Discretionary access control", "Privilege escalation prevention"]},
+        {"stepNumber": 3, "title": "Identity Federation", "duration": 1, "summary": "Federate identity across systems", "knowledgeAcquired": ["SAML protocols", "OAuth and OpenID Connect", "Identity providers", "Federation trusts", "Cross-domain authentication"]}
+      ]
+    },
+    {
+      "courseId": "sf-006",
+      "courseNumber": 6,
+      "title": "Operating System Security",
+      "duration": 3,
+      "description": "Secure operating systems and endpoints",
+      "steps": [
+        {"stepNumber": 1, "title": "OS Hardening", "duration": 1, "summary": "Harden operating systems", "knowledgeAcquired": ["Security baselines", "Unnecessary service removal", "Patch management", "User account control", "File system permissions"]},
+        {"stepNumber": 2, "title": "Endpoint Protection", "duration": 1, "summary": "Protect endpoint devices", "knowledgeAcquired": ["Antivirus and anti-malware", "Host-based firewalls", "Endpoint detection and response", "Device encryption", "Mobile device management"]},
+        {"stepNumber": 3, "title": "System Monitoring", "duration": 1, "summary": "Monitor system security", "knowledgeAcquired": ["Log analysis", "System auditing", "Security information and event management", "Anomaly detection", "Incident response"]}
+      ]
+    },
+    {
+      "courseId": "sf-007",
+      "courseNumber": 7,
+      "title": "Malware and Threat Analysis",
+      "duration": 3,
+      "description": "Analyze and defend against malware threats",
+      "steps": [
+        {"stepNumber": 1, "title": "Malware Types", "duration": 1, "summary": "Understand different malware categories", "knowledgeAcquired": ["Viruses and worms", "Trojans and backdoors", "Ransomware", "Spyware and adware", "Advanced persistent threats"]},
+        {"stepNumber": 2, "title": "Malware Analysis", "duration": 1, "summary": "Analyze malware behavior", "knowledgeAcquired": ["Static analysis", "Dynamic analysis", "Behavioral analysis", "Reverse engineering basics", "Sandbox environments"]},
+        {"stepNumber": 3, "title": "Anti-malware Strategies", "duration": 1, "summary": "Implement malware defenses", "knowledgeAcquired": ["Signature-based detection", "Heuristic analysis", "Machine learning detection", "Threat hunting", "Incident containment"]}
+      ]
+    },
+    {
+      "courseId": "sf-008",
+      "courseNumber": 8,
+      "title": "Social Engineering and Human Factors",
+      "duration": 3,
+      "description": "Address human-centric security vulnerabilities",
+      "steps": [
+        {"stepNumber": 1, "title": "Social Engineering Techniques", "duration": 1, "summary": "Understand social engineering attacks", "knowledgeAcquired": ["Phishing and spear phishing", "Pretexting", "Baiting and quid pro quo", "Tailgating", "Psychological manipulation"]},
+        {"stepNumber": 2, "title": "Security Awareness", "duration": 1, "summary": "Build security awareness programs", "knowledgeAcquired": ["Training program design", "Phishing simulations", "Security culture", "Behavioral change", "Metrics and measurement"]},
+        {"stepNumber": 3, "title": "Physical Security", "duration": 1, "summary": "Implement physical security controls", "knowledgeAcquired": ["Access control systems", "Surveillance systems", "Environmental controls", "Secure disposal", "Visitor management"]}
+      ]
+    },
+    {
+      "courseId": "sf-009",
+      "courseNumber": 9,
+      "title": "Incident Response and Forensics",
+      "duration": 3,
+      "description": "Respond to security incidents and conduct forensic analysis",
+      "steps": [
+        {"stepNumber": 1, "title": "Incident Response Planning", "duration": 1, "summary": "Develop incident response capabilities", "knowledgeAcquired": ["Incident response framework", "Response team structure", "Communication plans", "Escalation procedures", "Documentation requirements"]},
+        {"stepNumber": 2, "title": "Digital Forensics", "duration": 1, "summary": "Collect and analyze digital evidence", "knowledgeAcquired": ["Evidence collection", "Chain of custody", "Forensic imaging", "File system analysis", "Network forensics"]},
+        {"stepNumber": 3, "title": "Recovery and Lessons Learned", "duration": 1, "summary": "Recover from incidents and improve", "knowledgeAcquired": ["System restoration", "Business continuity", "Post-incident analysis", "Process improvement", "Preventive measures"]}
+      ]
+    },
+    {
+      "courseId": "sf-010",
+      "courseNumber": 10,
+      "title": "Security Assessment and Testing",
+      "duration": 3,
+      "description": "Assess and test security controls and systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Vulnerability Assessment", "duration": 1, "summary": "Identify system vulnerabilities", "knowledgeAcquired": ["Vulnerability scanning", "Network discovery", "Service enumeration", "Vulnerability classification", "Risk prioritization"]},
+        {"stepNumber": 2, "title": "Penetration Testing", "duration": 1, "summary": "Test security through simulated attacks", "knowledgeAcquired": ["Penetration testing methodology", "Reconnaissance and enumeration", "Exploitation techniques", "Post-exploitation", "Reporting and remediation"]},
+        {"stepNumber": 3, "title": "Security Auditing", "duration": 1, "summary": "Audit security controls and compliance", "knowledgeAcquired": ["Audit planning", "Control testing", "Evidence collection", "Audit reporting", "Compliance frameworks"]}
+      ]
+    },
+    {
+      "courseId": "sf-011",
+      "courseNumber": 11,
+      "title": "Cloud Security",
+      "duration": 3,
+      "description": "Secure cloud computing environments",
+      "steps": [
+        {"stepNumber": 1, "title": "Cloud Security Models", "duration": 1, "summary": "Understand cloud security responsibilities", "knowledgeAcquired": ["Shared responsibility model", "Cloud service models (IaaS, PaaS, SaaS)", "Cloud deployment models", "Cloud security frameworks", "Vendor assessment"]},
+        {"stepNumber": 2, "title": "Cloud Security Controls", "duration": 1, "summary": "Implement cloud security measures", "knowledgeAcquired": ["Identity and access management", "Data encryption in cloud", "Network security in cloud", "Container security", "Serverless security"]},
+        {"stepNumber": 3, "title": "Cloud Monitoring", "duration": 1, "summary": "Monitor cloud security", "knowledgeAcquired": ["Cloud security monitoring", "Configuration management", "Compliance monitoring", "Incident response in cloud", "Cloud forensics"]}
+      ]
+    },
+    {
+      "courseId": "sf-012",
+      "courseNumber": 12,
+      "title": "Mobile and IoT Security",
+      "duration": 3,
+      "description": "Secure mobile devices and IoT systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Mobile Device Security", "duration": 1, "summary": "Secure smartphones and tablets", "knowledgeAcquired": ["Mobile threat landscape", "Mobile device management", "App security", "Mobile encryption", "BYOD policies"]},
+        {"stepNumber": 2, "title": "IoT Security", "duration": 1, "summary": "Secure Internet of Things devices", "knowledgeAcquired": ["IoT architecture security", "Device authentication", "Communication protocols", "Firmware security", "IoT network security"]},
+        {"stepNumber": 3, "title": "Embedded System Security", "duration": 1, "summary": "Secure embedded systems", "knowledgeAcquired": ["Hardware security", "Secure boot processes", "Side-channel attacks", "Physical tampering", "Supply chain security"]}
+      ]
+    },
+    {
+      "courseId": "sf-013",
+      "courseNumber": 13,
+      "title": "Security Governance and Compliance",
+      "duration": 3,
+      "description": "Implement security governance and ensure compliance",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Policies", "duration": 1, "summary": "Develop security policies and procedures", "knowledgeAcquired": ["Policy development", "Security standards", "Procedures and guidelines", "Policy enforcement", "Regular policy review"]},
+        {"stepNumber": 2, "title": "Compliance Frameworks", "duration": 1, "summary": "Understand regulatory compliance", "knowledgeAcquired": ["ISO 27001", "NIST Cybersecurity Framework", "SOX compliance", "GDPR privacy regulations", "Industry-specific standards"]},
+        {"stepNumber": 3, "title": "Security Metrics", "duration": 1, "summary": "Measure security effectiveness", "knowledgeAcquired": ["Key performance indicators", "Security metrics", "Risk reporting", "Dashboard development", "Continuous improvement"]}
+      ]
+    },
+    {
+      "courseId": "sf-014",
+      "courseNumber": 14,
+      "title": "Secure Software Development",
+      "duration": 3,
+      "description": "Integrate security into software development lifecycle",
+      "steps": [
+        {"stepNumber": 1, "title": "Secure SDLC", "duration": 1, "summary": "Implement secure development practices", "knowledgeAcquired": ["Security requirements", "Threat modeling", "Secure design principles", "Code review", "Security testing"]},
+        {"stepNumber": 2, "title": "DevSecOps", "duration": 1, "summary": "Integrate security into DevOps", "knowledgeAcquired": ["Security automation", "Continuous security testing", "Infrastructure as code security", "Container security", "CI/CD security"]},
+        {"stepNumber": 3, "title": "Third-party Security", "duration": 1, "summary": "Manage third-party security risks", "knowledgeAcquired": ["Vendor risk assessment", "Supply chain security", "Open source security", "Third-party monitoring", "Contract security clauses"]}
+      ]
+    },
+    {
+      "courseId": "sf-015",
+      "courseNumber": 15,
+      "title": "Business Continuity and Disaster Recovery",
+      "duration": 3,
+      "description": "Plan for business continuity and disaster recovery",
+      "steps": [
+        {"stepNumber": 1, "title": "Business Impact Analysis", "duration": 1, "summary": "Assess business continuity requirements", "knowledgeAcquired": ["Critical business functions", "Recovery time objectives", "Recovery point objectives", "Impact assessment", "Risk tolerance"]},
+        {"stepNumber": 2, "title": "Disaster Recovery Planning", "duration": 1, "summary": "Develop disaster recovery capabilities", "knowledgeAcquired": ["DR strategies", "Backup and recovery", "Site selection", "Technology requirements", "Communication plans"]},
+        {"stepNumber": 3, "title": "Testing and Maintenance", "duration": 1, "summary": "Test and maintain continuity plans", "knowledgeAcquired": ["Testing methodologies", "Tabletop exercises", "Plan maintenance", "Lessons learned", "Continuous improvement"]}
+      ]
+    },
+    {
+      "courseId": "sf-016",
+      "courseNumber": 16,
+      "title": "Emerging Security Technologies",
+      "duration": 3,
+      "description": "Explore cutting-edge security technologies",
+      "steps": [
+        {"stepNumber": 1, "title": "Artificial Intelligence in Security", "duration": 1, "summary": "Apply AI to cybersecurity", "knowledgeAcquired": ["Machine learning for threat detection", "Behavioral analysis", "Automated response", "AI security challenges", "Adversarial machine learning"]},
+        {"stepNumber": 2, "title": "Blockchain Security", "duration": 1, "summary": "Understand blockchain security", "knowledgeAcquired": ["Blockchain fundamentals", "Cryptocurrency security", "Smart contract security", "Consensus mechanisms", "Blockchain vulnerabilities"]},
+        {"stepNumber": 3, "title": "Quantum Computing Impact", "duration": 1, "summary": "Prepare for quantum computing", "knowledgeAcquired": ["Quantum computing basics", "Post-quantum cryptography", "Quantum key distribution", "Migration planning", "Timeline considerations"]}
+      ]
+    },
+    {
+      "courseId": "sf-017",
+      "courseNumber": 17,
+      "title": "Security Architecture and Design",
+      "duration": 3,
+      "description": "Design secure system architectures",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Architecture Principles", "duration": 1, "summary": "Apply security architecture principles", "knowledgeAcquired": ["Secure by design", "Zero trust architecture", "Layered security", "Security patterns", "Threat modeling"]},
+        {"stepNumber": 2, "title": "Enterprise Security Architecture", "duration": 1, "summary": "Design enterprise security", "knowledgeAcquired": ["Security frameworks", "Integration patterns", "Service-oriented security", "Microservices security", "API security"]},
+        {"stepNumber": 3, "title": "Security Controls", "duration": 1, "summary": "Select and implement security controls", "knowledgeAcquired": ["Control categories", "Control selection", "Implementation guidance", "Control testing", "Continuous monitoring"]}
+      ]
+    },
+    {
+      "courseId": "sf-018",
+      "courseNumber": 18,
+      "title": "Privacy and Data Protection",
+      "duration": 3,
+      "description": "Protect privacy and personal data",
+      "steps": [
+        {"stepNumber": 1, "title": "Privacy Principles", "duration": 1, "summary": "Understand privacy fundamentals", "knowledgeAcquired": ["Privacy by design", "Data minimization", "Purpose limitation", "Consent management", "Individual rights"]},
+        {"stepNumber": 2, "title": "Data Protection Regulations", "duration": 1, "summary": "Comply with data protection laws", "knowledgeAcquired": ["GDPR requirements", "CCPA compliance", "Cross-border data transfers", "Breach notification", "Privacy impact assessments"]},
+        {"stepNumber": 3, "title": "Privacy-enhancing Technologies", "duration": 1, "summary": "Implement privacy technologies", "knowledgeAcquired": ["Anonymization techniques", "Differential privacy", "Homomorphic encryption", "Secure multi-party computation", "Privacy-preserving analytics"]}
+      ]
+    },
+    {
+      "courseId": "sf-019",
+      "courseNumber": 19,
+      "title": "Security Leadership and Management",
+      "duration": 3,
+      "description": "Lead security teams and programs",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Program Management", "duration": 1, "summary": "Manage comprehensive security programs", "knowledgeAcquired": ["Program strategy", "Resource allocation", "Stakeholder management", "Budget planning", "Performance measurement"]},
+        {"stepNumber": 2, "title": "Team Leadership", "duration": 1, "summary": "Lead security teams effectively", "knowledgeAcquired": ["Team building", "Skill development", "Communication", "Conflict resolution", "Change management"]},
+        {"stepNumber": 3, "title": "Executive Communication", "duration": 1, "summary": "Communicate with business leaders", "knowledgeAcquired": ["Risk communication", "Business case development", "Board reporting", "Cost-benefit analysis", "Strategic alignment"]}
+      ]
+    },
+    {
+      "courseId": "sf-020",
+      "courseNumber": 20,
+      "title": "Security Fundamentals Capstone Project",
+      "duration": 3,
+      "description": "Demonstrate comprehensive security knowledge through a practical project",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Assessment Project", "duration": 1, "summary": "Conduct a comprehensive security assessment", "knowledgeAcquired": ["Scope definition", "Risk assessment methodology", "Technical assessment", "Gap analysis", "Improvement recommendations"]},
+        {"stepNumber": 2, "title": "Security Implementation", "duration": 1, "summary": "Implement security controls and measures", "knowledgeAcquired": ["Control implementation", "Testing and validation", "Documentation", "Training development", "Monitoring setup"]},
+        {"stepNumber": 3, "title": "Project Presentation", "duration": 1, "summary": "Present security project results", "knowledgeAcquired": ["Executive summary", "Technical findings", "Business impact", "Implementation roadmap", "Lessons learned"]}
+      ]
+    }
+  ]
+}

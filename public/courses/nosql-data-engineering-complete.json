@@ -1,0 +1,331 @@
+{
+  "moduleId": "s4-m5",
+  "moduleName": "NoSQL Databases & Data Engineering (Intro)",
+  "totalHours": 80,
+  "overview": "Master NoSQL databases and data engineering fundamentals for high-scale, flexible data systems. Learn document, key-value, graph, and wide-column databases, implement ETL pipelines, design data architectures, and build real-time data processing systems.",
+  "courses": [
+    {
+      "courseId": "5-001",
+      "courseNumber": 1,
+      "title": "NoSQL Database Fundamentals",
+      "duration": 3,
+      "description": "Understand NoSQL database types and when to use them",
+      "steps": [
+        {"stepNumber": 1, "title": "NoSQL vs SQL Database Comparison", "duration": 1, "summary": "Compare NoSQL and relational database approaches", "knowledgeAcquired": ["ACID vs BASE properties", "Consistency vs availability trade-offs", "Vertical vs horizontal scaling", "Schema flexibility vs structure", "Use case selection criteria"]},
+        {"stepNumber": 2, "title": "CAP Theorem and NoSQL", "duration": 1, "summary": "Apply CAP theorem to NoSQL database selection", "knowledgeAcquired": ["Consistency, availability, partition tolerance", "AP vs CP vs CA systems", "NoSQL database categorization", "Trade-off implications", "Multi-model database considerations"]},
+        {"stepNumber": 3, "title": "NoSQL Database Types Overview", "duration": 1, "summary": "Explore different NoSQL database categories", "knowledgeAcquired": ["Document databases (MongoDB, CouchDB)", "Key-value stores (Redis, DynamoDB)", "Column-family (Cassandra, HBase)", "Graph databases (Neo4j, Amazon Neptune)", "Multi-model database systems"]}
+      ]
+    },
+    {
+      "courseId": "5-002",
+      "courseNumber": 2,
+      "title": "Document Databases Mastery",
+      "duration": 3,
+      "description": "Master document database design and operations",
+      "steps": [
+        {"stepNumber": 1, "title": "MongoDB Fundamentals", "duration": 1, "summary": "Learn MongoDB basics and document modeling", "knowledgeAcquired": ["Document structure and BSON", "Collection design principles", "Embedding vs referencing", "Document validation", "MongoDB query language basics"]},
+        {"stepNumber": 2, "title": "Advanced MongoDB Operations", "duration": 1, "summary": "Perform complex MongoDB operations", "knowledgeAcquired": ["Aggregation framework", "Index design and optimization", "Geospatial queries", "Text search capabilities", "Change streams and real-time updates"]},
+        {"stepNumber": 3, "title": "MongoDB Scaling and Performance", "duration": 1, "summary": "Scale and optimize MongoDB performance", "knowledgeAcquired": ["Replica set configuration", "Sharding strategies", "Read/write concern levels", "Performance tuning", "Monitoring and profiling"]}
+      ]
+    },
+    {
+      "courseId": "5-003",
+      "courseNumber": 3,
+      "title": "Key-Value Stores Implementation",
+      "duration": 3,
+      "description": "Implement and optimize key-value store systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Redis Architecture and Data Types", "duration": 1, "summary": "Master Redis data structures and operations", "knowledgeAcquired": ["Redis data types (strings, hashes, lists, sets)", "Redis commands and operations", "Persistence mechanisms", "Memory optimization", "Pub/Sub messaging"]},
+        {"stepNumber": 2, "title": "Redis Advanced Features", "duration": 1, "summary": "Use advanced Redis features", "knowledgeAcquired": ["Lua scripting in Redis", "Redis transactions and pipelining", "Redis Streams for event processing", "Redis modules and extensions", "Distributed locking with Redis"]},
+        {"stepNumber": 3, "title": "Distributed Key-Value Systems", "duration": 1, "summary": "Design distributed key-value systems", "knowledgeAcquired": ["Amazon DynamoDB design", "Consistent hashing implementation", "Vector clocks and conflict resolution", "Gossip protocols", "Eventually consistent systems"]}
+      ]
+    },
+    {
+      "courseId": "5-004",
+      "courseNumber": 4,
+      "title": "Wide-Column Database Design",
+      "duration": 3,
+      "description": "Design and implement wide-column database systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Cassandra Architecture", "duration": 1, "summary": "Understand Cassandra's distributed architecture", "knowledgeAcquired": ["Ring topology and token distribution", "Gossip protocol for cluster communication", "Replication strategies", "Consistency levels", "Virtual nodes and data distribution"]},
+        {"stepNumber": 2, "title": "Cassandra Data Modeling", "duration": 1, "summary": "Model data for optimal Cassandra performance", "knowledgeAcquired": ["Partition key design", "Clustering column strategies", "Denormalization patterns", "Query-driven modeling", "Time series data modeling"]},
+        {"stepNumber": 3, "title": "Cassandra Operations and Optimization", "duration": 1, "summary": "Operate and optimize Cassandra clusters", "knowledgeAcquired": ["Cluster maintenance procedures", "Compaction strategies", "Repair and anti-entropy", "Performance tuning", "Monitoring and alerting"]}
+      ]
+    },
+    {
+      "courseId": "5-005",
+      "courseNumber": 5,
+      "title": "Graph Database Systems",
+      "duration": 3,
+      "description": "Implement graph databases for relationship-heavy data",
+      "steps": [
+        {"stepNumber": 1, "title": "Graph Theory and Modeling", "duration": 1, "summary": "Apply graph theory to database modeling", "knowledgeAcquired": ["Nodes, edges, and properties", "Graph data modeling patterns", "Property graph vs RDF models", "Graph schema design", "Relationship cardinality modeling"]},
+        {"stepNumber": 2, "title": "Neo4j Implementation", "duration": 1, "summary": "Implement graph databases with Neo4j", "knowledgeAcquired": ["Cypher query language", "Graph traversal algorithms", "Index strategies for graphs", "Graph algorithms library", "Performance optimization techniques"]},
+        {"stepNumber": 3, "title": "Graph Analytics and Algorithms", "duration": 1, "summary": "Perform analytics on graph data", "knowledgeAcquired": ["Shortest path algorithms", "Community detection", "Centrality measures", "PageRank implementation", "Graph machine learning"]}
+      ]
+    },
+    {
+      "courseId": "5-006",
+      "courseNumber": 6,
+      "title": "Data Modeling for NoSQL",
+      "duration": 3,
+      "description": "Design effective data models for NoSQL databases",
+      "steps": [
+        {"stepNumber": 1, "title": "NoSQL Data Modeling Principles", "duration": 1, "summary": "Apply NoSQL-specific data modeling principles", "knowledgeAcquired": ["Query-first modeling approach", "Denormalization strategies", "Data duplication management", "Aggregation and pre-computation", "Schema evolution strategies"]},
+        {"stepNumber": 2, "title": "Polyglot Persistence Design", "duration": 1, "summary": "Design systems using multiple database types", "knowledgeAcquired": ["Database selection criteria", "Data synchronization strategies", "Event sourcing patterns", "CQRS implementation", "Data consistency across systems"]},
+        {"stepNumber": 3, "title": "Schema Design Patterns", "duration": 1, "summary": "Apply common NoSQL schema patterns", "knowledgeAcquired": ["Attribute pattern", "Extended reference pattern", "Subset pattern", "Computed pattern", "Tree and hierarchical patterns"]}
+      ]
+    },
+    {
+      "courseId": "5-007",
+      "courseNumber": 7,
+      "title": "Data Pipeline Architecture",
+      "duration": 3,
+      "description": "Design and implement data processing pipelines",
+      "steps": [
+        {"stepNumber": 1, "title": "ETL vs ELT Strategies", "duration": 1, "summary": "Design extract, transform, load strategies", "knowledgeAcquired": ["ETL pipeline design", "ELT for big data systems", "Data transformation strategies", "Error handling and recovery", "Pipeline orchestration"]},
+        {"stepNumber": 2, "title": "Batch Processing Pipelines", "duration": 1, "summary": "Implement batch data processing", "knowledgeAcquired": ["Apache Spark fundamentals", "Batch job scheduling", "Data quality validation", "Incremental processing", "Performance optimization"]},
+        {"stepNumber": 3, "title": "Stream Processing Architecture", "duration": 1, "summary": "Design real-time stream processing", "knowledgeAcquired": ["Apache Kafka fundamentals", "Stream processing patterns", "Event time vs processing time", "Windowing strategies", "Exactly-once processing"]}
+      ]
+    },
+    {
+      "courseId": "5-008",
+      "courseNumber": 8,
+      "title": "Apache Kafka and Event Streaming",
+      "duration": 3,
+      "description": "Implement event streaming with Apache Kafka",
+      "steps": [
+        {"stepNumber": 1, "title": "Kafka Architecture and Concepts", "duration": 1, "summary": "Understand Kafka's distributed streaming platform", "knowledgeAcquired": ["Topics, partitions, and replicas", "Producer and consumer patterns", "Broker architecture", "Zookeeper coordination", "Log compaction strategies"]},
+        {"stepNumber": 2, "title": "Kafka Producers and Consumers", "duration": 1, "summary": "Implement Kafka producers and consumers", "knowledgeAcquired": ["Producer configuration and optimization", "Consumer groups and rebalancing", "Serialization strategies", "Error handling patterns", "Offset management"]},
+        {"stepNumber": 3, "title": "Kafka Streams and Connect", "duration": 1, "summary": "Build stream processing applications", "knowledgeAcquired": ["Kafka Streams API", "Stream processing topologies", "Stateful stream processing", "Kafka Connect for data integration", "Schema registry integration"]}
+      ]
+    },
+    {
+      "courseId": "5-009",
+      "courseNumber": 9,
+      "title": "Data Lake Architecture",
+      "duration": 3,
+      "description": "Design and implement data lake architectures",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Lake Fundamentals", "duration": 1, "summary": "Understand data lake concepts and architecture", "knowledgeAcquired": ["Data lake vs data warehouse", "Data lake zones (raw, processed, curated)", "Schema-on-read vs schema-on-write", "Data governance in lakes", "Metadata management"]},
+        {"stepNumber": 2, "title": "Data Lake Implementation", "duration": 1, "summary": "Implement data lake solutions", "knowledgeAcquired": ["HDFS and distributed storage", "Object storage (S3, Azure Blob)", "Data ingestion strategies", "Data cataloging", "Access control and security"]},
+        {"stepNumber": 3, "title": "Data Lake Analytics", "duration": 1, "summary": "Perform analytics on data lake data", "knowledgeAcquired": ["SQL on Hadoop (Hive, Presto)", "Spark analytics on data lakes", "Data lake query optimization", "Cost optimization strategies", "Performance monitoring"]}
+      ]
+    },
+    {
+      "courseId": "5-010",
+      "courseNumber": 10,
+      "title": "Data Warehouse Modernization",
+      "duration": 3,
+      "description": "Modernize data warehouses with cloud and NoSQL technologies",
+      "steps": [
+        {"stepNumber": 1, "title": "Modern Data Warehouse Architecture", "duration": 1, "summary": "Design modern cloud data warehouses", "knowledgeAcquired": ["Cloud data warehouse platforms", "Columnar storage optimization", "Massively parallel processing", "Elastic scaling strategies", "Hybrid cloud architectures"]},
+        {"stepNumber": 2, "title": "Data Warehouse Automation", "duration": 1, "summary": "Automate data warehouse operations", "knowledgeAcquired": ["Infrastructure as code for DW", "Automated data pipeline deployment", "Schema evolution automation", "Data quality automation", "Performance monitoring automation"]},
+        {"stepNumber": 3, "title": "Real-Time Data Warehousing", "duration": 1, "summary": "Implement real-time data warehouse capabilities", "knowledgeAcquired": ["Change data capture (CDC)", "Real-time ETL patterns", "Lambda architecture", "Kappa architecture", "Stream-batch unification"]}
+      ]
+    },
+    {
+      "courseId": "5-011",
+      "courseNumber": 11,
+      "title": "Time Series Databases",
+      "duration": 3,
+      "description": "Implement specialized time series database systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Time Series Data Characteristics", "duration": 1, "summary": "Understand time series data properties", "knowledgeAcquired": ["Temporal data modeling", "Time series compression", "Retention policies", "Aggregation strategies", "Downsampling techniques"]},
+        {"stepNumber": 2, "title": "InfluxDB Implementation", "duration": 1, "summary": "Implement time series solutions with InfluxDB", "knowledgeAcquired": ["InfluxDB data model", "InfluxQL query language", "Flux for advanced analytics", "Retention and continuous queries", "Performance optimization"]},
+        {"stepNumber": 3, "title": "Time Series Analytics", "duration": 1, "summary": "Perform analytics on time series data", "knowledgeAcquired": ["Trend analysis and forecasting", "Anomaly detection", "Seasonal decomposition", "Correlation analysis", "Real-time alerting"]}
+      ]
+    },
+    {
+      "courseId": "5-012",
+      "courseNumber": 12,
+      "title": "Data Quality and Governance",
+      "duration": 3,
+      "description": "Implement data quality and governance practices",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Quality Framework", "duration": 1, "summary": "Establish data quality management", "knowledgeAcquired": ["Data quality dimensions", "Data profiling techniques", "Quality measurement metrics", "Data cleansing strategies", "Quality monitoring automation"]},
+        {"stepNumber": 2, "title": "Data Governance Implementation", "duration": 1, "summary": "Implement comprehensive data governance", "knowledgeAcquired": ["Data governance frameworks", "Data lineage tracking", "Data classification", "Privacy and compliance", "Data ownership models"]},
+        {"stepNumber": 3, "title": "Master Data Management", "duration": 1, "summary": "Manage master data across systems", "knowledgeAcquired": ["Master data identification", "Data deduplication strategies", "Golden record creation", "Data synchronization", "Reference data management"]}
+      ]
+    },
+    {
+      "courseId": "5-013",
+      "courseNumber": 13,
+      "title": "Data Integration Patterns",
+      "duration": 3,
+      "description": "Implement effective data integration strategies",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Integration Architecture", "duration": 1, "summary": "Design data integration architectures", "knowledgeAcquired": ["Hub-and-spoke vs point-to-point", "Enterprise service bus patterns", "API-first integration", "Event-driven integration", "Microservices data integration"]},
+        {"stepNumber": 2, "title": "Real-Time Data Integration", "duration": 1, "summary": "Implement real-time data integration", "knowledgeAcquired": ["Change data capture implementation", "Event streaming integration", "Real-time data synchronization", "Conflict resolution strategies", "Eventually consistent integration"]},
+        {"stepNumber": 3, "title": "Data Federation and Virtualization", "duration": 1, "summary": "Implement data federation strategies", "knowledgeAcquired": ["Virtual data layer design", "Query federation techniques", "Performance optimization", "Security across federated systems", "Hybrid integration patterns"]}
+      ]
+    },
+    {
+      "courseId": "5-014",
+      "courseNumber": 14,
+      "title": "Big Data Processing Frameworks",
+      "duration": 3,
+      "description": "Implement big data processing with modern frameworks",
+      "steps": [
+        {"stepNumber": 1, "title": "Apache Spark Deep Dive", "duration": 1, "summary": "Master Apache Spark for big data processing", "knowledgeAcquired": ["Spark architecture and RDDs", "DataFrame and Dataset APIs", "Spark SQL optimization", "Memory management", "Cluster deployment strategies"]},
+        {"stepNumber": 2, "title": "Spark Streaming and Structured Streaming", "duration": 1, "summary": "Process streaming data with Spark", "knowledgeAcquired": ["DStream vs Structured Streaming", "Windowing and watermarks", "State management", "Fault tolerance", "Performance tuning"]},
+        {"stepNumber": 3, "title": "Alternative Big Data Frameworks", "duration": 1, "summary": "Explore alternative processing frameworks", "knowledgeAcquired": ["Apache Flink for stream processing", "Apache Storm fundamentals", "Hadoop MapReduce patterns", "Framework selection criteria", "Performance comparisons"]}
+      ]
+    },
+    {
+      "courseId": "5-015",
+      "courseNumber": 15,
+      "title": "Cloud Data Engineering",
+      "duration": 3,
+      "description": "Implement data engineering solutions in cloud environments",
+      "steps": [
+        {"stepNumber": 1, "title": "AWS Data Services", "duration": 1, "summary": "Use AWS services for data engineering", "knowledgeAcquired": ["Amazon Redshift data warehousing", "AWS Glue for ETL", "Amazon Kinesis for streaming", "S3 for data lake storage", "AWS Data Pipeline orchestration"]},
+        {"stepNumber": 2, "title": "Azure Data Platform", "duration": 1, "summary": "Implement solutions on Azure data platform", "knowledgeAcquired": ["Azure Synapse Analytics", "Azure Data Factory", "Azure Stream Analytics", "Azure Data Lake Storage", "Azure Databricks"]},
+        {"stepNumber": 3, "title": "Google Cloud Data Engineering", "duration": 1, "summary": "Build data solutions on Google Cloud", "knowledgeAcquired": ["BigQuery data warehouse", "Cloud Dataflow for processing", "Cloud Pub/Sub messaging", "Cloud Storage for data lakes", "Cloud Composer orchestration"]}
+      ]
+    },
+    {
+      "courseId": "5-016",
+      "courseNumber": 16,
+      "title": "Data Security and Privacy",
+      "duration": 3,
+      "description": "Implement security and privacy for data systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Encryption and Protection", "duration": 1, "summary": "Protect data with encryption and security measures", "knowledgeAcquired": ["Encryption at rest and in transit", "Key management strategies", "Database-level security", "Network security for data", "Secure data transmission"]},
+        {"stepNumber": 2, "title": "Privacy and Compliance", "duration": 1, "summary": "Implement privacy and compliance measures", "knowledgeAcquired": ["GDPR compliance implementation", "Data anonymization techniques", "Privacy by design principles", "Audit logging for compliance", "Data retention policies"]},
+        {"stepNumber": 3, "title": "Access Control and Authorization", "duration": 1, "summary": "Implement fine-grained access controls", "knowledgeAcquired": ["Role-based access control", "Attribute-based access control", "Dynamic authorization", "Data masking techniques", "API security for data access"]}
+      ]
+    },
+    {
+      "courseId": "5-017",
+      "courseNumber": 17,
+      "title": "Data Operations and Monitoring",
+      "duration": 3,
+      "description": "Implement DataOps practices for data systems",
+      "steps": [
+        {"stepNumber": 1, "title": "DataOps Methodology", "duration": 1, "summary": "Implement DataOps practices", "knowledgeAcquired": ["DataOps principles and practices", "Data pipeline CI/CD", "Data testing strategies", "Version control for data", "Collaborative data development"]},
+        {"stepNumber": 2, "title": "Data Pipeline Monitoring", "duration": 1, "summary": "Monitor data pipeline health and performance", "knowledgeAcquired": ["Pipeline observability", "Data quality monitoring", "Performance monitoring", "Alerting strategies", "Incident response for data issues"]},
+        {"stepNumber": 3, "title": "Data System Optimization", "duration": 1, "summary": "Optimize data system performance", "knowledgeAcquired": ["Query optimization techniques", "Storage optimization", "Compute resource optimization", "Cost optimization strategies", "Performance tuning methodologies"]}
+      ]
+    },
+    {
+      "courseId": "5-018",
+      "courseNumber": 18,
+      "title": "Machine Learning Data Pipelines",
+      "duration": 3,
+      "description": "Build data pipelines for machine learning workflows",
+      "steps": [
+        {"stepNumber": 1, "title": "ML Data Pipeline Architecture", "duration": 1, "summary": "Design data pipelines for ML workflows", "knowledgeAcquired": ["Feature engineering pipelines", "Data versioning for ML", "Training data management", "Model serving data pipelines", "MLOps data practices"]},
+        {"stepNumber": 2, "title": "Feature Store Implementation", "duration": 1, "summary": "Implement feature stores for ML", "knowledgeAcquired": ["Feature store architecture", "Feature sharing and reuse", "Online vs offline features", "Feature versioning", "Feature monitoring"]},
+        {"stepNumber": 3, "title": "Real-Time ML Data Serving", "duration": 1, "summary": "Serve data for real-time ML applications", "knowledgeAcquired": ["Low-latency data serving", "Feature computation at scale", "A/B testing data infrastructure", "Model feedback loops", "Real-time feature engineering"]}
+      ]
+    },
+    {
+      "courseId": "5-019",
+      "courseNumber": 19,
+      "title": "Event-Driven Data Architecture",
+      "duration": 3,
+      "description": "Design event-driven data architectures",
+      "steps": [
+        {"stepNumber": 1, "title": "Event-Driven Architecture Principles", "duration": 1, "summary": "Design event-driven data systems", "knowledgeAcquired": ["Event sourcing patterns", "CQRS implementation", "Event store design", "Event schema evolution", "Temporal data modeling"]},
+        {"stepNumber": 2, "title": "Event Processing Patterns", "duration": 1, "summary": "Implement event processing patterns", "knowledgeAcquired": ["Complex event processing", "Event correlation", "Pattern detection", "Event aggregation", "Real-time event analytics"]},
+        {"stepNumber": 3, "title": "Microservices Data Management", "duration": 1, "summary": "Manage data in microservices architectures", "knowledgeAcquired": ["Database per service pattern", "Saga pattern for transactions", "Event-driven consistency", "Data synchronization", "Distributed data management"]}
+      ]
+    },
+    {
+      "courseId": "5-020",
+      "courseNumber": 20,
+      "title": "Data Mesh and Decentralized Data",
+      "duration": 3,
+      "description": "Implement data mesh and decentralized data architectures",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Mesh Fundamentals", "duration": 1, "summary": "Understand data mesh architecture principles", "knowledgeAcquired": ["Domain-driven data ownership", "Data as a product mindset", "Federated governance", "Self-serve data platform", "Interoperability standards"]},
+        {"stepNumber": 2, "title": "Data Product Implementation", "duration": 1, "summary": "Build data products in mesh architecture", "knowledgeAcquired": ["Data product design", "API-first data products", "Data product discovery", "Quality and SLA management", "Data product evolution"]},
+        {"stepNumber": 3, "title": "Decentralized Data Governance", "duration": 1, "summary": "Implement governance in decentralized data systems", "knowledgeAcquired": ["Federated governance models", "Policy as code", "Automated compliance", "Cross-domain standards", "Data mesh tooling"]}
+      ]
+    },
+    {
+      "courseId": "5-021",
+      "courseNumber": 21,
+      "title": "Data Transformation and Modeling",
+      "duration": 3,
+      "description": "Master data transformation and modeling techniques",
+      "steps": [
+        {"stepNumber": 1, "title": "Advanced Data Transformation", "duration": 1, "summary": "Implement complex data transformations", "knowledgeAcquired": ["Dimensional modeling techniques", "Star vs snowflake schemas", "Slowly changing dimensions", "Data vault modeling", "Anchor modeling techniques"]},
+        {"stepNumber": 2, "title": "Data Modeling Tools", "duration": 1, "summary": "Use modern data modeling tools", "knowledgeAcquired": ["dbt for transformation", "DataForm for SQL modeling", "Apache Airflow orchestration", "Great Expectations for testing", "Data build tool patterns"]},
+        {"stepNumber": 3, "title": "Analytical Data Models", "duration": 1, "summary": "Design analytical data models", "knowledgeAcquired": ["OLAP cube design", "Aggregation strategies", "Performance optimization", "Metrics and KPI modeling", "Self-service analytics enablement"]}
+      ]
+    },
+    {
+      "courseId": "5-022",
+      "courseNumber": 22,
+      "title": "Search and Information Retrieval",
+      "duration": 3,
+      "description": "Implement search and information retrieval systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Search Engine Fundamentals", "duration": 1, "summary": "Understand search engine principles", "knowledgeAcquired": ["Information retrieval concepts", "Inverted index design", "Relevance scoring algorithms", "Text analysis and tokenization", "Search quality metrics"]},
+        {"stepNumber": 2, "title": "Elasticsearch Implementation", "duration": 1, "summary": "Implement search with Elasticsearch", "knowledgeAcquired": ["Elasticsearch architecture", "Index design and mapping", "Query DSL mastery", "Aggregations and analytics", "Performance optimization"]},
+        {"stepNumber": 3, "title": "Advanced Search Features", "duration": 1, "summary": "Implement advanced search capabilities", "knowledgeAcquired": ["Faceted search implementation", "Auto-completion and suggestions", "Personalized search", "Machine learning for search", "Real-time search applications"]}
+      ]
+    },
+    {
+      "courseId": "5-023",
+      "courseNumber": 23,
+      "title": "Data Visualization and BI",
+      "duration": 3,
+      "description": "Create effective data visualizations and BI solutions",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Visualization Principles", "duration": 1, "summary": "Design effective data visualizations", "knowledgeAcquired": ["Visualization design principles", "Chart type selection", "Color theory for data", "Interactive visualization design", "Dashboard design patterns"]},
+        {"stepNumber": 2, "title": "Modern BI Platforms", "duration": 1, "summary": "Implement modern BI solutions", "knowledgeAcquired": ["Tableau development", "Power BI implementation", "Looker modeling", "Self-service BI enablement", "Embedded analytics"]},
+        {"stepNumber": 3, "title": "Real-Time Dashboards", "duration": 1, "summary": "Build real-time data dashboards", "knowledgeAcquired": ["Streaming data visualization", "WebSocket implementations", "Real-time chart updates", "Performance optimization", "Mobile-responsive dashboards"]}
+      ]
+    },
+    {
+      "courseId": "5-024",
+      "courseNumber": 24,
+      "title": "Data API Design and Management",
+      "duration": 3,
+      "description": "Design and manage APIs for data access",
+      "steps": [
+        {"stepNumber": 1, "title": "Data API Design Principles", "duration": 1, "summary": "Design effective data APIs", "knowledgeAcquired": ["RESTful API design for data", "GraphQL for flexible queries", "API versioning strategies", "Rate limiting and throttling", "API documentation best practices"]},
+        {"stepNumber": 2, "title": "API Gateway and Management", "duration": 1, "summary": "Manage data APIs at scale", "knowledgeAcquired": ["API gateway implementation", "Authentication and authorization", "API monitoring and analytics", "API lifecycle management", "Developer portal creation"]},
+        {"stepNumber": 3, "title": "Real-Time Data APIs", "duration": 1, "summary": "Implement real-time data APIs", "knowledgeAcquired": ["WebSocket data streaming", "Server-sent events", "Real-time query optimization", "Subscription-based APIs", "Event-driven API patterns"]}
+      ]
+    },
+    {
+      "courseId": "5-025",
+      "courseNumber": 25,
+      "title": "Data Testing and Validation",
+      "duration": 3,
+      "description": "Implement comprehensive data testing strategies",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Testing Methodology", "duration": 1, "summary": "Develop data testing strategies", "knowledgeAcquired": ["Data unit testing", "Integration testing for data", "Data contract testing", "Schema testing", "Data pipeline testing"]},
+        {"stepNumber": 2, "title": "Data Quality Testing", "duration": 1, "summary": "Test data quality comprehensively", "knowledgeAcquired": ["Completeness testing", "Accuracy validation", "Consistency checks", "Timeliness validation", "Uniqueness testing"]},
+        {"stepNumber": 3, "title": "Automated Data Validation", "duration": 1, "summary": "Automate data validation processes", "knowledgeAcquired": ["Validation rule engines", "Anomaly detection for data", "Statistical validation", "Business rule validation", "Continuous data testing"]}
+      ]
+    },
+    {
+      "courseId": "5-026",
+      "courseNumber": 26,
+      "title": "Data Engineering Best Practices",
+      "duration": 3,
+      "description": "Apply industry best practices for data engineering",
+      "steps": [
+        {"stepNumber": 1, "title": "Code Quality for Data Engineering", "duration": 1, "summary": "Maintain high code quality in data projects", "knowledgeAcquired": ["Data code review practices", "Testing data transformation logic", "Documentation standards", "Version control for data projects", "Refactoring data pipelines"]},
+        {"stepNumber": 2, "title": "Performance and Scalability", "duration": 1, "summary": "Build performant and scalable data systems", "knowledgeAcquired": ["Query optimization techniques", "Parallel processing strategies", "Caching for data systems", "Resource optimization", "Horizontal scaling patterns"]},
+        {"stepNumber": 3, "title": "Reliability and Maintenance", "duration": 1, "summary": "Build reliable and maintainable data systems", "knowledgeAcquired": ["Error handling in data pipelines", "Monitoring and alerting", "Disaster recovery planning", "Data backup strategies", "System maintenance procedures"]}
+      ]
+    },
+    {
+      "courseId": "5-027",
+      "courseNumber": 27,
+      "title": "Data Engineering Capstone Project",
+      "duration": 2,
+      "description": "Build a comprehensive data engineering solution",
+      "steps": [
+        {"stepNumber": 1, "title": "End-to-End Data Platform Design", "duration": 1, "summary": "Design complete data platform architecture", "knowledgeAcquired": ["Multi-source data ingestion", "Real-time and batch processing", "Data lake and warehouse integration", "API and visualization layer", "Security and governance implementation"]},
+        {"stepNumber": 2, "title": "Implementation and Optimization", "duration": 1, "summary": "Implement and optimize the data platform", "knowledgeAcquired": ["Full pipeline implementation", "Performance optimization", "Monitoring and alerting setup", "Documentation and testing", "Production deployment strategies"]}
+      ]
+    }
+  ]
+}

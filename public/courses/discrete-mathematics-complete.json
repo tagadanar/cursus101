@@ -1,0 +1,248 @@
+{
+  "moduleId": "discrete-math",
+  "moduleName": "Discrete Mathematics",
+  "totalHours": 60,
+  "overview": "Master the mathematical foundations essential for computer science. Learn Boolean algebra, logic gates, set theory, combinatorics, and graph theory through practical applications and programming exercises.",
+  "courses": [
+    {
+      "courseId": "dm-001",
+      "courseNumber": 1,
+      "title": "Boolean Algebra and Logic Gates",
+      "duration": 3,
+      "description": "Learn Boolean algebra fundamentals and digital logic circuits",
+      "steps": [
+        {"stepNumber": 1, "title": "Boolean Algebra Basics", "duration": 1, "summary": "Master Boolean operations and laws", "knowledgeAcquired": ["Boolean variables and operations", "De Morgan's laws", "Boolean expression simplification", "Truth tables construction", "Logical equivalence principles"]},
+        {"stepNumber": 2, "title": "Logic Gates and Circuits", "duration": 1, "summary": "Implement logic gates in digital circuits", "knowledgeAcquired": ["AND, OR, NOT gate implementation", "NAND and NOR universal gates", "XOR and XNOR operations", "Logic circuit design", "Gate delay and timing"]},
+        {"stepNumber": 3, "title": "Digital Logic Applications", "duration": 1, "summary": "Apply logic in computer systems", "knowledgeAcquired": ["Multiplexers and demultiplexers", "Encoders and decoders", "Half and full adders", "Flip-flops and latches", "Sequential logic circuits"]}
+      ]
+    },
+    {
+      "courseId": "dm-002",
+      "courseNumber": 2,
+      "title": "Set Theory and Operations",
+      "duration": 3,
+      "description": "Explore set theory fundamentals and operations",
+      "steps": [
+        {"stepNumber": 1, "title": "Set Fundamentals", "duration": 1, "summary": "Understand sets and basic operations", "knowledgeAcquired": ["Set definition and notation", "Set membership and equality", "Empty set and universal set", "Subset and proper subset", "Set cardinality"]},
+        {"stepNumber": 2, "title": "Set Operations", "duration": 1, "summary": "Perform operations on sets", "knowledgeAcquired": ["Union and intersection", "Set difference and complement", "Symmetric difference", "Cartesian product", "Power set construction"]},
+        {"stepNumber": 3, "title": "Set Applications in CS", "duration": 1, "summary": "Apply set theory to computer science", "knowledgeAcquired": ["Database set operations", "Programming data structures", "Algorithm complexity analysis", "Set-based programming", "Venn diagram applications"]}
+      ]
+    },
+    {
+      "courseId": "dm-003",
+      "courseNumber": 3,
+      "title": "Propositional and Predicate Logic",
+      "duration": 3,
+      "description": "Master logical reasoning and formal proof techniques",
+      "steps": [
+        {"stepNumber": 1, "title": "Propositional Logic", "duration": 1, "summary": "Work with propositions and logical connectives", "knowledgeAcquired": ["Propositions and truth values", "Logical connectives (AND, OR, NOT)", "Conditional and biconditional", "Logical equivalences", "Tautologies and contradictions"]},
+        {"stepNumber": 2, "title": "Predicate Logic", "duration": 1, "summary": "Extend logic with quantifiers", "knowledgeAcquired": ["Predicates and variables", "Universal quantification", "Existential quantification", "Multiple quantifiers", "Negation of quantified statements"]},
+        {"stepNumber": 3, "title": "Proof Techniques", "duration": 1, "summary": "Apply formal proof methods", "knowledgeAcquired": ["Direct proof methods", "Proof by contradiction", "Proof by contraposition", "Mathematical induction", "Formal proof writing"]}
+      ]
+    },
+    {
+      "courseId": "dm-004",
+      "courseNumber": 4,
+      "title": "Relations and Functions",
+      "duration": 3,
+      "description": "Study mathematical relations and function properties",
+      "steps": [
+        {"stepNumber": 1, "title": "Binary Relations", "duration": 1, "summary": "Understand relations between sets", "knowledgeAcquired": ["Relation definition and notation", "Domain and range", "Inverse relations", "Composition of relations", "Matrix representation"]},
+        {"stepNumber": 2, "title": "Relation Properties", "duration": 1, "summary": "Analyze relation characteristics", "knowledgeAcquired": ["Reflexive relations", "Symmetric relations", "Transitive relations", "Equivalence relations", "Partial ordering"]},
+        {"stepNumber": 3, "title": "Functions and Mappings", "duration": 1, "summary": "Work with mathematical functions", "knowledgeAcquired": ["Function definition and notation", "Injective (one-to-one) functions", "Surjective (onto) functions", "Bijective functions", "Function composition"]}
+      ]
+    },
+    {
+      "courseId": "dm-005",
+      "courseNumber": 5,
+      "title": "Combinatorics and Counting",
+      "duration": 3,
+      "description": "Learn counting principles and combinatorial analysis",
+      "steps": [
+        {"stepNumber": 1, "title": "Basic Counting Principles", "duration": 1, "summary": "Master fundamental counting techniques", "knowledgeAcquired": ["Addition principle", "Multiplication principle", "Pigeonhole principle", "Inclusion-exclusion principle", "Counting with restrictions"]},
+        {"stepNumber": 2, "title": "Permutations and Combinations", "duration": 1, "summary": "Calculate arrangements and selections", "knowledgeAcquired": ["Permutation formulas", "Combination formulas", "Permutations with repetition", "Circular permutations", "Multinomial coefficients"]},
+        {"stepNumber": 3, "title": "Advanced Combinatorics", "duration": 1, "summary": "Apply advanced counting techniques", "knowledgeAcquired": ["Generating functions", "Binomial theorem", "Pascal's triangle", "Stirling numbers", "Catalan numbers"]}
+      ]
+    },
+    {
+      "courseId": "dm-006",
+      "courseNumber": 6,
+      "title": "Graph Theory Fundamentals",
+      "duration": 3,
+      "description": "Explore graph structures and algorithms",
+      "steps": [
+        {"stepNumber": 1, "title": "Graph Basics", "duration": 1, "summary": "Understand graph structures", "knowledgeAcquired": ["Graph definition and notation", "Vertices and edges", "Directed and undirected graphs", "Graph representation", "Degree and handshaking lemma"]},
+        {"stepNumber": 2, "title": "Graph Types and Properties", "duration": 1, "summary": "Classify graphs and their properties", "knowledgeAcquired": ["Simple and multigraphs", "Complete graphs", "Bipartite graphs", "Regular graphs", "Graph isomorphism"]},
+        {"stepNumber": 3, "title": "Basic Graph Algorithms", "duration": 1, "summary": "Implement fundamental graph algorithms", "knowledgeAcquired": ["Graph traversal (DFS, BFS)", "Shortest path problems", "Connectivity testing", "Cycle detection", "Graph coloring basics"]}
+      ]
+    },
+    {
+      "courseId": "dm-007",
+      "courseNumber": 7,
+      "title": "Number Theory and Modular Arithmetic",
+      "duration": 3,
+      "description": "Study number properties and modular systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Divisibility and GCD", "duration": 1, "summary": "Work with divisibility and greatest common divisors", "knowledgeAcquired": ["Divisibility rules", "Euclidean algorithm", "Extended Euclidean algorithm", "Greatest common divisor", "Least common multiple"]},
+        {"stepNumber": 2, "title": "Modular Arithmetic", "duration": 1, "summary": "Perform arithmetic in modular systems", "knowledgeAcquired": ["Modular operations", "Congruence relations", "Modular inverses", "Chinese remainder theorem", "Fermat's little theorem"]},
+        {"stepNumber": 3, "title": "Cryptographic Applications", "duration": 1, "summary": "Apply number theory to cryptography", "knowledgeAcquired": ["Prime number testing", "RSA algorithm basics", "Discrete logarithms", "Hash functions", "Digital signatures"]}
+      ]
+    },
+    {
+      "courseId": "dm-008",
+      "courseNumber": 8,
+      "title": "Recurrence Relations and Sequences",
+      "duration": 3,
+      "description": "Solve recurrence relations and analyze sequences",
+      "steps": [
+        {"stepNumber": 1, "title": "Linear Recurrences", "duration": 1, "summary": "Solve linear recurrence relations", "knowledgeAcquired": ["Homogeneous recurrences", "Non-homogeneous recurrences", "Characteristic equation method", "Initial condition application", "Fibonacci sequence analysis"]},
+        {"stepNumber": 2, "title": "Advanced Recurrence Techniques", "duration": 1, "summary": "Apply advanced solving methods", "knowledgeAcquired": ["Generating function method", "Substitution method", "Master theorem", "Divide and conquer recurrences", "Algorithm complexity analysis"]},
+        {"stepNumber": 3, "title": "Sequence Applications", "duration": 1, "summary": "Use sequences in computer science", "knowledgeAcquired": ["Algorithm analysis", "Dynamic programming", "Time complexity calculations", "Space complexity analysis", "Asymptotic behavior"]}
+      ]
+    },
+    {
+      "courseId": "dm-009",
+      "courseNumber": 9,
+      "title": "Finite State Machines and Automata",
+      "duration": 3,
+      "description": "Design and analyze finite state machines",
+      "steps": [
+        {"stepNumber": 1, "title": "Finite Automata", "duration": 1, "summary": "Design deterministic finite automata", "knowledgeAcquired": ["DFA definition and components", "State transition diagrams", "Formal language recognition", "DFA minimization", "Regular language properties"]},
+        {"stepNumber": 2, "title": "Non-deterministic Automata", "duration": 1, "summary": "Work with non-deterministic systems", "knowledgeAcquired": ["NFA definition and properties", "NFA to DFA conversion", "Lambda transitions", "Regular expressions", "Pumping lemma"]},
+        {"stepNumber": 3, "title": "Practical Applications", "duration": 1, "summary": "Apply automata to real problems", "knowledgeAcquired": ["Lexical analysis", "Pattern matching", "Protocol verification", "Compiler design", "State machine programming"]}
+      ]
+    },
+    {
+      "courseId": "dm-010",
+      "courseNumber": 10,
+      "title": "Trees and Hierarchical Structures",
+      "duration": 3,
+      "description": "Study tree structures and their applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Tree Fundamentals", "duration": 1, "summary": "Understand tree structures", "knowledgeAcquired": ["Tree definition and terminology", "Root, leaves, and internal nodes", "Parent-child relationships", "Tree height and depth", "Binary trees"]},
+        {"stepNumber": 2, "title": "Tree Traversal Algorithms", "duration": 1, "summary": "Navigate tree structures", "knowledgeAcquired": ["Preorder traversal", "Inorder traversal", "Postorder traversal", "Level-order traversal", "Recursive vs iterative methods"]},
+        {"stepNumber": 3, "title": "Tree Applications", "duration": 1, "summary": "Apply trees to computer science", "knowledgeAcquired": ["Binary search trees", "Expression trees", "Decision trees", "File system structures", "Hierarchical data organization"]}
+      ]
+    },
+    {
+      "courseId": "dm-011",
+      "courseNumber": 11,
+      "title": "Algorithm Complexity and Analysis",
+      "duration": 3,
+      "description": "Analyze algorithm efficiency using discrete mathematics",
+      "steps": [
+        {"stepNumber": 1, "title": "Big O Notation", "duration": 1, "summary": "Express algorithm complexity", "knowledgeAcquired": ["Big O definition", "Big Omega notation", "Big Theta notation", "Growth rate comparison", "Worst-case analysis"]},
+        {"stepNumber": 2, "title": "Complexity Analysis Techniques", "duration": 1, "summary": "Analyze algorithm performance", "knowledgeAcquired": ["Loop analysis", "Recursive algorithm analysis", "Divide and conquer complexity", "Amortized analysis", "Space complexity"]},
+        {"stepNumber": 3, "title": "Practical Complexity Applications", "duration": 1, "summary": "Apply complexity analysis to real algorithms", "knowledgeAcquired": ["Sorting algorithm comparison", "Search algorithm analysis", "Data structure complexity", "Algorithm optimization", "Trade-off analysis"]}
+      ]
+    },
+    {
+      "courseId": "dm-012",
+      "courseNumber": 12,
+      "title": "Probability and Discrete Statistics",
+      "duration": 3,
+      "description": "Apply probability theory to computer science problems",
+      "steps": [
+        {"stepNumber": 1, "title": "Probability Fundamentals", "duration": 1, "summary": "Understand basic probability concepts", "knowledgeAcquired": ["Sample spaces and events", "Probability axioms", "Conditional probability", "Independence", "Bayes' theorem"]},
+        {"stepNumber": 2, "title": "Discrete Probability Distributions", "duration": 1, "summary": "Work with discrete random variables", "knowledgeAcquired": ["Binomial distribution", "Geometric distribution", "Poisson distribution", "Expected value", "Variance and standard deviation"]},
+        {"stepNumber": 3, "title": "Applications in Computing", "duration": 1, "summary": "Apply probability to computer science", "knowledgeAcquired": ["Randomized algorithms", "Probabilistic analysis", "Monte Carlo methods", "Error probability", "Statistical testing"]}
+      ]
+    },
+    {
+      "courseId": "dm-013",
+      "courseNumber": 13,
+      "title": "Logic Programming and Formal Methods",
+      "duration": 3,
+      "description": "Apply discrete mathematics to formal program verification",
+      "steps": [
+        {"stepNumber": 1, "title": "Formal Specification", "duration": 1, "summary": "Write formal program specifications", "knowledgeAcquired": ["Preconditions and postconditions", "Invariants", "Formal specification languages", "Contract-based programming", "Specification verification"]},
+        {"stepNumber": 2, "title": "Program Correctness", "duration": 1, "summary": "Prove program correctness", "knowledgeAcquired": ["Hoare logic", "Loop invariants", "Termination proofs", "Partial and total correctness", "Verification conditions"]},
+        {"stepNumber": 3, "title": "Model Checking", "duration": 1, "summary": "Verify system properties", "knowledgeAcquired": ["Temporal logic", "State space exploration", "Counterexample analysis", "Model checking tools", "Verification strategies"]}
+      ]
+    },
+    {
+      "courseId": "dm-014",
+      "courseNumber": 14,
+      "title": "Discrete Mathematics Applications Project",
+      "duration": 3,
+      "description": "Apply discrete mathematics concepts to solve real-world problems",
+      "steps": [
+        {"stepNumber": 1, "title": "Problem Selection and Analysis", "duration": 1, "summary": "Choose and analyze a complex problem", "knowledgeAcquired": ["Problem identification", "Mathematical modeling", "Constraint analysis", "Solution approach design", "Feasibility assessment"]},
+        {"stepNumber": 2, "title": "Implementation and Testing", "duration": 1, "summary": "Implement the mathematical solution", "knowledgeAcquired": ["Algorithm implementation", "Data structure design", "Performance optimization", "Test case development", "Correctness verification"]},
+        {"stepNumber": 3, "title": "Analysis and Documentation", "duration": 1, "summary": "Analyze results and document the solution", "knowledgeAcquired": ["Complexity analysis", "Result interpretation", "Solution documentation", "Performance evaluation", "Future improvements"]}
+      ]
+    },
+    {
+      "courseId": "dm-015",
+      "courseNumber": 15,
+      "title": "Advanced Topics and Research",
+      "duration": 3,
+      "description": "Explore advanced discrete mathematics topics",
+      "steps": [
+        {"stepNumber": 1, "title": "Advanced Graph Theory", "duration": 1, "summary": "Study advanced graph concepts", "knowledgeAcquired": ["Graph algorithms", "Network flows", "Matching theory", "Planarity", "Graph coloring algorithms"]},
+        {"stepNumber": 2, "title": "Computational Complexity", "duration": 1, "summary": "Understand computational complexity classes", "knowledgeAcquired": ["P vs NP problem", "NP-completeness", "Reduction techniques", "Approximation algorithms", "Complexity hierarchy"]},
+        {"stepNumber": 3, "title": "Research and Future Directions", "duration": 1, "summary": "Explore current research areas", "knowledgeAcquired": ["Current research trends", "Open problems", "Research methodology", "Paper analysis", "Future study directions"]}
+      ]
+    },
+    {
+      "courseId": "dm-016",
+      "courseNumber": 16,
+      "title": "Comprehensive Discrete Mathematics Capstone",
+      "duration": 3,
+      "description": "Synthesize all discrete mathematics knowledge in a comprehensive project",
+      "steps": [
+        {"stepNumber": 1, "title": "Integrated Problem Solving", "duration": 1, "summary": "Solve multi-faceted discrete math problems", "knowledgeAcquired": ["Cross-topic integration", "Complex problem decomposition", "Multiple solution approaches", "Optimization strategies", "Mathematical reasoning"]},
+        {"stepNumber": 2, "title": "Real-world Application", "duration": 1, "summary": "Apply discrete math to industry problems", "knowledgeAcquired": ["Industry problem analysis", "Mathematical modeling", "Solution implementation", "Performance evaluation", "Business impact assessment"]},
+        {"stepNumber": 3, "title": "Presentation and Communication", "duration": 1, "summary": "Communicate mathematical solutions effectively", "knowledgeAcquired": ["Technical presentation skills", "Mathematical writing", "Visual representation", "Peer review", "Professional communication"]}
+      ]
+    },
+    {
+      "courseId": "dm-017",
+      "courseNumber": 17,
+      "title": "Discrete Math in Computer Graphics",
+      "duration": 3,
+      "description": "Apply discrete mathematics to computer graphics and visualization",
+      "steps": [
+        {"stepNumber": 1, "title": "Geometric Algorithms", "duration": 1, "summary": "Implement geometric computation algorithms", "knowledgeAcquired": ["Point-in-polygon testing", "Line intersection algorithms", "Convex hull computation", "Triangulation methods", "Geometric data structures"]},
+        {"stepNumber": 2, "title": "Digital Image Processing", "duration": 1, "summary": "Apply discrete math to image processing", "knowledgeAcquired": ["Pixel manipulation", "Discrete Fourier transforms", "Image filtering", "Edge detection", "Compression algorithms"]},
+        {"stepNumber": 3, "title": "3D Graphics Mathematics", "duration": 1, "summary": "Use discrete math in 3D graphics", "knowledgeAcquired": ["Matrix transformations", "Rotation algorithms", "Projection mathematics", "Clipping algorithms", "Rasterization techniques"]}
+      ]
+    },
+    {
+      "courseId": "dm-018",
+      "courseNumber": 18,
+      "title": "Cryptography and Security Mathematics",
+      "duration": 3,
+      "description": "Apply discrete mathematics to cryptography and security",
+      "steps": [
+        {"stepNumber": 1, "title": "Classical Cryptography", "duration": 1, "summary": "Study historical encryption methods", "knowledgeAcquired": ["Caesar cipher", "Substitution ciphers", "Transposition ciphers", "Frequency analysis", "Cryptanalysis techniques"]},
+        {"stepNumber": 2, "title": "Modern Cryptographic Algorithms", "duration": 1, "summary": "Implement modern encryption systems", "knowledgeAcquired": ["RSA algorithm", "Elliptic curve cryptography", "Digital signatures", "Key exchange protocols", "Cryptographic hashing"]},
+        {"stepNumber": 3, "title": "Security Protocol Analysis", "duration": 1, "summary": "Analyze security protocol correctness", "knowledgeAcquired": ["Protocol verification", "Attack modeling", "Security proofs", "Formal security analysis", "Vulnerability assessment"]}
+      ]
+    },
+    {
+      "courseId": "dm-019",
+      "courseNumber": 19,
+      "title": "Computational Discrete Mathematics",
+      "duration": 3,
+      "description": "Use computational tools for discrete mathematics",
+      "steps": [
+        {"stepNumber": 1, "title": "Mathematical Software Tools", "duration": 1, "summary": "Use software for mathematical computation", "knowledgeAcquired": ["Computer algebra systems", "Graph theory software", "Proof assistants", "Mathematical modeling tools", "Symbolic computation"]},
+        {"stepNumber": 2, "title": "Algorithm Implementation", "duration": 1, "summary": "Implement discrete math algorithms", "knowledgeAcquired": ["Efficient algorithm coding", "Data structure optimization", "Performance profiling", "Numerical precision", "Parallel algorithms"]},
+        {"stepNumber": 3, "title": "Computational Experiments", "duration": 1, "summary": "Conduct mathematical experiments", "knowledgeAcquired": ["Experimental design", "Data collection", "Statistical analysis", "Result interpretation", "Hypothesis testing"]}
+      ]
+    },
+    {
+      "courseId": "dm-020",
+      "courseNumber": 20,
+      "title": "Discrete Mathematics Mastery Assessment",
+      "duration": 3,
+      "description": "Demonstrate mastery of all discrete mathematics concepts",
+      "steps": [
+        {"stepNumber": 1, "title": "Comprehensive Problem Solving", "duration": 1, "summary": "Solve challenging discrete math problems", "knowledgeAcquired": ["Advanced problem-solving strategies", "Creative solution approaches", "Multi-step reasoning", "Error analysis", "Solution verification"]},
+        {"stepNumber": 2, "title": "Teaching and Explanation", "duration": 1, "summary": "Explain discrete math concepts to others", "knowledgeAcquired": ["Concept explanation skills", "Tutoring techniques", "Example creation", "Common misconception identification", "Pedagogical approaches"]},
+        {"stepNumber": 3, "title": "Professional Application", "duration": 1, "summary": "Apply discrete math in professional contexts", "knowledgeAcquired": ["Industry problem solving", "Team collaboration", "Technical communication", "Project management", "Continuous learning"]}
+      ]
+    }
+  ]
+}

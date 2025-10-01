@@ -1,0 +1,78 @@
+{
+  "nodeId": "s4-m2",
+  "courseName": "Software Testing & Debugging Techniques",
+  "totalDuration": 3,
+  "overview": "Master comprehensive testing strategies and advanced debugging techniques to build robust, reliable software with high code coverage and quality assurance.",
+  "learningObjectives": [
+    "Implement comprehensive testing strategies (unit, integration, end-to-end)",
+    "Master advanced debugging techniques and profiling tools",
+    "Design automated testing pipelines with coverage tracking",
+    "Apply test-driven development and behavior-driven development practices"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Testing Pyramid & Test Strategy",
+      "duration": 1,
+      "summary": "Learn comprehensive testing strategies and implement different types of automated tests for reliable software.",
+      "knowledgeAcquired": [
+        "Testing pyramid: unit, integration, end-to-end tests",
+        "Test-driven development (TDD) and red-green-refactor cycle",
+        "Behavior-driven development (BDD) and specification by example",
+        "Mock objects, stubs, and test doubles",
+        "Testing frameworks and assertion libraries",
+        "Test organization and naming conventions"
+      ],
+      "practicalExercises": [
+        "Implement comprehensive test suite for existing project",
+        "Practice TDD by writing tests before implementation",
+        "Create integration tests for API endpoints"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Advanced Testing & Quality Assurance",
+      "duration": 1,
+      "summary": "Master advanced testing techniques including property-based testing, mutation testing, and performance testing.",
+      "knowledgeAcquired": [
+        "Property-based testing and fuzzing techniques",
+        "Mutation testing for test suite quality assessment",
+        "Performance testing and load testing strategies",
+        "Security testing and vulnerability assessment",
+        "Code coverage analysis and metrics interpretation",
+        "Continuous testing in CI/CD pipelines"
+      ],
+      "practicalExercises": [
+        "Implement property-based tests for critical algorithms",
+        "Set up mutation testing to verify test quality",
+        "Create performance benchmarks and load tests"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Debugging & Root Cause Analysis",
+      "duration": 1,
+      "summary": "Master systematic debugging approaches and advanced tools for identifying and fixing complex software issues.",
+      "knowledgeAcquired": [
+        "Systematic debugging methodology and hypothesis testing",
+        "Advanced debugging tools: GDB, Valgrind, profilers",
+        "Memory debugging and leak detection",
+        "Distributed system debugging and tracing",
+        "Post-mortem analysis and incident response",
+        "Logging strategies and debug information"
+      ],
+      "practicalExercises": [
+        "Debug complex multi-threaded applications",
+        "Analyze performance bottlenecks with profiling tools",
+        "Track code coverage and write comprehensive fuzzers"
+      ]
+    }
+  ],
+  "prerequisites": ["Advanced Backend & API Design", "Systems Programming & OS Internals", "Containers & DevOps"],
+  "assessmentMethod": "Add unit, integration, and end-to-end tests to previous project with code coverage tracking and fuzzers",
+  "resources": [
+    "The Art of Software Testing by Glenford Myers",
+    "Working Effectively with Legacy Code by Michael Feathers",
+    "Testing framework documentation (pytest, Jest, JUnit)"
+  ]
+}

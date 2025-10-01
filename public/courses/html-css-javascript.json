@@ -1,0 +1,78 @@
+{
+  "nodeId": "s2-m1",
+  "courseName": "HTML/CSS/JavaScript (Frontend Fundamentals)",
+  "totalDuration": 3,
+  "overview": "Build the foundations of modern web development by mastering HTML structure, CSS styling, and JavaScript interactivity to create responsive, user-friendly interfaces.",
+  "learningObjectives": [
+    "Create semantic HTML structures and accessible web content",
+    "Design responsive layouts with modern CSS techniques",
+    "Add interactivity with vanilla JavaScript and DOM manipulation",
+    "Implement client-side form validation and user feedback"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "HTML Structure & Semantic Web",
+      "duration": 1,
+      "summary": "Master HTML5 semantic elements and create well-structured, accessible web documents.",
+      "knowledgeAcquired": [
+        "HTML5 semantic elements (header, nav, main, article, section)",
+        "Document structure and proper nesting",
+        "Forms, input types, and validation attributes",
+        "Accessibility principles (ARIA labels, alt text)",
+        "Meta tags for SEO and responsive design",
+        "HTML validation and best practices"
+      ],
+      "practicalExercises": [
+        "Create a personal portfolio structure with semantic HTML",
+        "Build accessible forms with proper validation",
+        "Structure a blog layout with articles and navigation"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "CSS Styling & Responsive Design",
+      "duration": 1,
+      "summary": "Learn modern CSS techniques including Flexbox, Grid, and responsive design principles.",
+      "knowledgeAcquired": [
+        "CSS selectors, specificity, and the cascade",
+        "Box model, positioning, and layout techniques",
+        "Flexbox for one-dimensional layouts",
+        "CSS Grid for two-dimensional layouts",
+        "Responsive design with media queries",
+        "CSS custom properties (variables) and animations"
+      ],
+      "practicalExercises": [
+        "Create responsive navigation menus",
+        "Build complex layouts using CSS Grid and Flexbox",
+        "Design mobile-first responsive components"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "JavaScript Interactivity & DOM Manipulation",
+      "duration": 1,
+      "summary": "Add dynamic behavior to web pages using vanilla JavaScript and modern ES6+ features.",
+      "knowledgeAcquired": [
+        "JavaScript fundamentals: variables, functions, objects",
+        "DOM selection and manipulation methods",
+        "Event handling and event delegation",
+        "Form validation and user input processing",
+        "Asynchronous JavaScript (callbacks, promises basics)",
+        "ES6+ features: arrow functions, template literals, destructuring"
+      ],
+      "practicalExercises": [
+        "Build interactive forms with client-side validation",
+        "Create dynamic content updates without page refresh",
+        "Implement responsive navigation with JavaScript"
+      ]
+    }
+  ],
+  "prerequisites": ["Bash Scripting & Command Line Tooling", "Programming in C (Part 1: Basics)"],
+  "assessmentMethod": "Responsive profile page with multiple views, navigation, and client-side validation",
+  "resources": [
+    "MDN Web Docs (HTML, CSS, JavaScript)",
+    "Can I Use for browser compatibility",
+    "Chrome DevTools documentation"
+  ]
+}

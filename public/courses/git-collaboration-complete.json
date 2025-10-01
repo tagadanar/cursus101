@@ -1,0 +1,331 @@
+{
+  "moduleId": "s2-m8",
+  "moduleName": "Git & Collaboration",
+  "totalHours": 20,
+  "overview": "Comprehensive Git version control and team collaboration course covering advanced Git workflows, branching strategies, and collaborative development practices. Students will master distributed version control, learn industry-standard workflows, and develop skills for effective team collaboration on software projects. This module is essential for modern software development practices.",
+  "courses": [
+    {
+      "courseId": "8-001",
+      "courseNumber": 1,
+      "title": "Advanced Git Concepts",
+      "duration": 3,
+      "description": "Master advanced Git concepts and internal mechanics",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Git Internal Architecture",
+          "duration": 1,
+          "summary": "Understand how Git stores and manages data internally",
+          "knowledgeAcquired": [
+            "Git object model: blobs, trees, commits, tags",
+            "SHA-1 hashing and content addressing",
+            "Git repository structure and directories",
+            "HEAD, refs, and symbolic references",
+            "Git index (staging area) mechanics"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Commit History and References",
+          "duration": 1,
+          "summary": "Navigate and manipulate Git commit history",
+          "knowledgeAcquired": [
+            "Commit graph visualization and navigation",
+            "Relative and absolute commit references",
+            "Branch and tag reference management",
+            "Reflog for recovery operations",
+            "Commit ancestry and traversal"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Git Commands",
+          "duration": 1,
+          "summary": "Use advanced Git commands for complex operations",
+          "knowledgeAcquired": [
+            "git cherry-pick for selective commits",
+            "git rebase for linear history",
+            "git bisect for bug hunting",
+            "git stash for temporary storage",
+            "git worktree for multiple working directories"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-002",
+      "courseNumber": 2,
+      "title": "Branching Strategies and Workflows",
+      "duration": 3,
+      "description": "Master Git branching strategies for team development",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Git Flow Workflow",
+          "duration": 1,
+          "summary": "Implement the Git Flow branching model",
+          "knowledgeAcquired": [
+            "Git Flow branch types: master, develop, feature",
+            "Release and hotfix branch management",
+            "Git Flow command line tools",
+            "Version tagging and release management",
+            "Git Flow advantages and limitations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "GitHub Flow and Feature Branches",
+          "duration": 1,
+          "summary": "Apply lightweight branching workflows",
+          "knowledgeAcquired": [
+            "GitHub Flow simplicity and principles",
+            "Feature branch naming conventions",
+            "Short-lived branch strategies",
+            "Continuous deployment compatibility",
+            "Pull request integration workflow"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Trunk-Based Development",
+          "duration": 1,
+          "summary": "Practice trunk-based development workflows",
+          "knowledgeAcquired": [
+            "Trunk-based development principles",
+            "Feature flags and toggles",
+            "Small, frequent commits strategy",
+            "Branch by abstraction techniques",
+            "Continuous integration requirements"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-003",
+      "courseNumber": 3,
+      "title": "Merge Strategies and Conflict Resolution",
+      "duration": 3,
+      "description": "Master Git merge strategies and resolve conflicts effectively",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Merge Types and Strategies",
+          "duration": 1,
+          "summary": "Understand different merge approaches in Git",
+          "knowledgeAcquired": [
+            "Fast-forward vs three-way merges",
+            "Merge commit creation and messages",
+            "Squash merging for clean history",
+            "Recursive merge strategy",
+            "Octopus merges for multiple branches"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Conflict Resolution Techniques",
+          "duration": 1,
+          "summary": "Resolve merge conflicts systematically",
+          "knowledgeAcquired": [
+            "Conflict marker interpretation",
+            "Manual conflict resolution process",
+            "Merge tool configuration and usage",
+            "Binary file conflict handling",
+            "Conflict prevention strategies"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Merge Operations",
+          "duration": 1,
+          "summary": "Perform complex merge operations",
+          "knowledgeAcquired": [
+            "Selective file merging with git checkout",
+            "Merge strategy options (-X theirs/ours)",
+            "Subtree merging for project integration",
+            "Merge conflict resolution automation",
+            "Post-merge testing and validation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-004",
+      "courseNumber": 4,
+      "title": "Remote Repository Management",
+      "duration": 3,
+      "description": "Manage remote repositories and distributed development",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Remote Repository Configuration",
+          "duration": 1,
+          "summary": "Set up and manage remote repositories",
+          "knowledgeAcquired": [
+            "Remote repository addition and removal",
+            "Remote URL configuration and updates",
+            "Multiple remote repository management",
+            "Remote branch tracking setup",
+            "Upstream branch configuration"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Distributed Development Patterns",
+          "duration": 1,
+          "summary": "Apply distributed development workflows",
+          "knowledgeAcquired": [
+            "Fork and pull request model",
+            "Shared repository workflow",
+            "Integration manager workflow",
+            "Dictator and lieutenants model",
+            "Decentralized development benefits"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Synchronization and Updates",
+          "duration": 1,
+          "summary": "Keep repositories synchronized across distributed teams",
+          "knowledgeAcquired": [
+            "Fetch vs pull operation differences",
+            "Remote branch pruning and cleanup",
+            "Force push safety and alternatives",
+            "Rebase vs merge for updates",
+            "Conflict resolution in distributed workflows"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-005",
+      "courseNumber": 5,
+      "title": "Code Review and Pull Requests",
+      "duration": 3,
+      "description": "Master code review processes and pull request workflows",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Pull Request Best Practices",
+          "duration": 1,
+          "summary": "Create effective pull requests for code review",
+          "knowledgeAcquired": [
+            "Pull request description and documentation",
+            "Small, focused change requests",
+            "Self-review before submission",
+            "Draft pull requests for early feedback",
+            "Pull request templates and checklists"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Code Review Techniques",
+          "duration": 1,
+          "summary": "Conduct thorough and constructive code reviews",
+          "knowledgeAcquired": [
+            "Code review checklist and criteria",
+            "Constructive feedback and communication",
+            "Security and performance review focus",
+            "Automated testing integration",
+            "Review assignment and approval workflows"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Tools and Integration",
+          "duration": 1,
+          "summary": "Use code review tools and integrate with development workflow",
+          "knowledgeAcquired": [
+            "GitHub/GitLab review interface",
+            "Inline comments and suggestions",
+            "Review status and approval systems",
+            "CI/CD integration with reviews",
+            "Branch protection and merge requirements"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-006",
+      "courseNumber": 6,
+      "title": "Git Hooks and Automation",
+      "duration": 3,
+      "description": "Automate workflows with Git hooks and custom scripts",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Client-Side Git Hooks",
+          "duration": 1,
+          "summary": "Implement client-side automation with Git hooks",
+          "knowledgeAcquired": [
+            "Pre-commit hooks for code quality",
+            "Commit-msg hooks for message formatting",
+            "Pre-push hooks for validation",
+            "Post-checkout hooks for environment setup",
+            "Hook script development in various languages"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Server-Side Git Hooks",
+          "duration": 1,
+          "summary": "Set up server-side automation and enforcement",
+          "knowledgeAcquired": [
+            "Pre-receive hooks for policy enforcement",
+            "Post-receive hooks for deployment",
+            "Update hooks for branch protection",
+            "Hook installation and management",
+            "Security considerations for server hooks"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Workflow Automation Tools",
+          "duration": 1,
+          "summary": "Integrate Git with automation and CI/CD tools",
+          "knowledgeAcquired": [
+            "Pre-commit framework setup",
+            "Husky for Node.js projects",
+            "Git integration with CI/CD pipelines",
+            "Automated code formatting and linting",
+            "Custom workflow script development"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "8-007",
+      "courseNumber": 7,
+      "title": "Team Collaboration and Project Management",
+      "duration": 2,
+      "description": "Apply Git in team environments with effective project management",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Team Git Policies and Standards",
+          "duration": 1,
+          "summary": "Establish team standards for Git usage",
+          "knowledgeAcquired": [
+            "Commit message conventions and standards",
+            "Branch naming conventions",
+            "Code review requirements and policies",
+            "Git workflow documentation",
+            "Team onboarding and training processes"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Integration with Project Management",
+          "duration": 1,
+          "summary": "Connect Git workflows with project management tools",
+          "knowledgeAcquired": [
+            "Issue tracking integration",
+            "Commit linking to issues and tickets",
+            "Release planning with Git milestones",
+            "Project board integration",
+            "Automated project status updates"
+          ]
+        }
+      ]
+    }
+  ]
+}

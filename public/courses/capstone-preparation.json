@@ -1,0 +1,78 @@
+{
+  "nodeId": "s4-m7",
+  "courseName": "Capstone Preparation & Contribution Readiness",
+  "totalDuration": 3,
+  "overview": "Prepare for professional software development by structuring large codebases, writing documentation, and getting ready to contribute to open source projects.",
+  "learningObjectives": [
+    "Structure and document large-scale software projects professionally",
+    "Create comprehensive contribution guidelines and developer documentation",
+    "Apply open source best practices and community engagement",
+    "Prepare projects for public release and community collaboration"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Professional Project Structure & Documentation",
+      "duration": 1,
+      "summary": "Learn to organize complex codebases with proper documentation, API references, and developer guides.",
+      "knowledgeAcquired": [
+        "Large codebase organization and module structure",
+        "API documentation with OpenAPI/Swagger specifications",
+        "README.md best practices and project presentation",
+        "Code documentation standards and inline comments",
+        "Architecture Decision Records (ADRs) and design docs",
+        "Version management and semantic versioning"
+      ],
+      "practicalExercises": [
+        "Restructure previous project with professional organization",
+        "Create comprehensive API documentation",
+        "Write detailed README with setup and usage instructions"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Open Source Contribution & Community Practices",
+      "duration": 1,
+      "summary": "Master open source contribution workflows and learn to engage effectively with developer communities.",
+      "knowledgeAcquired": [
+        "CONTRIBUTING.md and contributor guidelines creation",
+        "Issue templates and bug report standardization",
+        "Pull request templates and review processes",
+        "Code of conduct and community management",
+        "License selection and legal considerations",
+        "Release management and changelog maintenance"
+      ],
+      "practicalExercises": [
+        "Create comprehensive CONTRIBUTING.md guidelines",
+        "Set up issue templates and PR workflows",
+        "Define project governance and contribution processes"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Project Polish & Public Release",
+      "duration": 1,
+      "summary": "Apply final touches to make projects publication-ready with proper testing, security, and community features.",
+      "knowledgeAcquired": [
+        "Security audit and vulnerability assessment",
+        "Performance optimization and scalability review",
+        "Cross-platform compatibility and deployment options",
+        "Community building and user engagement strategies",
+        "Continuous integration for open source projects",
+        "Documentation websites and project marketing"
+      ],
+      "practicalExercises": [
+        "Conduct security audit and performance review",
+        "Set up automated testing and release workflows",
+        "Prepare project for public GitHub release with full documentation"
+      ]
+    }
+  ],
+  "prerequisites": ["DevSecOps & Security Engineering", "Software Testing & Debugging", "Git Advanced & Team Practices"],
+  "assessmentMethod": "Refactor previous project to be open-source ready with comprehensive documentation, issues, README.md, API docs, and CONTRIBUTING.md",
+  "resources": [
+    "Open Source Guide by GitHub",
+    "Producing Open Source Software by Karl Fogel",
+    "The Architecture of Open Source Applications"
+  ]
+}

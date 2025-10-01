@@ -1,0 +1,78 @@
+{
+  "nodeId": "s1-m6",
+  "courseName": "Number Systems & Binary Arithmetic",
+  "totalDuration": 3,
+  "overview": "Master the digital language of computers by understanding different number bases, binary operations, and how computers represent and manipulate numerical data.",
+  "learningObjectives": [
+    "Convert between binary, decimal, octal, and hexadecimal systems",
+    "Perform arithmetic operations in different number bases",
+    "Understand floating-point representation and limitations",
+    "Implement number conversion algorithms with error handling"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Number Base Fundamentals & Conversions",
+      "duration": 1,
+      "summary": "Learn how different number systems work and master conversion algorithms between bases.",
+      "knowledgeAcquired": [
+        "Positional notation and place value systems",
+        "Binary (base-2) representation and bit manipulation",
+        "Octal (base-8) and hexadecimal (base-16) systems",
+        "Conversion algorithms using division and remainder method",
+        "Fractional number conversion techniques",
+        "Relationship between binary, octal, and hexadecimal"
+      ],
+      "practicalExercises": [
+        "Implement base conversion functions for any base 2-36",
+        "Build a number base calculator with input validation",
+        "Create visual representations of place value systems"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Binary Arithmetic & Bitwise Operations",
+      "duration": 1,
+      "summary": "Master binary arithmetic operations and understand how computers perform calculations at the bit level.",
+      "knowledgeAcquired": [
+        "Binary addition, subtraction with carry/borrow",
+        "Two's complement representation for negative numbers",
+        "Binary multiplication and division algorithms",
+        "Bitwise operations (AND, OR, XOR, NOT, shifts)",
+        "Overflow detection and handling",
+        "Applications of bit manipulation in programming"
+      ],
+      "practicalExercises": [
+        "Implement binary arithmetic operations from scratch",
+        "Build a binary calculator with two's complement support",
+        "Create bit manipulation utilities (set, clear, toggle bits)"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Floating-Point & Advanced Representations",
+      "duration": 1,
+      "summary": "Understand how computers represent real numbers and the limitations of floating-point arithmetic.",
+      "knowledgeAcquired": [
+        "IEEE 754 floating-point standard (32-bit and 64-bit)",
+        "Sign, exponent, and mantissa components",
+        "Special values (infinity, NaN, denormalized numbers)",
+        "Floating-point precision and rounding errors",
+        "Fixed-point arithmetic as an alternative",
+        "Error handling and validation techniques"
+      ],
+      "practicalExercises": [
+        "Build a comprehensive number converter (binary/decimal/hex)",
+        "Implement floating-point representation visualizer",
+        "Create error handling for invalid inputs and edge cases"
+      ]
+    }
+  ],
+  "prerequisites": ["Discrete Mathematics"],
+  "assessmentMethod": "Multi-base converter with comprehensive error handling that switches between binary, decimal, and hexadecimal",
+  "resources": [
+    "Computer Systems: A Programmer's Perspective (Bryant & O'Hallaron)",
+    "IEEE 754 standard documentation",
+    "Online binary arithmetic calculators for verification"
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "nodeId": "s3-m2",
+  "courseName": "Advanced Backend & API Design",
+  "totalDuration": 3,
+  "overview": "Design and build production-ready APIs with advanced features like authentication, pagination, rate limiting, and external service integration.",
+  "learningObjectives": [
+    "Design scalable RESTful APIs with advanced features",
+    "Implement robust authentication and authorization systems",
+    "Integrate external APIs and handle third-party services",
+    "Apply API design best practices for production systems"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Advanced API Architecture & Design",
+      "duration": 1,
+      "summary": "Learn advanced API design patterns, versioning strategies, and scalable architecture principles.",
+      "knowledgeAcquired": [
+        "API versioning strategies (URL, header, query parameter)",
+        "Resource modeling and RESTful design best practices",
+        "Pagination, filtering, and sorting implementation",
+        "HATEOAS (Hypermedia as the Engine of Application State)",
+        "GraphQL introduction vs REST comparison",
+        "API documentation with OpenAPI/Swagger"
+      ],
+      "practicalExercises": [
+        "Design comprehensive API specification with OpenAPI",
+        "Implement pagination and filtering for large datasets",
+        "Create versioned API endpoints with backward compatibility"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Authentication, Authorization & Security",
+      "duration": 1,
+      "summary": "Implement enterprise-grade security with role-based access control and advanced authentication mechanisms.",
+      "knowledgeAcquired": [
+        "OAuth 2.0 and JWT implementation details",
+        "Role-based access control (RBAC) systems",
+        "API key management and rotation strategies",
+        "Rate limiting and request throttling algorithms",
+        "CORS configuration and preflight requests",
+        "API security headers and middleware"
+      ],
+      "practicalExercises": [
+        "Implement OAuth 2.0 authentication flow",
+        "Build RBAC system with user roles and permissions",
+        "Add rate limiting with Redis-based counters"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "External Integration & Production Features",
+      "duration": 1,
+      "summary": "Integrate with external services and implement production-ready features like file uploads and search.",
+      "knowledgeAcquired": [
+        "External API integration and error handling",
+        "File upload handling and storage strategies",
+        "Search functionality with indexing and optimization",
+        "Background job processing and queuing",
+        "Caching strategies (memory, Redis, CDN)",
+        "API monitoring and health checks"
+      ],
+      "practicalExercises": [
+        "Build note-sharing app with user roles and file uploads",
+        "Integrate external API (weather, maps, social media)",
+        "Implement full-text search with indexing"
+      ]
+    }
+  ],
+  "prerequisites": ["Backend Programming", "Application Security Basics", "Database Fundamentals"],
+  "assessmentMethod": "Collaborative note-sharing app with user roles, file uploads, search features, and external API integration",
+  "resources": [
+    "RESTful Web APIs by Richardson & Ruby",
+    "OAuth 2.0 specification and security best practices",
+    "OpenAPI/Swagger documentation tools"
+  ]
+}

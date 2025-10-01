@@ -1,0 +1,78 @@
+{
+  "nodeId": "s1-m8",
+  "courseName": "Git & Version Control",
+  "totalDuration": 3,
+  "overview": "Master professional version control with Git, learning to track changes, collaborate effectively, and recover from mistakes like a seasoned developer.",
+  "learningObjectives": [
+    "Understand Git's distributed version control model",
+    "Master branching, merging, and conflict resolution",
+    "Collaborate effectively using Git workflows",
+    "Recover from common Git mistakes and disasters"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Git Fundamentals & Repository Management",
+      "duration": 1,
+      "summary": "Learn core Git concepts, repository initialization, and basic version tracking workflows.",
+      "knowledgeAcquired": [
+        "Git's distributed version control model",
+        "Repository initialization and configuration",
+        "Working directory, staging area, and repository states",
+        "Basic commands: add, commit, status, log, diff",
+        "Commit messages and best practices",
+        ".gitignore patterns and file exclusion"
+      ],
+      "practicalExercises": [
+        "Initialize and configure a Git repository",
+        "Practice staging and committing changes",
+        "Write meaningful commit messages following conventions"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Branching, Merging & Collaboration",
+      "duration": 1,
+      "summary": "Master Git's powerful branching model and learn to collaborate effectively with others.",
+      "knowledgeAcquired": [
+        "Branch creation, switching, and management",
+        "Merge strategies: fast-forward, three-way merge",
+        "Conflict resolution techniques and tools",
+        "Remote repositories and push/pull operations",
+        "Clone, fetch, and remote tracking branches",
+        "Basic collaboration workflows (centralized, feature branch)"
+      ],
+      "practicalExercises": [
+        "Create feature branches and merge them back",
+        "Resolve merge conflicts manually",
+        "Set up remote repositories and practice collaboration"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Advanced Git & Recovery Techniques",
+      "duration": 1,
+      "summary": "Learn advanced Git features and how to recover from common mistakes and disasters.",
+      "knowledgeAcquired": [
+        "Git history visualization and navigation",
+        "Undoing changes: reset, revert, checkout",
+        "Stashing and temporary change management",
+        "Rebasing and history rewriting (basics)",
+        "Git hooks and automation",
+        "Recovery techniques for lost commits and files"
+      ],
+      "practicalExercises": [
+        "Manage project versions with branching history",
+        "Simulate and recover from common Git disasters",
+        "Set up automated workflows with Git hooks"
+      ]
+    }
+  ],
+  "prerequisites": ["Linux Installation & Shell Basics", "Bash Scripting & Command Line Tooling"],
+  "assessmentMethod": "Manage all semester projects in a single repository with proper branching history and pull request simulation",
+  "resources": [
+    "Pro Git book (free online)",
+    "Git documentation and cheat sheets",
+    "Interactive Git learning platforms (Learn Git Branching)"
+  ]
+}

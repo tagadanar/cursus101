@@ -1,0 +1,248 @@
+{
+  "moduleId": "s3-m5",
+  "moduleName": "Web & Network Security",
+  "totalHours": 60,
+  "overview": "Master web application and network security to defend against real-world attacks. Learn to prevent CSRF, XSS, SQL injection, and other common vulnerabilities. Implement secure authentication, encryption, and network defenses for production applications.",
+  "courses": [
+    {
+      "courseId": "5-001",
+      "courseNumber": 1,
+      "title": "Web Security Fundamentals",
+      "duration": 3,
+      "description": "Understand core web security concepts and threat landscape",
+      "steps": [
+        {"stepNumber": 1, "title": "Web Security Threat Landscape", "duration": 1, "summary": "Understand common web threats", "knowledgeAcquired": ["OWASP Top 10 vulnerabilities", "Attack vectors and methods", "Threat actor motivations", "Risk assessment principles", "Security incident impact"]},
+        {"stepNumber": 2, "title": "Security Principles", "duration": 1, "summary": "Apply fundamental security principles", "knowledgeAcquired": ["Defense in depth strategy", "Principle of least privilege", "Security by design", "Fail-safe defaults", "Complete mediation"]},
+        {"stepNumber": 3, "title": "Security Development Lifecycle", "duration": 1, "summary": "Integrate security into development", "knowledgeAcquired": ["Secure coding practices", "Security requirements analysis", "Threat modeling basics", "Security testing integration", "Security review processes"]}
+      ]
+    },
+    {
+      "courseId": "5-002",
+      "courseNumber": 2,
+      "title": "Input Validation and SQL Injection Prevention",
+      "duration": 3,
+      "description": "Prevent injection attacks through proper input validation",
+      "steps": [
+        {"stepNumber": 1, "title": "SQL Injection Attacks", "duration": 1, "summary": "Understand SQL injection vulnerabilities", "knowledgeAcquired": ["SQL injection attack vectors", "Union-based injection", "Blind SQL injection", "Time-based injection", "NoSQL injection variants"]},
+        {"stepNumber": 2, "title": "Input Validation Strategies", "duration": 1, "summary": "Implement robust input validation", "knowledgeAcquired": ["Whitelist vs blacklist validation", "Data type validation", "Length and format checking", "Regular expression patterns", "Validation error handling"]},
+        {"stepNumber": 3, "title": "Parameterized Queries and ORM Security", "duration": 1, "summary": "Use safe database interaction patterns", "knowledgeAcquired": ["Prepared statement implementation", "Parameterized query usage", "ORM security best practices", "Stored procedure security", "Database privilege management"]}
+      ]
+    },
+    {
+      "courseId": "5-003",
+      "courseNumber": 3,
+      "title": "Cross-Site Scripting (XSS) Prevention",
+      "duration": 3,
+      "description": "Protect against XSS attacks and malicious script injection",
+      "steps": [
+        {"stepNumber": 1, "title": "XSS Attack Types", "duration": 1, "summary": "Understand different XSS vulnerabilities", "knowledgeAcquired": ["Reflected XSS attacks", "Stored XSS vulnerabilities", "DOM-based XSS", "Blind XSS detection", "XSS attack payloads"]},
+        {"stepNumber": 2, "title": "Output Encoding and Sanitization", "duration": 1, "summary": "Safely handle user-generated content", "knowledgeAcquired": ["HTML entity encoding", "JavaScript escaping", "CSS context encoding", "URL encoding", "Attribute encoding"]},
+        {"stepNumber": 3, "title": "Content Security Policy (CSP)", "duration": 1, "summary": "Implement CSP for XSS mitigation", "knowledgeAcquired": ["CSP directive configuration", "Nonce and hash-based policies", "Report-only mode", "CSP bypass prevention", "Policy evolution strategies"]}
+      ]
+    },
+    {
+      "courseId": "5-004",
+      "courseNumber": 4,
+      "title": "Cross-Site Request Forgery (CSRF) Protection",
+      "duration": 3,
+      "description": "Defend against CSRF attacks and unauthorized actions",
+      "steps": [
+        {"stepNumber": 1, "title": "CSRF Attack Mechanisms", "duration": 1, "summary": "Understand CSRF vulnerabilities", "knowledgeAcquired": ["CSRF attack scenarios", "State-changing operations", "Social engineering tactics", "Attack delivery methods", "Impact assessment"]},
+        {"stepNumber": 2, "title": "CSRF Token Implementation", "duration": 1, "summary": "Implement CSRF protection", "knowledgeAcquired": ["Synchronizer token pattern", "Double submit cookie", "Token generation and validation", "Token lifecycle management", "AJAX CSRF protection"]},
+        {"stepNumber": 3, "title": "SameSite Cookies and Alternative Defenses", "duration": 1, "summary": "Use modern CSRF prevention techniques", "knowledgeAcquired": ["SameSite cookie attribute", "Origin header validation", "Referer header checking", "Custom header requirements", "Framework-specific protections"]}
+      ]
+    },
+    {
+      "courseId": "5-005",
+      "courseNumber": 5,
+      "title": "Authentication Security",
+      "duration": 3,
+      "description": "Implement secure authentication mechanisms",
+      "steps": [
+        {"stepNumber": 1, "title": "Password Security", "duration": 1, "summary": "Secure password handling", "knowledgeAcquired": ["Password hashing algorithms", "Salt generation and usage", "Password strength requirements", "Breach protection strategies", "Password reset security"]},
+        {"stepNumber": 2, "title": "Multi-Factor Authentication", "duration": 1, "summary": "Implement additional authentication factors", "knowledgeAcquired": ["TOTP implementation", "SMS-based authentication", "Hardware token integration", "Biometric authentication", "Backup authentication methods"]},
+        {"stepNumber": 3, "title": "Session Management", "duration": 1, "summary": "Secure session handling", "knowledgeAcquired": ["Session token generation", "Session storage security", "Session timeout policies", "Session fixation prevention", "Concurrent session handling"]}
+      ]
+    },
+    {
+      "courseId": "5-006",
+      "courseNumber": 6,
+      "title": "Authorization and Access Control",
+      "duration": 3,
+      "description": "Implement fine-grained access controls",
+      "steps": [
+        {"stepNumber": 1, "title": "Access Control Models", "duration": 1, "summary": "Design access control systems", "knowledgeAcquired": ["Role-based access control (RBAC)", "Attribute-based access control (ABAC)", "Mandatory access control", "Discretionary access control", "Rule-based access control"]},
+        {"stepNumber": 2, "title": "Privilege Escalation Prevention", "duration": 1, "summary": "Prevent unauthorized privilege elevation", "knowledgeAcquired": ["Horizontal privilege escalation", "Vertical privilege escalation", "Direct object reference protection", "Path traversal prevention", "Function-level access control"]},
+        {"stepNumber": 3, "title": "OAuth and JWT Security", "duration": 1, "summary": "Secure token-based authorization", "knowledgeAcquired": ["OAuth 2.0 security considerations", "JWT vulnerability prevention", "Token validation", "Scope management", "Refresh token security"]}
+      ]
+    },
+    {
+      "courseId": "5-007",
+      "courseNumber": 7,
+      "title": "Cryptography and Data Protection",
+      "duration": 3,
+      "description": "Implement cryptographic controls for data protection",
+      "steps": [
+        {"stepNumber": 1, "title": "Symmetric and Asymmetric Cryptography", "duration": 1, "summary": "Use encryption effectively", "knowledgeAcquired": ["Symmetric encryption algorithms", "Asymmetric encryption usage", "Key generation and management", "Initialization vector usage", "Cryptographic modes"]},
+        {"stepNumber": 2, "title": "Digital Signatures and Hashing", "duration": 1, "summary": "Ensure data integrity", "knowledgeAcquired": ["Digital signature creation", "Hash function selection", "Message authentication codes", "Certificate validation", "Non-repudiation"]},
+        {"stepNumber": 3, "title": "Transport Layer Security", "duration": 1, "summary": "Secure data in transit", "knowledgeAcquired": ["TLS configuration", "Certificate management", "Perfect forward secrecy", "HSTS implementation", "Certificate pinning"]}
+      ]
+    },
+    {
+      "courseId": "5-008",
+      "courseNumber": 8,
+      "title": "Network Security Fundamentals",
+      "duration": 3,
+      "description": "Secure network communications and infrastructure",
+      "steps": [
+        {"stepNumber": 1, "title": "Network Security Architecture", "duration": 1, "summary": "Design secure network topologies", "knowledgeAcquired": ["Network segmentation", "DMZ configuration", "Firewall placement", "Network monitoring", "Traffic analysis"]},
+        {"stepNumber": 2, "title": "Firewall Configuration", "duration": 1, "summary": "Configure network firewalls", "knowledgeAcquired": ["Packet filtering rules", "Stateful inspection", "Application layer filtering", "Default deny policies", "Rule optimization"]},
+        {"stepNumber": 3, "title": "Intrusion Detection and Prevention", "duration": 1, "summary": "Detect and prevent network attacks", "knowledgeAcquired": ["IDS vs IPS systems", "Signature-based detection", "Anomaly detection", "False positive management", "Incident response integration"]}
+      ]
+    },
+    {
+      "courseId": "5-009",
+      "courseNumber": 9,
+      "title": "Web Application Firewall (WAF) and DDoS Protection",
+      "duration": 3,
+      "description": "Protect web applications with WAF and DDoS mitigation",
+      "steps": [
+        {"stepNumber": 1, "title": "WAF Configuration", "duration": 1, "summary": "Configure web application firewalls", "knowledgeAcquired": ["WAF rule configuration", "Custom rule creation", "Rate limiting rules", "Geographic blocking", "Bot protection"]},
+        {"stepNumber": 2, "title": "DDoS Attack Types", "duration": 1, "summary": "Understand DDoS attack vectors", "knowledgeAcquired": ["Volumetric attacks", "Protocol attacks", "Application layer attacks", "Botnet operations", "Attack amplification"]},
+        {"stepNumber": 3, "title": "DDoS Mitigation Strategies", "duration": 1, "summary": "Implement DDoS protection", "knowledgeAcquired": ["Traffic scrubbing", "Rate limiting implementation", "CDN-based protection", "Blackhole routing", "Incident response procedures"]}
+      ]
+    },
+    {
+      "courseId": "5-010",
+      "courseNumber": 10,
+      "title": "API Security",
+      "duration": 3,
+      "description": "Secure APIs against common attacks",
+      "steps": [
+        {"stepNumber": 1, "title": "API Authentication and Authorization", "duration": 1, "summary": "Secure API access", "knowledgeAcquired": ["API key management", "Token-based authentication", "OAuth for APIs", "Scope-based authorization", "Rate limiting per client"]},
+        {"stepNumber": 2, "title": "API Input Validation", "duration": 1, "summary": "Validate API inputs", "knowledgeAcquired": ["Schema validation", "Parameter sanitization", "File upload security", "JSON/XML parsing security", "Content-type validation"]},
+        {"stepNumber": 3, "title": "API Security Testing", "duration": 1, "summary": "Test API security", "knowledgeAcquired": ["Automated security testing", "Penetration testing APIs", "Fuzzing techniques", "Security test automation", "Vulnerability scanning"]}
+      ]
+    },
+    {
+      "courseId": "5-011",
+      "courseNumber": 11,
+      "title": "Secure File Upload and Handling",
+      "duration": 3,
+      "description": "Safely handle file uploads and downloads",
+      "steps": [
+        {"stepNumber": 1, "title": "File Upload Security", "duration": 1, "summary": "Secure file upload functionality", "knowledgeAcquired": ["File type validation", "File size limitations", "Malware scanning", "Upload path restrictions", "Executable file prevention"]},
+        {"stepNumber": 2, "title": "File Storage Security", "duration": 1, "summary": "Secure file storage", "knowledgeAcquired": ["Secure storage locations", "File permission management", "Access control for files", "File encryption", "Backup security"]},
+        {"stepNumber": 3, "title": "File Serving Security", "duration": 1, "summary": "Safely serve files to users", "knowledgeAcquired": ["Download authentication", "Path traversal prevention", "Content-type headers", "Cache control", "Hotlinking protection"]}
+      ]
+    },
+    {
+      "courseId": "5-012",
+      "courseNumber": 12,
+      "title": "Security Headers and Browser Security",
+      "duration": 3,
+      "description": "Implement browser security controls",
+      "steps": [
+        {"stepNumber": 1, "title": "HTTP Security Headers", "duration": 1, "summary": "Configure security headers", "knowledgeAcquired": ["X-Frame-Options header", "X-Content-Type-Options", "X-XSS-Protection", "Strict-Transport-Security", "Referrer-Policy"]},
+        {"stepNumber": 2, "title": "Content Security Policy", "duration": 1, "summary": "Implement comprehensive CSP", "knowledgeAcquired": ["CSP directives", "Nonce implementation", "Report URI configuration", "CSP reporting analysis", "Policy testing and deployment"]},
+        {"stepNumber": 3, "title": "Browser Security Features", "duration": 1, "summary": "Leverage browser security mechanisms", "knowledgeAcquired": ["Same-origin policy", "CORS configuration", "Subresource integrity", "Feature policy", "Permissions policy"]}
+      ]
+    },
+    {
+      "courseId": "5-013",
+      "courseNumber": 13,
+      "title": "Security Testing and Vulnerability Assessment",
+      "duration": 3,
+      "description": "Test applications for security vulnerabilities",
+      "steps": [
+        {"stepNumber": 1, "title": "Static Application Security Testing", "duration": 1, "summary": "Analyze code for security issues", "knowledgeAcquired": ["SAST tool configuration", "Code review for security", "Vulnerability pattern recognition", "False positive management", "Remediation guidance"]},
+        {"stepNumber": 2, "title": "Dynamic Application Security Testing", "duration": 1, "summary": "Test running applications", "knowledgeAcquired": ["DAST tool usage", "Automated security scanning", "Manual penetration testing", "Vulnerability validation", "Reporting and remediation"]},
+        {"stepNumber": 3, "title": "Interactive Application Security Testing", "duration": 1, "summary": "Combine static and dynamic testing", "knowledgeAcquired": ["IAST implementation", "Runtime vulnerability detection", "Continuous security testing", "DevSecOps integration", "Security test automation"]}
+      ]
+    },
+    {
+      "courseId": "5-014",
+      "courseNumber": 14,
+      "title": "Incident Response and Forensics",
+      "duration": 3,
+      "description": "Respond to security incidents effectively",
+      "steps": [
+        {"stepNumber": 1, "title": "Incident Response Planning", "duration": 1, "summary": "Prepare for security incidents", "knowledgeAcquired": ["Incident response procedures", "Team roles and responsibilities", "Communication protocols", "Escalation procedures", "Legal considerations"]},
+        {"stepNumber": 2, "title": "Digital Forensics", "duration": 1, "summary": "Investigate security incidents", "knowledgeAcquired": ["Evidence collection", "Log analysis techniques", "Chain of custody", "Forensic tools usage", "Timeline reconstruction"]},
+        {"stepNumber": 3, "title": "Recovery and Lessons Learned", "duration": 1, "summary": "Recover from incidents", "knowledgeAcquired": ["System restoration", "Business continuity", "Post-incident analysis", "Process improvement", "Documentation updates"]}
+      ]
+    },
+    {
+      "courseId": "5-015",
+      "courseNumber": 15,
+      "title": "Compliance and Regulatory Security",
+      "duration": 3,
+      "description": "Meet security compliance requirements",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Frameworks", "duration": 1, "summary": "Understand security frameworks", "knowledgeAcquired": ["ISO 27001 requirements", "NIST Cybersecurity Framework", "SOC 2 compliance", "PCI DSS standards", "GDPR security requirements"]},
+        {"stepNumber": 2, "title": "Risk Assessment and Management", "duration": 1, "summary": "Assess and manage security risks", "knowledgeAcquired": ["Risk identification", "Vulnerability assessment", "Threat modeling", "Risk mitigation strategies", "Risk monitoring"]},
+        {"stepNumber": 3, "title": "Security Auditing", "duration": 1, "summary": "Conduct security audits", "knowledgeAcquired": ["Audit planning", "Control testing", "Evidence documentation", "Finding reporting", "Remediation tracking"]}
+      ]
+    },
+    {
+      "courseId": "5-016",
+      "courseNumber": 16,
+      "title": "Mobile and IoT Security",
+      "duration": 3,
+      "description": "Secure mobile applications and IoT devices",
+      "steps": [
+        {"stepNumber": 1, "title": "Mobile Application Security", "duration": 1, "summary": "Secure mobile apps", "knowledgeAcquired": ["Mobile platform security", "App store security", "Data storage security", "Communication security", "Reverse engineering protection"]},
+        {"stepNumber": 2, "title": "IoT Device Security", "duration": 1, "summary": "Secure IoT implementations", "knowledgeAcquired": ["Device authentication", "Secure firmware updates", "Network segmentation", "Default credential changes", "Encryption implementation"]},
+        {"stepNumber": 3, "title": "API Security for Mobile/IoT", "duration": 1, "summary": "Secure mobile and IoT APIs", "knowledgeAcquired": ["Certificate pinning", "API rate limiting", "Device fingerprinting", "Anomaly detection", "Backend security"]}
+      ]
+    },
+    {
+      "courseId": "5-017",
+      "courseNumber": 17,
+      "title": "Cloud Security",
+      "duration": 3,
+      "description": "Secure cloud-based applications and infrastructure",
+      "steps": [
+        {"stepNumber": 1, "title": "Shared Responsibility Model", "duration": 1, "summary": "Understand cloud security responsibilities", "knowledgeAcquired": ["Provider vs customer responsibilities", "Security control mapping", "Compliance in the cloud", "Due diligence requirements", "Third-party risk management"]},
+        {"stepNumber": 2, "title": "Cloud Configuration Security", "duration": 1, "summary": "Secure cloud configurations", "knowledgeAcquired": ["IAM best practices", "Network security groups", "Storage bucket security", "API security", "Monitoring and logging"]},
+        {"stepNumber": 3, "title": "Container Security", "duration": 1, "summary": "Secure containerized applications", "knowledgeAcquired": ["Image security scanning", "Runtime protection", "Network policies", "Secrets management", "Orchestration security"]}
+      ]
+    },
+    {
+      "courseId": "5-018",
+      "courseNumber": 18,
+      "title": "DevSecOps and Security Automation",
+      "duration": 3,
+      "description": "Integrate security into DevOps processes",
+      "steps": [
+        {"stepNumber": 1, "title": "Security in CI/CD Pipelines", "duration": 1, "summary": "Automate security in pipelines", "knowledgeAcquired": ["Security gate implementation", "Automated testing integration", "Vulnerability scanning", "Compliance checking", "Security approval workflows"]},
+        {"stepNumber": 2, "title": "Infrastructure as Code Security", "duration": 1, "summary": "Secure infrastructure automation", "knowledgeAcquired": ["Template security scanning", "Configuration validation", "Policy as code", "Drift detection", "Compliance automation"]},
+        {"stepNumber": 3, "title": "Security Monitoring Automation", "duration": 1, "summary": "Automate security monitoring", "knowledgeAcquired": ["SIEM integration", "Automated alerting", "Threat hunting automation", "Response orchestration", "Metrics and reporting"]}
+      ]
+    },
+    {
+      "courseId": "5-019",
+      "courseNumber": 19,
+      "title": "Advanced Threat Detection",
+      "duration": 3,
+      "description": "Detect sophisticated security threats",
+      "steps": [
+        {"stepNumber": 1, "title": "Behavioral Analysis", "duration": 1, "summary": "Detect anomalous behavior", "knowledgeAcquired": ["User behavior analytics", "Entity behavior analytics", "Machine learning for detection", "Baseline establishment", "Anomaly scoring"]},
+        {"stepNumber": 2, "title": "Threat Intelligence", "duration": 1, "summary": "Use threat intelligence effectively", "knowledgeAcquired": ["Threat feed integration", "Indicator of compromise", "Attribution analysis", "Threat hunting", "Intelligence sharing"]},
+        {"stepNumber": 3, "title": "Advanced Persistent Threats", "duration": 1, "summary": "Detect and respond to APTs", "knowledgeAcquired": ["APT attack patterns", "Lateral movement detection", "Command and control detection", "Data exfiltration prevention", "Attribution techniques"]}
+      ]
+    },
+    {
+      "courseId": "5-020",
+      "courseNumber": 20,
+      "title": "Security Capstone Project",
+      "duration": 3,
+      "description": "Build a comprehensive security assessment and defense system",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Assessment", "duration": 1, "summary": "Conduct comprehensive security assessment", "knowledgeAcquired": ["Vulnerability assessment execution", "Penetration testing", "Risk analysis", "Security control evaluation", "Compliance assessment"]},
+        {"stepNumber": 2, "title": "Defense Implementation", "duration": 1, "summary": "Implement security controls", "knowledgeAcquired": ["Multi-layered defense implementation", "Security monitoring setup", "Incident response procedures", "Security automation", "User security training"]},
+        {"stepNumber": 3, "title": "Security Program Management", "duration": 1, "summary": "Manage ongoing security program", "knowledgeAcquired": ["Security metrics and reporting", "Continuous improvement", "Security awareness program", "Vendor risk management", "Strategic security planning"]}
+      ]
+    }
+  ]
+}

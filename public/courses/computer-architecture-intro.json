@@ -1,0 +1,78 @@
+{
+  "nodeId": "s1-m7",
+  "courseName": "Computer Architecture (Intro)",
+  "totalDuration": 3,
+  "overview": "Understand how computers work from power-on to program execution, exploring the fundamental components and processes that make computing possible.",
+  "learningObjectives": [
+    "Explain the fetch-decode-execute cycle of CPU operation",
+    "Understand memory hierarchy and data storage systems",
+    "Describe the relationship between hardware and software",
+    "Simulate basic computer operations and instruction processing"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "CPU Fundamentals & Instruction Processing",
+      "duration": 1,
+      "summary": "Explore the Central Processing Unit's core components and how it processes instructions through the fetch-decode-execute cycle.",
+      "knowledgeAcquired": [
+        "CPU components: ALU, Control Unit, Registers",
+        "Fetch-Decode-Execute cycle in detail",
+        "Instruction formats and machine language basics",
+        "Program Counter (PC) and instruction sequencing",
+        "CPU registers and their specific purposes",
+        "Clock cycles and instruction timing"
+      ],
+      "practicalExercises": [
+        "Trace instruction execution through the CPU cycle",
+        "Simulate a simple CPU with basic instructions",
+        "Analyze assembly code and its execution flow"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Memory Systems & Data Pathways",
+      "duration": 1,
+      "summary": "Learn how computers store and access data through various memory systems and interconnection pathways.",
+      "knowledgeAcquired": [
+        "Memory hierarchy: registers, cache, RAM, storage",
+        "Von Neumann vs Harvard architecture",
+        "Address buses, data buses, and control buses",
+        "Memory addressing modes and data access patterns",
+        "Input/Output (I/O) system basics",
+        "Interrupts and system calls introduction"
+      ],
+      "practicalExercises": [
+        "Map memory addresses in a simple system",
+        "Simulate data movement through buses",
+        "Calculate memory access times and bottlenecks"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "System Boot Process & Integration",
+      "duration": 1,
+      "summary": "Understand the complete computer startup process and how hardware and software components work together.",
+      "knowledgeAcquired": [
+        "Boot process from power-on to OS loading",
+        "BIOS/UEFI firmware and system initialization",
+        "Bootloader function and operating system handoff",
+        "Hardware abstraction and device drivers",
+        "Performance factors and optimization principles",
+        "Modern processor features (pipelining, multi-core basics)"
+      ],
+      "practicalExercises": [
+        "Simulate a simplified CPU execution loop",
+        "Trace the boot process on a real computer",
+        "Build a virtual computer model with basic components"
+      ]
+    }
+  ],
+  "prerequisites": ["Number Systems & Binary Arithmetic", "Programming in C (Part 1: Basics)"],
+  "assessmentMethod": "Simulate a simplified CPU loop: fetch, decode, execute with basic instruction set",
+  "resources": [
+    "Computer Organization and Design by Patterson & Hennessy",
+    "CPU simulation software and emulators",
+    "Computer architecture visualization tools"
+  ]
+}

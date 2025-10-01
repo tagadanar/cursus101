@@ -1,0 +1,331 @@
+{
+  "moduleId": "s4-m2",
+  "moduleName": "Software Testing & Debugging Techniques",
+  "totalHours": 80,
+  "overview": "Master comprehensive testing methodologies and debugging techniques for building bulletproof software. Learn to write effective tests at all levels, debug complex issues systematically, and implement quality assurance practices that ensure reliable, maintainable code in production environments.",
+  "courses": [
+    {
+      "courseId": "2-001",
+      "courseNumber": 1,
+      "title": "Testing Fundamentals and Strategy",
+      "duration": 3,
+      "description": "Establish testing principles and develop comprehensive testing strategies",
+      "steps": [
+        {"stepNumber": 1, "title": "Testing Pyramid and Philosophy", "duration": 1, "summary": "Understand testing principles and the testing pyramid", "knowledgeAcquired": ["Unit vs integration vs E2E testing", "Testing pyramid structure and ratios", "Test-driven development (TDD) principles", "Behavior-driven development (BDD)", "Testing ROI and cost-benefit analysis"]},
+        {"stepNumber": 2, "title": "Test Planning and Strategy", "duration": 1, "summary": "Plan comprehensive testing strategies", "knowledgeAcquired": ["Test strategy development", "Risk-based testing approaches", "Test coverage planning", "Testing in different environments", "Quality gates and acceptance criteria"]},
+        {"stepNumber": 3, "title": "Testing Mindset and Culture", "duration": 1, "summary": "Develop quality-focused mindset and practices", "knowledgeAcquired": ["Shift-left testing principles", "Quality as team responsibility", "Testing in agile workflows", "Continuous testing practices", "Testing metrics and KPIs"]}
+      ]
+    },
+    {
+      "courseId": "2-002",
+      "courseNumber": 2,
+      "title": "Unit Testing Mastery",
+      "duration": 3,
+      "description": "Master unit testing techniques and best practices",
+      "steps": [
+        {"stepNumber": 1, "title": "Unit Test Design Principles", "duration": 1, "summary": "Design effective unit tests", "knowledgeAcquired": ["AAA pattern (Arrange, Act, Assert)", "Test isolation and independence", "Fast and deterministic tests", "Test naming conventions", "Single responsibility in tests"]},
+        {"stepNumber": 2, "title": "Mocking and Test Doubles", "duration": 1, "summary": "Use mocks, stubs, and test doubles effectively", "knowledgeAcquired": ["Mock vs stub vs fake vs spy", "Dependency injection for testing", "Mock frameworks and libraries", "Testing external dependencies", "Avoiding over-mocking antipatterns"]},
+        {"stepNumber": 3, "title": "Advanced Unit Testing Patterns", "duration": 1, "summary": "Apply advanced unit testing techniques", "knowledgeAcquired": ["Parameterized and data-driven tests", "Testing async and concurrent code", "Testing error conditions and edge cases", "Property-based testing", "Mutation testing for test quality"]}
+      ]
+    },
+    {
+      "courseId": "2-003",
+      "courseNumber": 3,
+      "title": "Integration Testing Strategies",
+      "duration": 3,
+      "description": "Implement effective integration testing across system boundaries",
+      "steps": [
+        {"stepNumber": 1, "title": "Integration Testing Fundamentals", "duration": 1, "summary": "Understand integration testing approaches", "knowledgeAcquired": ["Big bang vs incremental integration", "Top-down vs bottom-up testing", "API contract testing", "Database integration testing", "Third-party service integration"]},
+        {"stepNumber": 2, "title": "Microservices Integration Testing", "duration": 1, "summary": "Test microservices interactions", "knowledgeAcquired": ["Service virtualization and stubbing", "Contract testing with Pact", "Integration test environments", "Service mesh testing", "Event-driven system testing"]},
+        {"stepNumber": 3, "title": "CI/CD Integration Testing", "duration": 1, "summary": "Integrate testing into CI/CD pipelines", "knowledgeAcquired": ["Pipeline testing stages", "Test environment management", "Parallel test execution", "Test result reporting", "Flaky test identification and resolution"]}
+      ]
+    },
+    {
+      "courseId": "2-004",
+      "courseNumber": 4,
+      "title": "End-to-End Testing Implementation",
+      "duration": 3,
+      "description": "Build comprehensive end-to-end testing suites",
+      "steps": [
+        {"stepNumber": 1, "title": "E2E Testing Framework Setup", "duration": 1, "summary": "Set up robust E2E testing frameworks", "knowledgeAcquired": ["Selenium, Cypress, Playwright comparison", "Page Object Model pattern", "Test data management", "Environment configuration", "Cross-browser testing setup"]},
+        {"stepNumber": 2, "title": "User Journey Testing", "duration": 1, "summary": "Test complete user workflows", "knowledgeAcquired": ["Critical path identification", "User persona-based testing", "Multi-step workflow testing", "State management across journeys", "Error scenario testing"]},
+        {"stepNumber": 3, "title": "E2E Test Optimization", "duration": 1, "summary": "Optimize E2E test performance and reliability", "knowledgeAcquired": ["Test execution speed optimization", "Parallel E2E test execution", "Visual regression testing", "Mobile and responsive testing", "Accessibility testing automation"]}
+      ]
+    },
+    {
+      "courseId": "2-005",
+      "courseNumber": 5,
+      "title": "Test Automation Architecture",
+      "duration": 3,
+      "description": "Design scalable test automation architectures",
+      "steps": [
+        {"stepNumber": 1, "title": "Test Automation Framework Design", "duration": 1, "summary": "Design maintainable test automation frameworks", "knowledgeAcquired": ["Framework architecture patterns", "Test code organization", "Reusable test components", "Configuration management", "Test utility libraries"]},
+        {"stepNumber": 2, "title": "Data-Driven Testing", "duration": 1, "summary": "Implement data-driven test approaches", "knowledgeAcquired": ["Test data externalization", "Database-driven testing", "API-driven test data", "Test data factories", "Dynamic test generation"]},
+        {"stepNumber": 3, "title": "Cross-Platform Test Automation", "duration": 1, "summary": "Automate testing across platforms", "knowledgeAcquired": ["Mobile test automation", "Desktop application testing", "API test automation", "Database testing automation", "Cloud-based testing platforms"]}
+      ]
+    },
+    {
+      "courseId": "2-006",
+      "courseNumber": 6,
+      "title": "Performance Testing Fundamentals",
+      "duration": 3,
+      "description": "Implement performance testing strategies",
+      "steps": [
+        {"stepNumber": 1, "title": "Performance Testing Types", "duration": 1, "summary": "Understand different performance testing approaches", "knowledgeAcquired": ["Load vs stress vs spike testing", "Volume and endurance testing", "Performance testing metrics", "Baseline establishment", "Performance requirements definition"]},
+        {"stepNumber": 2, "title": "Load Testing Implementation", "duration": 1, "summary": "Implement comprehensive load testing", "knowledgeAcquired": ["JMeter and k6 load testing", "Realistic load simulation", "Distributed load testing", "Performance monitoring during tests", "Bottleneck identification"]},
+        {"stepNumber": 3, "title": "Performance Test Analysis", "duration": 1, "summary": "Analyze performance test results", "knowledgeAcquired": ["Response time analysis", "Throughput and latency metrics", "Resource utilization analysis", "Performance trend analysis", "Performance regression detection"]}
+      ]
+    },
+    {
+      "courseId": "2-007",
+      "courseNumber": 7,
+      "title": "Security Testing Practices",
+      "duration": 3,
+      "description": "Implement security testing in development workflows",
+      "steps": [
+        {"stepNumber": 1, "title": "Security Testing Fundamentals", "duration": 1, "summary": "Understand security testing principles", "knowledgeAcquired": ["OWASP Top 10 testing", "Authentication and authorization testing", "Input validation testing", "Session management testing", "Cryptography implementation testing"]},
+        {"stepNumber": 2, "title": "Automated Security Testing", "duration": 1, "summary": "Automate security testing processes", "knowledgeAcquired": ["Static Application Security Testing (SAST)", "Dynamic Application Security Testing (DAST)", "Interactive Application Security Testing (IAST)", "Dependency vulnerability scanning", "Security test integration in CI/CD"]},
+        {"stepNumber": 3, "title": "Penetration Testing Basics", "duration": 1, "summary": "Perform basic penetration testing", "knowledgeAcquired": ["Threat modeling for testing", "Manual security testing techniques", "Security test case design", "Vulnerability assessment", "Security test reporting"]}
+      ]
+    },
+    {
+      "courseId": "2-008",
+      "courseNumber": 8,
+      "title": "Test Coverage and Quality Metrics",
+      "duration": 3,
+      "description": "Measure and improve test coverage and quality",
+      "steps": [
+        {"stepNumber": 1, "title": "Code Coverage Analysis", "duration": 1, "summary": "Implement comprehensive code coverage measurement", "knowledgeAcquired": ["Line, branch, and path coverage", "Coverage tools and configuration", "Coverage reporting and visualization", "Coverage targets and thresholds", "Coverage-driven test improvement"]},
+        {"stepNumber": 2, "title": "Test Quality Metrics", "duration": 1, "summary": "Measure test suite quality and effectiveness", "knowledgeAcquired": ["Test execution metrics", "Defect detection effectiveness", "Test maintenance metrics", "Flaky test identification", "Test suite health monitoring"]},
+        {"stepNumber": 3, "title": "Quality Gates and Standards", "duration": 1, "summary": "Implement quality gates in development process", "knowledgeAcquired": ["Quality gate configuration", "Automated quality checks", "Code quality standards", "Review and approval processes", "Continuous quality improvement"]}
+      ]
+    },
+    {
+      "courseId": "2-009",
+      "courseNumber": 9,
+      "title": "Debugging Methodology and Tools",
+      "duration": 3,
+      "description": "Master systematic debugging approaches and tools",
+      "steps": [
+        {"stepNumber": 1, "title": "Debugging Fundamentals", "duration": 1, "summary": "Develop systematic debugging methodology", "knowledgeAcquired": ["Debugging mindset and approach", "Problem isolation techniques", "Hypothesis-driven debugging", "Root cause analysis methods", "Documentation of debugging process"]},
+        {"stepNumber": 2, "title": "Debugging Tools Mastery", "duration": 1, "summary": "Master debugging tools and techniques", "knowledgeAcquired": ["IDE debugger features", "Command-line debugging tools", "Memory debugging and profiling", "Network debugging tools", "Log analysis for debugging"]},
+        {"stepNumber": 3, "title": "Advanced Debugging Techniques", "duration": 1, "summary": "Apply advanced debugging strategies", "knowledgeAcquired": ["Remote debugging techniques", "Multi-threaded debugging", "Debugging distributed systems", "Performance debugging", "Security issue debugging"]}
+      ]
+    },
+    {
+      "courseId": "2-010",
+      "courseNumber": 10,
+      "title": "Production Debugging and Observability",
+      "duration": 3,
+      "description": "Debug issues in production environments",
+      "steps": [
+        {"stepNumber": 1, "title": "Production Debugging Strategy", "duration": 1, "summary": "Develop production-safe debugging approaches", "knowledgeAcquired": ["Non-intrusive debugging techniques", "Production debugging tools", "Live debugging considerations", "Impact minimization strategies", "Emergency debugging procedures"]},
+        {"stepNumber": 2, "title": "Log-Based Debugging", "duration": 1, "summary": "Use logs effectively for debugging", "knowledgeAcquired": ["Structured logging for debugging", "Log correlation and analysis", "Log search and filtering", "Real-time log monitoring", "Log-based incident response"]},
+        {"stepNumber": 3, "title": "Distributed System Debugging", "duration": 1, "summary": "Debug issues across distributed systems", "knowledgeAcquired": ["Distributed tracing for debugging", "Cross-service debugging", "Network issue debugging", "Consensus and coordination debugging", "Partial failure debugging"]}
+      ]
+    },
+    {
+      "courseId": "2-011",
+      "courseNumber": 11,
+      "title": "Error Handling and Resilience Testing",
+      "duration": 3,
+      "description": "Test error handling and system resilience",
+      "steps": [
+        {"stepNumber": 1, "title": "Error Handling Testing", "duration": 1, "summary": "Test comprehensive error handling", "knowledgeAcquired": ["Exception handling testing", "Error propagation testing", "Graceful degradation testing", "Error message and UX testing", "Recovery mechanism testing"]},
+        {"stepNumber": 2, "title": "Chaos Engineering", "duration": 1, "summary": "Implement chaos engineering practices", "knowledgeAcquired": ["Chaos engineering principles", "Fault injection techniques", "Service failure simulation", "Network partition testing", "Resource exhaustion testing"]},
+        {"stepNumber": 3, "title": "Resilience and Recovery Testing", "duration": 1, "summary": "Test system resilience and recovery", "knowledgeAcquired": ["Disaster recovery testing", "Backup and restore testing", "Failover mechanism testing", "Circuit breaker testing", "Bulkhead pattern testing"]}
+      ]
+    },
+    {
+      "courseId": "2-012",
+      "courseNumber": 12,
+      "title": "API Testing and Contract Testing",
+      "duration": 3,
+      "description": "Implement comprehensive API testing strategies",
+      "steps": [
+        {"stepNumber": 1, "title": "API Testing Fundamentals", "duration": 1, "summary": "Master API testing techniques", "knowledgeAcquired": ["REST API testing strategies", "GraphQL API testing", "API contract definition", "Request/response validation", "API versioning testing"]},
+        {"stepNumber": 2, "title": "Contract Testing Implementation", "duration": 1, "summary": "Implement consumer-driven contract testing", "knowledgeAcquired": ["Pact contract testing", "Consumer and provider testing", "Contract evolution and versioning", "Breaking change detection", "Schema validation testing"]},
+        {"stepNumber": 3, "title": "API Test Automation", "duration": 1, "summary": "Automate API testing workflows", "knowledgeAcquired": ["API test frameworks (REST Assured, Postman)", "API test data management", "API performance testing", "API security testing", "API monitoring and alerting"]}
+      ]
+    },
+    {
+      "courseId": "2-013",
+      "courseNumber": 13,
+      "title": "Database Testing Strategies",
+      "duration": 3,
+      "description": "Test database interactions and data integrity",
+      "steps": [
+        {"stepNumber": 1, "title": "Database Unit Testing", "duration": 1, "summary": "Test database operations and logic", "knowledgeAcquired": ["Database test setup and teardown", "Transaction testing", "Stored procedure testing", "Database constraint testing", "Test data management"]},
+        {"stepNumber": 2, "title": "Data Migration Testing", "duration": 1, "summary": "Test database migrations and transformations", "knowledgeAcquired": ["Migration script testing", "Data transformation validation", "Rollback testing", "Performance impact testing", "Data consistency verification"]},
+        {"stepNumber": 3, "title": "Database Performance Testing", "duration": 1, "summary": "Test database performance and scalability", "knowledgeAcquired": ["Query performance testing", "Database load testing", "Index effectiveness testing", "Connection pool testing", "Database monitoring during tests"]}
+      ]
+    },
+    {
+      "courseId": "2-014",
+      "courseNumber": 14,
+      "title": "Mobile Application Testing",
+      "duration": 3,
+      "description": "Test mobile applications across platforms and devices",
+      "steps": [
+        {"stepNumber": 1, "title": "Mobile Testing Fundamentals", "duration": 1, "summary": "Understand mobile testing challenges and approaches", "knowledgeAcquired": ["iOS vs Android testing differences", "Device fragmentation testing", "Mobile app lifecycle testing", "Touch and gesture testing", "Mobile performance considerations"]},
+        {"stepNumber": 2, "title": "Mobile Test Automation", "duration": 1, "summary": "Automate mobile application testing", "knowledgeAcquired": ["Appium test automation", "Native app testing frameworks", "Mobile web testing", "Cross-platform testing tools", "Device farm and cloud testing"]},
+        {"stepNumber": 3, "title": "Mobile-Specific Testing", "duration": 1, "summary": "Test mobile-specific features and scenarios", "knowledgeAcquired": ["Network condition testing", "Battery and resource usage testing", "Push notification testing", "Mobile security testing", "Accessibility testing on mobile"]}
+      ]
+    },
+    {
+      "courseId": "2-015",
+      "courseNumber": 15,
+      "title": "Accessibility Testing Implementation",
+      "duration": 3,
+      "description": "Implement comprehensive accessibility testing",
+      "steps": [
+        {"stepNumber": 1, "title": "Accessibility Standards and Guidelines", "duration": 1, "summary": "Understand accessibility requirements and standards", "knowledgeAcquired": ["WCAG 2.1 guidelines", "Section 508 compliance", "Accessibility testing tools", "Screen reader testing", "Keyboard navigation testing"]},
+        {"stepNumber": 2, "title": "Automated Accessibility Testing", "duration": 1, "summary": "Automate accessibility testing", "knowledgeAcquired": ["axe-core integration", "Accessibility test frameworks", "CI/CD accessibility gates", "Color contrast testing", "Focus management testing"]},
+        {"stepNumber": 3, "title": "Manual Accessibility Testing", "duration": 1, "summary": "Perform manual accessibility testing", "knowledgeAcquired": ["Screen reader testing techniques", "Keyboard-only navigation testing", "Voice control testing", "Cognitive accessibility testing", "Accessibility user testing"]}
+      ]
+    },
+    {
+      "courseId": "2-016",
+      "courseNumber": 16,
+      "title": "Test Data Management",
+      "duration": 3,
+      "description": "Manage test data effectively across testing environments",
+      "steps": [
+        {"stepNumber": 1, "title": "Test Data Strategy", "duration": 1, "summary": "Develop comprehensive test data strategies", "knowledgeAcquired": ["Test data requirements analysis", "Synthetic vs production data", "Data privacy and masking", "Test data lifecycle management", "Data consistency across environments"]},
+        {"stepNumber": 2, "title": "Test Data Generation", "duration": 1, "summary": "Generate and manage test data", "knowledgeAcquired": ["Synthetic data generation", "Data factory patterns", "API-driven data creation", "Database seeding strategies", "Dynamic test data creation"]},
+        {"stepNumber": 3, "title": "Test Environment Management", "duration": 1, "summary": "Manage test environments and data refresh", "knowledgeAcquired": ["Environment provisioning", "Data refresh automation", "Environment isolation", "Production data sanitization", "Environment monitoring and maintenance"]}
+      ]
+    },
+    {
+      "courseId": "2-017",
+      "courseNumber": 17,
+      "title": "Continuous Testing in DevOps",
+      "duration": 3,
+      "description": "Integrate testing throughout the DevOps pipeline",
+      "steps": [
+        {"stepNumber": 1, "title": "Shift-Left Testing Implementation", "duration": 1, "summary": "Implement early testing in development cycle", "knowledgeAcquired": ["Pre-commit testing hooks", "IDE-integrated testing", "Local testing environments", "Static analysis integration", "Early feedback mechanisms"]},
+        {"stepNumber": 2, "title": "Pipeline Testing Strategy", "duration": 1, "summary": "Design comprehensive testing pipelines", "knowledgeAcquired": ["Multi-stage testing pipelines", "Parallel test execution", "Test result aggregation", "Pipeline failure handling", "Test promotion criteria"]},
+        {"stepNumber": 3, "title": "Production Testing", "duration": 1, "summary": "Implement testing in production environments", "knowledgeAcquired": ["Canary testing strategies", "A/B testing implementation", "Feature flag testing", "Production smoke tests", "Monitoring-driven testing"]}
+      ]
+    },
+    {
+      "courseId": "2-018",
+      "courseNumber": 18,
+      "title": "Test-Driven Development (TDD) Advanced",
+      "duration": 3,
+      "description": "Master advanced TDD practices and patterns",
+      "steps": [
+        {"stepNumber": 1, "title": "TDD Cycle Mastery", "duration": 1, "summary": "Master the Red-Green-Refactor cycle", "knowledgeAcquired": ["Effective test case design", "Minimal failing tests", "Implementation strategies", "Refactoring techniques", "TDD rhythm and flow"]},
+        {"stepNumber": 2, "title": "Advanced TDD Patterns", "duration": 1, "summary": "Apply advanced TDD techniques", "knowledgeAcquired": ["Outside-in vs inside-out TDD", "London vs Chicago TDD schools", "TDD with legacy code", "TDD for complex algorithms", "TDD in distributed systems"]},
+        {"stepNumber": 3, "title": "BDD and Specification by Example", "duration": 1, "summary": "Implement behavior-driven development", "knowledgeAcquired": ["Gherkin and Cucumber", "Living documentation", "Specification workshops", "Example-driven development", "Collaboration in BDD"]}
+      ]
+    },
+    {
+      "courseId": "2-019",
+      "courseNumber": 19,
+      "title": "Regression Testing and Test Maintenance",
+      "duration": 3,
+      "description": "Maintain effective regression testing suites",
+      "steps": [
+        {"stepNumber": 1, "title": "Regression Testing Strategy", "duration": 1, "summary": "Design effective regression testing approaches", "knowledgeAcquired": ["Regression test selection", "Risk-based regression testing", "Regression test prioritization", "Impact analysis for testing", "Change-based test selection"]},
+        {"stepNumber": 2, "title": "Test Suite Maintenance", "duration": 1, "summary": "Maintain healthy and effective test suites", "knowledgeAcquired": ["Test code refactoring", "Duplicate test elimination", "Test suite optimization", "Broken test fixing strategies", "Test documentation maintenance"]},
+        {"stepNumber": 3, "title": "Test Automation Maintenance", "duration": 1, "summary": "Maintain robust test automation", "knowledgeAcquired": ["Flaky test resolution", "Test framework updates", "Page object maintenance", "Test data maintenance", "CI/CD pipeline maintenance"]}
+      ]
+    },
+    {
+      "courseId": "2-020",
+      "courseNumber": 20,
+      "title": "Exploratory Testing Techniques",
+      "duration": 3,
+      "description": "Master exploratory testing approaches and techniques",
+      "steps": [
+        {"stepNumber": 1, "title": "Exploratory Testing Fundamentals", "duration": 1, "summary": "Understand exploratory testing principles", "knowledgeAcquired": ["Exploratory vs scripted testing", "Test charter development", "Session-based test management", "Exploratory testing techniques", "Risk-based exploration"]},
+        {"stepNumber": 2, "title": "Structured Exploratory Testing", "duration": 1, "summary": "Apply structured approaches to exploration", "knowledgeAcquired": ["Touring techniques", "Test heuristics application", "Boundary value exploration", "Error guessing techniques", "Persona-based exploration"]},
+        {"stepNumber": 3, "title": "Exploratory Testing in Agile", "duration": 1, "summary": "Integrate exploratory testing in agile workflows", "knowledgeAcquired": ["Sprint-based exploration", "Pair testing techniques", "Exploratory testing documentation", "Collaborative exploration", "Continuous exploration practices"]}
+      ]
+    },
+    {
+      "courseId": "2-021",
+      "courseNumber": 21,
+      "title": "Test Reporting and Communication",
+      "duration": 3,
+      "description": "Communicate test results and quality insights effectively",
+      "steps": [
+        {"stepNumber": 1, "title": "Test Reporting Strategies", "duration": 1, "summary": "Design effective test reporting", "knowledgeAcquired": ["Test report structure and content", "Audience-specific reporting", "Visual test reporting", "Real-time test dashboards", "Test trend analysis"]},
+        {"stepNumber": 2, "title": "Quality Metrics Communication", "duration": 1, "summary": "Communicate quality metrics to stakeholders", "knowledgeAcquired": ["Quality scorecard development", "Defect trend analysis", "Test coverage reporting", "Risk communication", "Quality improvement recommendations"]},
+        {"stepNumber": 3, "title": "Incident and Defect Communication", "duration": 1, "summary": "Communicate testing findings effectively", "knowledgeAcquired": ["Defect report writing", "Severity and priority assessment", "Incident response communication", "Root cause communication", "Testing lessons learned sharing"]}
+      ]
+    },
+    {
+      "courseId": "2-022",
+      "courseNumber": 22,
+      "title": "Testing in Cloud Environments",
+      "duration": 3,
+      "description": "Test applications and services in cloud environments",
+      "steps": [
+        {"stepNumber": 1, "title": "Cloud Testing Fundamentals", "duration": 1, "summary": "Understand cloud testing challenges and approaches", "knowledgeAcquired": ["Cloud vs on-premise testing", "Multi-tenancy testing", "Elasticity and scaling testing", "Cloud service dependency testing", "Network latency testing"]},
+        {"stepNumber": 2, "title": "Infrastructure as Code Testing", "duration": 1, "summary": "Test infrastructure and configuration as code", "knowledgeAcquired": ["Infrastructure testing strategies", "Configuration validation", "Security configuration testing", "Compliance testing", "Infrastructure drift detection"]},
+        {"stepNumber": 3, "title": "Cloud-Native Testing Patterns", "duration": 1, "summary": "Test cloud-native applications", "knowledgeAcquired": ["Containerized application testing", "Serverless function testing", "Service mesh testing", "Cloud storage testing", "Multi-region testing"]}
+      ]
+    },
+    {
+      "courseId": "2-023",
+      "courseNumber": 23,
+      "title": "AI and ML Testing Approaches",
+      "duration": 3,
+      "description": "Test AI/ML systems and use AI for testing",
+      "steps": [
+        {"stepNumber": 1, "title": "ML Model Testing", "duration": 1, "summary": "Test machine learning models and pipelines", "knowledgeAcquired": ["Data quality testing", "Model validation strategies", "Bias and fairness testing", "Model performance testing", "ML pipeline testing"]},
+        {"stepNumber": 2, "title": "AI-Powered Testing Tools", "duration": 1, "summary": "Use AI to enhance testing processes", "knowledgeAcquired": ["AI test generation", "Visual testing with AI", "Intelligent test selection", "Predictive test analytics", "Automated bug detection"]},
+        {"stepNumber": 3, "title": "Testing AI-Enabled Applications", "duration": 1, "summary": "Test applications that use AI/ML", "knowledgeAcquired": ["AI feature testing", "Model drift monitoring", "A/B testing for ML", "Real-time ML testing", "Ethics and compliance testing"]}
+      ]
+    },
+    {
+      "courseId": "2-024",
+      "courseNumber": 24,
+      "title": "Cross-Browser and Compatibility Testing",
+      "duration": 3,
+      "description": "Ensure application compatibility across platforms",
+      "steps": [
+        {"stepNumber": 1, "title": "Cross-Browser Testing Strategy", "duration": 1, "summary": "Plan comprehensive cross-browser testing", "knowledgeAcquired": ["Browser matrix definition", "Progressive enhancement testing", "Feature detection testing", "Polyfill validation", "Browser-specific bug testing"]},
+        {"stepNumber": 2, "title": "Automated Compatibility Testing", "duration": 1, "summary": "Automate compatibility testing across platforms", "knowledgeAcquired": ["Selenium Grid setup", "Cloud-based browser testing", "Visual regression across browsers", "Performance testing per browser", "Mobile browser testing"]},
+        {"stepNumber": 3, "title": "Legacy System Compatibility", "duration": 1, "summary": "Test compatibility with legacy systems", "knowledgeAcquired": ["Backward compatibility testing", "Legacy browser support", "Version compatibility testing", "Migration testing", "Deprecation testing"]}
+      ]
+    },
+    {
+      "courseId": "2-025",
+      "courseNumber": 25,
+      "title": "Quality Assurance Process Design",
+      "duration": 3,
+      "description": "Design comprehensive QA processes and standards",
+      "steps": [
+        {"stepNumber": 1, "title": "QA Process Framework", "duration": 1, "summary": "Design organizational QA frameworks", "knowledgeAcquired": ["QA process definition", "Quality standards establishment", "Review and approval processes", "QA role definition", "Process measurement and improvement"]},
+        {"stepNumber": 2, "title": "Risk-Based QA Approach", "duration": 1, "summary": "Implement risk-based quality assurance", "knowledgeAcquired": ["Risk assessment for quality", "Risk-based test planning", "Critical path identification", "Quality risk mitigation", "Risk-based resource allocation"]},
+        {"stepNumber": 3, "title": "Continuous Quality Improvement", "duration": 1, "summary": "Implement continuous quality improvement", "knowledgeAcquired": ["Quality metrics and KPIs", "Process retrospectives", "Quality improvement initiatives", "Benchmarking and best practices", "Quality culture development"]}
+      ]
+    },
+    {
+      "courseId": "2-026",
+      "courseNumber": 26,
+      "title": "Testing Tools Ecosystem",
+      "duration": 3,
+      "description": "Master the modern testing tools ecosystem",
+      "steps": [
+        {"stepNumber": 1, "title": "Testing Tool Selection", "duration": 1, "summary": "Select appropriate testing tools", "knowledgeAcquired": ["Tool evaluation criteria", "Open source vs commercial tools", "Tool integration considerations", "Cost-benefit analysis", "Team skill considerations"]},
+        {"stepNumber": 2, "title": "Tool Chain Integration", "duration": 1, "summary": "Integrate testing tools into workflows", "knowledgeAcquired": ["CI/CD tool integration", "Test management tools", "Defect tracking integration", "Reporting tool integration", "Custom tool development"]},
+        {"stepNumber": 3, "title": "Emerging Testing Technologies", "duration": 1, "summary": "Explore cutting-edge testing technologies", "knowledgeAcquired": ["AI-powered testing tools", "Low-code testing platforms", "Cloud-native testing tools", "DevSecOps testing integration", "Future testing trends"]}
+      ]
+    },
+    {
+      "courseId": "2-027",
+      "courseNumber": 27,
+      "title": "Testing Capstone Project",
+      "duration": 2,
+      "description": "Implement comprehensive testing strategy for a complex application",
+      "steps": [
+        {"stepNumber": 1, "title": "Testing Strategy Design", "duration": 1, "summary": "Design comprehensive testing strategy for complex system", "knowledgeAcquired": ["Multi-tier testing strategy", "Risk-based test planning", "Test automation architecture", "Quality gate definition", "Testing team coordination"]},
+        {"stepNumber": 2, "title": "Implementation and Execution", "duration": 1, "summary": "Implement and execute comprehensive testing suite", "knowledgeAcquired": ["End-to-end test implementation", "CI/CD integration", "Production testing setup", "Quality metrics dashboard", "Testing process documentation"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1005 @@
+{
+  "moduleId": "s1-m3",
+  "moduleName": "Programming in C (Part 1: Basics)",
+  "totalHours": 160,
+  "overview": "Complete C programming course from zero to proficiency, covering everything from basic syntax to advanced memory management and system programming.",
+  "courses": [
+    {
+      "courseId": "3-001",
+      "courseNumber": 1,
+      "title": "Introduction to C Programming and Development Environment",
+      "duration": 3,
+      "description": "Set up your C development environment and write your first program",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "History and Philosophy of C",
+          "duration": 1,
+          "summary": "Understand why C was created and its place in modern computing",
+          "knowledgeAcquired": [
+            "History of C language and its creators",
+            "Why C is still relevant today",
+            "C's influence on modern languages",
+            "Systems programming vs application programming",
+            "Where C is used today (OS, embedded, games)"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Setting Up Development Environment",
+          "duration": 1,
+          "summary": "Install and configure GCC, text editor, and debugging tools",
+          "knowledgeAcquired": [
+            "Installing GCC compiler on Linux",
+            "Understanding compilation process",
+            "Choosing and configuring a text editor",
+            "Basic terminal commands for C development",
+            "Project directory structure"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "First C Program",
+          "duration": 1,
+          "summary": "Write, compile, and run your first C program",
+          "knowledgeAcquired": [
+            "Program structure: main function",
+            "Include statements and headers",
+            "Basic printf for output",
+            "Compilation steps: preprocessing, compiling, linking",
+            "Running executables"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-002",
+      "courseNumber": 2,
+      "title": "Variables and Basic Data Types",
+      "duration": 3,
+      "description": "Master fundamental data types and variable declarations in C",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Integer Types",
+          "duration": 1,
+          "summary": "Work with whole numbers in various sizes",
+          "knowledgeAcquired": [
+            "int, short, long, long long types",
+            "Signed vs unsigned integers",
+            "Integer limits and overflow",
+            "Choosing the right integer type",
+            "Binary representation of integers"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Floating Point and Characters",
+          "duration": 1,
+          "summary": "Handle decimal numbers and character data",
+          "knowledgeAcquired": [
+            "float, double, long double types",
+            "Floating-point precision and limitations",
+            "char type and ASCII values",
+            "Character literals and escape sequences",
+            "Type conversion between numeric types"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Variables and Constants",
+          "duration": 1,
+          "summary": "Declare, initialize, and use variables properly",
+          "knowledgeAcquired": [
+            "Variable declaration and initialization",
+            "Naming conventions and rules",
+            "const keyword and #define macros",
+            "Scope and lifetime of variables",
+            "Static vs automatic variables"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-003",
+      "courseNumber": 3,
+      "title": "Operators and Expressions",
+      "duration": 3,
+      "description": "Master all C operators and build complex expressions",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Arithmetic and Assignment Operators",
+          "duration": 1,
+          "summary": "Perform calculations and assign values",
+          "knowledgeAcquired": [
+            "Basic arithmetic: +, -, *, /, %",
+            "Assignment operators: =, +=, -=, *=, /=",
+            "Increment and decrement: ++, --",
+            "Operator precedence and associativity",
+            "Integer division vs floating-point division"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Comparison and Logical Operators",
+          "duration": 1,
+          "summary": "Build conditions and logical expressions",
+          "knowledgeAcquired": [
+            "Relational operators: <, >, <=, >=, ==, !=",
+            "Logical operators: &&, ||, !",
+            "Short-circuit evaluation",
+            "Truth values in C (0 and non-zero)",
+            "Complex conditional expressions"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Bitwise Operations",
+          "duration": 1,
+          "summary": "Manipulate individual bits for efficient programming",
+          "knowledgeAcquired": [
+            "Bitwise operators: &, |, ^, ~, <<, >>",
+            "Bit masking techniques",
+            "Setting, clearing, and toggling bits",
+            "Practical applications of bitwise operations",
+            "Ternary conditional operator ?:"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-004",
+      "courseNumber": 4,
+      "title": "Input and Output Operations",
+      "duration": 3,
+      "description": "Master console I/O with printf and scanf families",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Formatted Output with printf",
+          "duration": 1,
+          "summary": "Display data with professional formatting",
+          "knowledgeAcquired": [
+            "printf format specifiers: %d, %f, %c, %s",
+            "Width and precision control",
+            "Flags: left-align, zero-padding, sign",
+            "Escape sequences for special characters",
+            "sprintf for string formatting"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input with scanf",
+          "duration": 1,
+          "summary": "Read user input safely and effectively",
+          "knowledgeAcquired": [
+            "scanf format specifiers and usage",
+            "Address-of operator & for scanf",
+            "Buffer issues and input validation",
+            "Reading strings with scanf limitations",
+            "Return value checking for error handling"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Character I/O and Alternative Functions",
+          "duration": 1,
+          "summary": "Use getchar, putchar, and safer input methods",
+          "knowledgeAcquired": [
+            "getchar() and putchar() for single characters",
+            "gets() dangers and fgets() alternative",
+            "Buffer management and flushing",
+            "Reading entire lines safely",
+            "Error handling in I/O operations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-005",
+      "courseNumber": 5,
+      "title": "Control Flow: Conditional Statements",
+      "duration": 3,
+      "description": "Make decisions in your programs with if, else, and switch",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "if and else Statements",
+          "duration": 1,
+          "summary": "Implement basic decision-making logic",
+          "knowledgeAcquired": [
+            "if statement syntax and usage",
+            "else clause for alternatives",
+            "Nested if statements",
+            "Common pitfalls with if statements",
+            "Code style and indentation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "else if Chains and Complex Conditions",
+          "duration": 1,
+          "summary": "Handle multiple conditions efficiently",
+          "knowledgeAcquired": [
+            "else if for multiple branches",
+            "Combining conditions with logical operators",
+            "Order of evaluation importance",
+            "Avoiding redundant conditions",
+            "Simplifying complex logic"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "switch Statements",
+          "duration": 1,
+          "summary": "Use switch for multi-way branching",
+          "knowledgeAcquired": [
+            "switch syntax and case labels",
+            "break statement importance",
+            "fall-through behavior",
+            "default case handling",
+            "switch vs if-else performance"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-006",
+      "courseNumber": 6,
+      "title": "Loops: for, while, do-while",
+      "duration": 3,
+      "description": "Master repetition structures for efficient programming",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "for Loops",
+          "duration": 1,
+          "summary": "Use for loops for counted repetition",
+          "knowledgeAcquired": [
+            "for loop syntax: initialization, condition, update",
+            "Loop counter best practices",
+            "Nested for loops",
+            "Common for loop patterns",
+            "Performance considerations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "while and do-while Loops",
+          "duration": 1,
+          "summary": "Implement conditional repetition",
+          "knowledgeAcquired": [
+            "while loop for pre-test repetition",
+            "do-while for post-test repetition",
+            "Choosing between loop types",
+            "Infinite loops and when to use them",
+            "Loop control variables"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Loop Control: break and continue",
+          "duration": 1,
+          "summary": "Control loop execution flow",
+          "knowledgeAcquired": [
+            "break to exit loops early",
+            "continue to skip iterations",
+            "Nested loop control",
+            "goto statement (and why to avoid it)",
+            "Loop optimization techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-007",
+      "courseNumber": 7,
+      "title": "Functions: Basics and Declaration",
+      "duration": 3,
+      "description": "Create modular programs with functions",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Function Definition and Syntax",
+          "duration": 1,
+          "summary": "Write your first functions",
+          "knowledgeAcquired": [
+            "Function syntax: return type, name, parameters",
+            "void functions vs returning values",
+            "Function body and return statements",
+            "Function naming conventions",
+            "When to create a function"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Function Calls and Parameters",
+          "duration": 1,
+          "summary": "Use functions effectively in programs",
+          "knowledgeAcquired": [
+            "Calling functions with arguments",
+            "Pass by value mechanism",
+            "Parameter vs argument terminology",
+            "Function call overhead",
+            "Return value usage"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Function Prototypes and Organization",
+          "duration": 1,
+          "summary": "Structure programs with proper declarations",
+          "knowledgeAcquired": [
+            "Function prototypes and forward declarations",
+            "Header files for function declarations",
+            "Organizing code into multiple files",
+            "Linking multiple source files",
+            "Include guards in headers"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-008",
+      "courseNumber": 8,
+      "title": "Variable Scope and Storage Classes",
+      "duration": 3,
+      "description": "Understand where variables live and how long they persist",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Local vs Global Scope",
+          "duration": 1,
+          "summary": "Master variable visibility rules",
+          "knowledgeAcquired": [
+            "Local variables in functions",
+            "Global variables and their risks",
+            "Block scope with braces",
+            "Variable shadowing",
+            "Scope resolution rules"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Storage Classes",
+          "duration": 1,
+          "summary": "Control variable lifetime and linkage",
+          "knowledgeAcquired": [
+            "auto (automatic) variables",
+            "static local variables",
+            "static global variables",
+            "extern for external linkage",
+            "register keyword (deprecated)"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Memory Segments",
+          "duration": 1,
+          "summary": "Understand where variables are stored",
+          "knowledgeAcquired": [
+            "Stack for local variables",
+            "Data segment for globals",
+            "BSS segment for uninitialized data",
+            "Text segment for code",
+            "Memory layout of C programs"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-009",
+      "courseNumber": 9,
+      "title": "Arrays: One-Dimensional",
+      "duration": 3,
+      "description": "Store and manipulate collections of data",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Array Declaration and Initialization",
+          "duration": 1,
+          "summary": "Create and set up arrays",
+          "knowledgeAcquired": [
+            "Array declaration syntax",
+            "Array initialization methods",
+            "Array size and indexing (0-based)",
+            "Compile-time vs runtime size",
+            "Memory layout of arrays"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Array Operations",
+          "duration": 1,
+          "summary": "Access and modify array elements",
+          "knowledgeAcquired": [
+            "Accessing elements with subscript operator",
+            "Iterating through arrays with loops",
+            "Bounds checking importance",
+            "Common array algorithms",
+            "Passing arrays to functions"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Array Algorithms",
+          "duration": 1,
+          "summary": "Implement common array operations",
+          "knowledgeAcquired": [
+            "Finding minimum and maximum",
+            "Calculating sum and average",
+            "Linear search implementation",
+            "Array reversal",
+            "Array copying techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-010",
+      "courseNumber": 10,
+      "title": "Multi-Dimensional Arrays",
+      "duration": 3,
+      "description": "Work with matrices and higher-dimensional data",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "2D Arrays (Matrices)",
+          "duration": 1,
+          "summary": "Create and use two-dimensional arrays",
+          "knowledgeAcquired": [
+            "2D array declaration and initialization",
+            "Row-major order storage",
+            "Nested loops for 2D processing",
+            "Matrix representation",
+            "Common matrix operations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Matrix Operations",
+          "duration": 1,
+          "summary": "Implement matrix algorithms",
+          "knowledgeAcquired": [
+            "Matrix addition and subtraction",
+            "Matrix multiplication basics",
+            "Transpose of a matrix",
+            "Diagonal elements access",
+            "Row and column operations"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Higher Dimensions and Applications",
+          "duration": 1,
+          "summary": "Work with 3D arrays and practical uses",
+          "knowledgeAcquired": [
+            "3D array concepts",
+            "Memory calculation for multi-dimensional arrays",
+            "Practical applications (images, games)",
+            "Dynamic alternatives to static arrays",
+            "Performance considerations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "3-011",
+      "courseNumber": 11,
+      "title": "Strings and Character Arrays",
+      "duration": 3,
+      "description": "Master string handling and character array manipulation in C",
+      "steps": [
+        {"stepNumber": 1, "title": "String Literals and Initialization", "duration": 1, "summary": "Work with string constants and character arrays", "knowledgeAcquired": ["String literals in double quotes", "Character array initialization", "Null terminator concept", "String length calculation", "Immutable vs mutable strings"]},
+        {"stepNumber": 2, "title": "String Library Functions", "duration": 1, "summary": "Use standard library functions for string operations", "knowledgeAcquired": ["strlen() for string length", "strcpy() and strncpy() for copying", "strcat() and strncat() for concatenation", "strcmp() and strncmp() for comparison", "strchr() and strstr() for searching"]},
+        {"stepNumber": 3, "title": "String Input and Validation", "duration": 1, "summary": "Safely read and validate string input", "knowledgeAcquired": ["fgets() for safe string input", "Buffer overflow prevention", "String input validation techniques", "Removing newline characters", "Building input validation functions"]}
+      ]
+    },
+    {
+      "courseId": "3-012",
+      "courseNumber": 12,
+      "title": "String Processing and Algorithms",
+      "duration": 3,
+      "description": "Implement string processing algorithms and text manipulation",
+      "steps": [
+        {"stepNumber": 1, "title": "String Parsing and Tokenization", "duration": 1, "summary": "Break strings into components and parse data", "knowledgeAcquired": ["strtok() for tokenization", "Custom delimiter parsing", "CSV parsing techniques", "String-to-number conversion", "Whitespace handling and trimming"]},
+        {"stepNumber": 2, "title": "String Search and Replace", "duration": 1, "summary": "Implement search and replace algorithms", "knowledgeAcquired": ["Linear string search implementation", "Pattern matching algorithms", "String replacement techniques", "Case-insensitive operations", "Regular expression basics"]},
+        {"stepNumber": 3, "title": "String Formatting and Generation", "duration": 1, "summary": "Create formatted strings and generate text", "knowledgeAcquired": ["sprintf() for string formatting", "Dynamic string building", "Template string processing", "String buffer management", "Text generation algorithms"]}
+      ]
+    },
+    {
+      "courseId": "3-013",
+      "courseNumber": 13,
+      "title": "Introduction to Pointers",
+      "duration": 3,
+      "description": "Master the fundamentals of pointer concepts and basic operations",
+      "steps": [
+        {"stepNumber": 1, "title": "Pointer Concepts and Declaration", "duration": 1, "summary": "Understand what pointers are and how to declare them", "knowledgeAcquired": ["Memory addresses and pointer concept", "Pointer declaration syntax", "Address-of operator &", "Dereferencing operator *", "Pointer vs variable distinction"]},
+        {"stepNumber": 2, "title": "Pointer Operations and Arithmetic", "duration": 1, "summary": "Perform basic operations with pointers", "knowledgeAcquired": ["Pointer initialization and assignment", "Pointer arithmetic basics", "Incrementing and decrementing pointers", "Pointer comparison operations", "NULL pointer concept and checking"]},
+        {"stepNumber": 3, "title": "Pointers and Functions", "duration": 1, "summary": "Pass pointers to functions for efficiency", "knowledgeAcquired": ["Pass by reference with pointers", "Function parameters as pointers", "Returning pointers from functions", "Pointer parameter modifications", "Function efficiency with pointers"]}
+      ]
+    },
+    {
+      "courseId": "3-014",
+      "courseNumber": 14,
+      "title": "Pointers and Arrays",
+      "duration": 3,
+      "description": "Explore the intimate relationship between pointers and arrays",
+      "steps": [
+        {"stepNumber": 1, "title": "Array-Pointer Equivalence", "duration": 1, "summary": "Understand how arrays and pointers relate", "knowledgeAcquired": ["Array name as pointer to first element", "Subscript notation vs pointer arithmetic", "Arrays as function parameters", "Array bounds and pointer safety", "Multi-dimensional array access"]},
+        {"stepNumber": 2, "title": "Pointer Arithmetic with Arrays", "duration": 1, "summary": "Navigate arrays using pointer arithmetic", "knowledgeAcquired": ["Moving through arrays with ++/--", "Calculating distances between pointers", "Array element access with arithmetic", "Efficient array traversal techniques", "Bounds checking with pointers"]},
+        {"stepNumber": 3, "title": "Dynamic Array Processing", "duration": 1, "summary": "Process arrays of unknown size with pointers", "knowledgeAcquired": ["Processing arrays with unknown bounds", "Sentinel-terminated arrays", "Function parameters with array sizes", "Generic array processing functions", "Memory-efficient array operations"]}
+      ]
+    },
+    {
+      "courseId": "3-015",
+      "courseNumber": 15,
+      "title": "Advanced Pointer Concepts",
+      "duration": 3,
+      "description": "Master complex pointer scenarios and advanced techniques",
+      "steps": [
+        {"stepNumber": 1, "title": "Pointers to Pointers", "duration": 1, "summary": "Work with multiple levels of indirection", "knowledgeAcquired": ["Double pointer declaration and use", "Pointer to pointer applications", "Multi-level dereferencing", "Command-line arguments (argv)", "Dynamic pointer arrays"]},
+        {"stepNumber": 2, "title": "Function Pointers", "duration": 1, "summary": "Store and call functions through pointers", "knowledgeAcquired": ["Function pointer declaration syntax", "Assigning functions to pointers", "Calling functions through pointers", "Function pointer arrays", "Callback function implementation"]},
+        {"stepNumber": 3, "title": "Pointer Safety and Best Practices", "duration": 1, "summary": "Write safe and maintainable pointer code", "knowledgeAcquired": ["Common pointer errors and avoidance", "Dangling pointer problems", "Memory leak prevention", "Pointer debugging techniques", "Safe pointer coding patterns"]}
+      ]
+    },
+    {
+      "courseId": "3-016",
+      "courseNumber": 16,
+      "title": "Dynamic Memory Allocation",
+      "duration": 3,
+      "description": "Master heap memory management and dynamic allocation",
+      "steps": [
+        {"stepNumber": 1, "title": "malloc() and Memory Allocation", "duration": 1, "summary": "Allocate memory dynamically during runtime", "knowledgeAcquired": ["malloc() function and usage", "Memory allocation failure handling", "Calculating allocation sizes", "void pointer casting", "Memory alignment considerations"]},
+        {"stepNumber": 2, "title": "Memory Deallocation and Management", "duration": 1, "summary": "Properly free memory and avoid leaks", "knowledgeAcquired": ["free() function and usage", "Memory leak detection and prevention", "Double-free error avoidance", "Setting pointers to NULL after freeing", "Memory management best practices"]},
+        {"stepNumber": 3, "title": "Advanced Memory Functions", "duration": 1, "summary": "Use specialized memory allocation functions", "knowledgeAcquired": ["calloc() for zero-initialized memory", "realloc() for resizing allocations", "Memory copying with memcpy()", "Memory comparison with memcmp()", "Memory setting with memset()"]}
+      ]
+    },
+    {
+      "courseId": "3-017",
+      "courseNumber": 17,
+      "title": "Dynamic Data Structures",
+      "duration": 3,
+      "description": "Build flexible data structures using dynamic memory",
+      "steps": [
+        {"stepNumber": 1, "title": "Dynamic Arrays", "duration": 1, "summary": "Create arrays that can grow and shrink", "knowledgeAcquired": ["Dynamic array implementation", "Array resizing strategies", "Growth factor considerations", "Memory efficiency optimization", "Dynamic array utility functions"]},
+        {"stepNumber": 2, "title": "Dynamic Strings", "duration": 1, "summary": "Implement strings with dynamic memory", "knowledgeAcquired": ["Dynamic string allocation", "String concatenation with realloc", "String library replacement functions", "Memory-efficient string operations", "Dynamic string buffer management"]},
+        {"stepNumber": 3, "title": "Complex Dynamic Structures", "duration": 1, "summary": "Build advanced data structures dynamically", "knowledgeAcquired": ["Dynamic multi-dimensional arrays", "Jagged array implementation", "Dynamic structure allocation", "Memory pool techniques", "Custom memory allocators"]}
+      ]
+    },
+    {
+      "courseId": "3-018",
+      "courseNumber": 18,
+      "title": "Structures: Definition and Usage",
+      "duration": 3,
+      "description": "Group related data together with structures",
+      "steps": [
+        {"stepNumber": 1, "title": "Structure Definition and Declaration", "duration": 1, "summary": "Define custom data types with structures", "knowledgeAcquired": ["struct keyword and syntax", "Structure member definition", "Structure variable declaration", "Structure initialization methods", "Anonymous structures"]},
+        {"stepNumber": 2, "title": "Structure Operations", "duration": 1, "summary": "Access and manipulate structure members", "knowledgeAcquired": ["Dot operator for member access", "Structure assignment and copying", "Passing structures to functions", "Returning structures from functions", "Structure arrays and initialization"]},
+        {"stepNumber": 3, "title": "Nested and Complex Structures", "duration": 1, "summary": "Build complex data models with nested structures", "knowledgeAcquired": ["Nested structure definition", "Structure within structure access", "Array of structures", "Structure member alignment", "Bit fields in structures"]}
+      ]
+    },
+    {
+      "courseId": "3-019",
+      "courseNumber": 19,
+      "title": "Structures and Pointers",
+      "duration": 3,
+      "description": "Combine structures with pointers for powerful data handling",
+      "steps": [
+        {"stepNumber": 1, "title": "Pointers to Structures", "duration": 1, "summary": "Use pointers to access and modify structures efficiently", "knowledgeAcquired": ["Declaring pointers to structures", "Arrow operator (->) for pointer access", "Dynamic structure allocation", "Passing structure pointers to functions", "Structure pointer arrays"]},
+        {"stepNumber": 2, "title": "Self-Referential Structures", "duration": 1, "summary": "Create structures that contain pointers to themselves", "knowledgeAcquired": ["Self-referential structure concept", "Linked node implementation", "Circular reference handling", "Recursive structure processing", "Forward declarations"]},
+        {"stepNumber": 3, "title": "Structure-Based Data Models", "duration": 1, "summary": "Design real-world data models using structures", "knowledgeAcquired": ["Entity modeling with structures", "Relationship representation", "Data validation in structures", "Structure serialization", "Complex data type design"]}
+      ]
+    },
+    {
+      "courseId": "3-020",
+      "courseNumber": 20,
+      "title": "Unions and Enumerations",
+      "duration": 3,
+      "description": "Master unions for memory efficiency and enums for readable code",
+      "steps": [
+        {"stepNumber": 1, "title": "Union Concepts and Usage", "duration": 1, "summary": "Share memory space efficiently with unions", "knowledgeAcquired": ["union keyword and syntax", "Memory sharing concept", "Union vs structure differences", "Union initialization and access", "Anonymous unions"]},
+        {"stepNumber": 2, "title": "Practical Union Applications", "duration": 1, "summary": "Apply unions in real-world scenarios", "knowledgeAcquired": ["Type punning with unions", "Variant data types", "Protocol message parsing", "Memory optimization techniques", "Union safety considerations"]},
+        {"stepNumber": 3, "title": "Enumerations", "duration": 1, "summary": "Create named constants for better code readability", "knowledgeAcquired": ["enum keyword and syntax", "Enumeration constant values", "Enumeration in switch statements", "Typedef with enumerations", "Enumeration best practices"]}
+      ]
+    },
+    {
+      "courseId": "3-021",
+      "courseNumber": 21,
+      "title": "File Input/Output Basics",
+      "duration": 3,
+      "description": "Read from and write to files for persistent data storage",
+      "steps": [
+        {"stepNumber": 1, "title": "File Concepts and Opening Files", "duration": 1, "summary": "Understand file systems and open files for processing", "knowledgeAcquired": ["File vs stream concepts", "fopen() function and modes", "File mode strings (r, w, a, r+, etc.)", "FILE pointer management", "File opening error handling"]},
+        {"stepNumber": 2, "title": "Reading from Files", "duration": 1, "summary": "Extract data from files using various methods", "knowledgeAcquired": ["fgetc() for character reading", "fgets() for line reading", "fscanf() for formatted input", "fread() for binary data", "End-of-file detection"]},
+        {"stepNumber": 3, "title": "Writing to Files and File Closure", "duration": 1, "summary": "Output data to files and properly close them", "knowledgeAcquired": ["fputc() for character writing", "fputs() for string writing", "fprintf() for formatted output", "fwrite() for binary data", "fclose() and proper file closure"]}
+      ]
+    },
+    {
+      "courseId": "3-022",
+      "courseNumber": 22,
+      "title": "Advanced File Operations",
+      "duration": 3,
+      "description": "Master advanced file handling techniques and binary I/O",
+      "steps": [
+        {"stepNumber": 1, "title": "File Positioning and Seeking", "duration": 1, "summary": "Control file position for random access", "knowledgeAcquired": ["ftell() to get current position", "fseek() for position control", "rewind() to reset position", "SEEK_SET, SEEK_CUR, SEEK_END constants", "Random access file processing"]},
+        {"stepNumber": 2, "title": "Binary File Processing", "duration": 1, "summary": "Work with binary data and non-text files", "knowledgeAcquired": ["Binary vs text mode differences", "Structure I/O with binary files", "Binary data serialization", "Endianness considerations", "Binary file formats"]},
+        {"stepNumber": 3, "title": "File Error Handling and Buffering", "duration": 1, "summary": "Handle file errors gracefully and understand buffering", "knowledgeAcquired": ["ferror() and feof() functions", "File operation error detection", "perror() for error reporting", "Buffer control with setbuf()", "Flushing and buffer management"]}
+      ]
+    },
+    {
+      "courseId": "3-023",
+      "courseNumber": 23,
+      "title": "Preprocessor Directives",
+      "duration": 3,
+      "description": "Control compilation with preprocessor commands and macros",
+      "steps": [
+        {"stepNumber": 1, "title": "Include Directives and Headers", "duration": 1, "summary": "Manage code inclusion and header files", "knowledgeAcquired": ["#include directive usage", "System vs user headers (<> vs \"\")", "Header file creation and organization", "Include guards and #pragma once", "Conditional compilation"]},
+        {"stepNumber": 2, "title": "Macro Definitions and Usage", "duration": 1, "summary": "Create macros for code generation and constants", "knowledgeAcquired": ["#define for constants and macros", "Function-like macro creation", "Macro argument handling", "Macro expansion process", "Common macro pitfalls"]},
+        {"stepNumber": 3, "title": "Conditional Preprocessing", "duration": 1, "summary": "Control compilation based on conditions", "knowledgeAcquired": ["#ifdef, #ifndef, #if directives", "Platform-specific code compilation", "Debug vs release builds", "Feature toggles with preprocessing", "Predefined preprocessor macros"]}
+      ]
+    },
+    {
+      "courseId": "3-024",
+      "courseNumber": 24,
+      "title": "Advanced Functions and Recursion",
+      "duration": 3,
+      "description": "Master advanced function concepts and recursive problem-solving",
+      "steps": [
+        {"stepNumber": 1, "title": "Function Pointers and Callbacks", "duration": 1, "summary": "Use functions as data and implement callbacks", "knowledgeAcquired": ["Function pointer declaration and usage", "Callback function implementation", "Function pointer arrays for dispatch", "Higher-order functions", "Event-driven programming basics"]},
+        {"stepNumber": 2, "title": "Variadic Functions", "duration": 1, "summary": "Create functions that accept variable numbers of arguments", "knowledgeAcquired": ["stdarg.h and variadic function macros", "va_start, va_arg, va_end usage", "Type safety in variadic functions", "Printf-style function implementation", "Variadic macro creation"]},
+        {"stepNumber": 3, "title": "Recursion Fundamentals", "duration": 1, "summary": "Solve problems using recursive approaches", "knowledgeAcquired": ["Recursive function design", "Base case and recursive case", "Stack overflow and tail recursion", "Recursive vs iterative trade-offs", "Common recursive algorithms"]}
+      ]
+    },
+    {
+      "courseId": "3-025",
+      "courseNumber": 25,
+      "title": "Recursive Algorithms",
+      "duration": 3,
+      "description": "Implement classic recursive algorithms and problem-solving patterns",
+      "steps": [
+        {"stepNumber": 1, "title": "Mathematical Recursion", "duration": 1, "summary": "Solve mathematical problems recursively", "knowledgeAcquired": ["Factorial calculation recursively", "Fibonacci sequence implementation", "Greatest common divisor (GCD)", "Power calculation with recursion", "Mathematical sequence generation"]},
+        {"stepNumber": 2, "title": "String and Array Recursion", "duration": 1, "summary": "Process strings and arrays using recursive techniques", "knowledgeAcquired": ["String reversal recursively", "Palindrome checking", "Array sum and product calculation", "Binary search recursive implementation", "Array sorting with recursion"]},
+        {"stepNumber": 3, "title": "Tree and Graph Recursion", "duration": 1, "summary": "Navigate hierarchical structures recursively", "knowledgeAcquired": ["Tree traversal algorithms", "Directory traversal recursion", "Maze solving with backtracking", "Recursive data structure processing", "Dynamic programming introduction"]}
+      ]
+    },
+    {
+      "courseId": "3-026",
+      "courseNumber": 26,
+      "title": "Sorting Algorithms Implementation",
+      "duration": 3,
+      "description": "Implement and analyze fundamental sorting algorithms",
+      "steps": [
+        {"stepNumber": 1, "title": "Simple Sorting Algorithms", "duration": 1, "summary": "Implement basic O(n²) sorting algorithms", "knowledgeAcquired": ["Bubble sort implementation and optimization", "Selection sort algorithm", "Insertion sort for small datasets", "Algorithm stability concepts", "Performance analysis and comparison"]},
+        {"stepNumber": 2, "title": "Advanced Sorting Algorithms", "duration": 1, "summary": "Implement efficient O(n log n) sorting algorithms", "knowledgeAcquired": ["Merge sort implementation", "Quick sort and pivot selection", "Heap sort algorithm", "Comparison of advanced sorts", "Best-case and worst-case scenarios"]},
+        {"stepNumber": 3, "title": "Specialized Sorting Techniques", "duration": 1, "summary": "Learn non-comparison based sorting methods", "knowledgeAcquired": ["Counting sort for limited ranges", "Radix sort for integers", "Bucket sort for uniformly distributed data", "Custom comparison functions", "Sorting complex data structures"]}
+      ]
+    },
+    {
+      "courseId": "3-027",
+      "courseNumber": 27,
+      "title": "Searching Algorithms",
+      "duration": 3,
+      "description": "Master efficient searching techniques for different data scenarios",
+      "steps": [
+        {"stepNumber": 1, "title": "Linear Search Variations", "duration": 1, "summary": "Implement and optimize linear search algorithms", "knowledgeAcquired": ["Basic linear search implementation", "Sentinel linear search optimization", "Linear search for complex data", "Search result handling", "Early termination techniques"]},
+        {"stepNumber": 2, "title": "Binary Search Mastery", "duration": 1, "summary": "Master binary search and its applications", "knowledgeAcquired": ["Binary search implementation", "Recursive vs iterative binary search", "Binary search on sorted arrays", "Finding insertion points", "Binary search troubleshooting"]},
+        {"stepNumber": 3, "title": "Advanced Search Techniques", "duration": 1, "summary": "Learn specialized search algorithms", "knowledgeAcquired": ["Interpolation search for uniform data", "Exponential search for unbounded arrays", "Ternary search algorithm", "String search algorithms", "Search algorithm selection criteria"]}
+      ]
+    },
+    {
+      "courseId": "3-028",
+      "courseNumber": 28,
+      "title": "Linked Lists: Singly Linked",
+      "duration": 3,
+      "description": "Build and manipulate singly linked list data structures",
+      "steps": [
+        {"stepNumber": 1, "title": "Linked List Concepts and Node Structure", "duration": 1, "summary": "Understand linked list fundamentals and create nodes", "knowledgeAcquired": ["Linked list vs array trade-offs", "Node structure with data and next pointer", "Head pointer management", "Memory allocation for nodes", "Linked list terminology"]},
+        {"stepNumber": 2, "title": "Basic Linked List Operations", "duration": 1, "summary": "Implement insertion, deletion, and traversal", "knowledgeAcquired": ["Insert at beginning, end, and position", "Delete by value and position", "List traversal and display", "Search operations in linked lists", "List length calculation"]},
+        {"stepNumber": 3, "title": "Advanced Singly Linked List Operations", "duration": 1, "summary": "Master complex linked list manipulations", "knowledgeAcquired": ["List reversal algorithm", "Merge two sorted lists", "Detect cycles in linked lists", "Find middle element efficiently", "Remove duplicates from sorted lists"]}
+      ]
+    },
+    {
+      "courseId": "3-029",
+      "courseNumber": 29,
+      "title": "Linked Lists: Doubly and Circular",
+      "duration": 3,
+      "description": "Implement advanced linked list variations for enhanced functionality",
+      "steps": [
+        {"stepNumber": 1, "title": "Doubly Linked Lists", "duration": 1, "summary": "Create bidirectional linked lists with prev pointers", "knowledgeAcquired": ["Doubly linked node structure", "Bidirectional traversal implementation", "Insert and delete in doubly linked lists", "Advantages of bidirectional links", "Memory overhead considerations"]},
+        {"stepNumber": 2, "title": "Circular Linked Lists", "duration": 1, "summary": "Implement circular variations of linked lists", "knowledgeAcquired": ["Circular singly linked lists", "Circular doubly linked lists", "Detecting circularity", "Applications of circular lists", "Breaking circular references safely"]},
+        {"stepNumber": 3, "title": "Linked List Applications", "duration": 1, "summary": "Apply linked lists to solve real-world problems", "knowledgeAcquired": ["Implementing stacks with linked lists", "Queue implementation using linked lists", "Polynomial representation", "Sparse matrix representation", "Music playlist implementation"]}
+      ]
+    },
+    {
+      "courseId": "3-030",
+      "courseNumber": 30,
+      "title": "Stacks: Implementation and Applications",
+      "duration": 3,
+      "description": "Master the Last-In-First-Out (LIFO) data structure",
+      "steps": [
+        {"stepNumber": 1, "title": "Stack Concepts and Array Implementation", "duration": 1, "summary": "Understand stacks and implement using arrays", "knowledgeAcquired": ["LIFO principle and stack operations", "Push and pop operations", "Array-based stack implementation", "Stack overflow and underflow handling", "Stack capacity management"]},
+        {"stepNumber": 2, "title": "Linked List Stack Implementation", "duration": 1, "summary": "Implement stacks using dynamic memory", "knowledgeAcquired": ["Linked list based stack structure", "Dynamic stack growth", "Memory efficient stack operations", "Comparing array vs linked implementations", "Stack cleanup and memory management"]},
+        {"stepNumber": 3, "title": "Stack Applications", "duration": 1, "summary": "Apply stacks to solve computational problems", "knowledgeAcquired": ["Expression evaluation (postfix)", "Infix to postfix conversion", "Parentheses matching", "Function call stack simulation", "Undo operations implementation"]}
+      ]
+    },
+    {
+      "courseId": "3-031",
+      "courseNumber": 31,
+      "title": "Queues: Implementation and Variations",
+      "duration": 3,
+      "description": "Master the First-In-First-Out (FIFO) data structure",
+      "steps": [
+        {"stepNumber": 1, "title": "Queue Concepts and Linear Implementation", "duration": 1, "summary": "Understand queues and implement basic version", "knowledgeAcquired": ["FIFO principle and queue operations", "Enqueue and dequeue operations", "Linear array queue implementation", "Queue full and empty conditions", "Queue efficiency limitations"]},
+        {"stepNumber": 2, "title": "Circular Queue Implementation", "duration": 1, "summary": "Implement efficient circular queues", "knowledgeAcquired": ["Circular queue concept and advantages", "Wrap-around index calculation", "Distinguishing full from empty states", "Circular queue optimization benefits", "Memory utilization improvement"]},
+        {"stepNumber": 3, "title": "Advanced Queue Variations", "duration": 1, "summary": "Implement specialized queue types", "knowledgeAcquired": ["Double-ended queues (deque)", "Priority queue concepts", "Queue using two stacks", "Linked list queue implementation", "Queue applications in algorithms"]}
+      ]
+    },
+    {
+      "courseId": "3-032",
+      "courseNumber": 32,
+      "title": "Trees: Binary Tree Fundamentals",
+      "duration": 3,
+      "description": "Master hierarchical data structures with binary trees",
+      "steps": [
+        {"stepNumber": 1, "title": "Tree Concepts and Terminology", "duration": 1, "summary": "Understand tree structure and basic concepts", "knowledgeAcquired": ["Tree terminology: root, leaf, parent, child", "Binary tree structure and properties", "Tree height and depth concepts", "Complete vs full vs perfect trees", "Tree node structure design"]},
+        {"stepNumber": 2, "title": "Binary Tree Implementation", "duration": 1, "summary": "Create and manipulate binary tree structures", "knowledgeAcquired": ["Binary tree node creation", "Tree insertion algorithms", "Tree memory allocation", "Parent-child relationship management", "Tree structure validation"]},
+        {"stepNumber": 3, "title": "Tree Traversal Algorithms", "duration": 1, "summary": "Navigate trees using different traversal methods", "knowledgeAcquired": ["In-order traversal (left, root, right)", "Pre-order traversal (root, left, right)", "Post-order traversal (left, right, root)", "Level-order traversal with queues", "Recursive vs iterative traversals"]}
+      ]
+    },
+    {
+      "courseId": "3-033",
+      "courseNumber": 33,
+      "title": "Binary Search Trees",
+      "duration": 3,
+      "description": "Implement efficient searching and sorting with BSTs",
+      "steps": [
+        {"stepNumber": 1, "title": "BST Properties and Structure", "duration": 1, "summary": "Understand binary search tree ordering properties", "knowledgeAcquired": ["BST ordering property enforcement", "Left subtree vs right subtree rules", "BST advantages for searching", "Duplicate value handling strategies", "BST vs sorted array comparison"]},
+        {"stepNumber": 2, "title": "BST Operations Implementation", "duration": 1, "summary": "Implement core BST operations efficiently", "knowledgeAcquired": ["BST search algorithm", "BST insertion maintaining order", "BST deletion with three cases", "Minimum and maximum finding", "Successor and predecessor finding"]},
+        {"stepNumber": 3, "title": "BST Applications and Analysis", "duration": 1, "summary": "Apply BSTs and analyze performance", "knowledgeAcquired": ["BST for symbol table implementation", "Dictionary operations with BST", "BST performance analysis", "Balanced vs unbalanced trees", "BST degeneration into linked lists"]}
+      ]
+    },
+    {
+      "courseId": "3-034",
+      "courseNumber": 34,
+      "title": "Hash Tables and Hash Functions",
+      "duration": 3,
+      "description": "Achieve O(1) average performance with hash table implementation",
+      "steps": [
+        {"stepNumber": 1, "title": "Hash Table Concepts", "duration": 1, "summary": "Understand hash table fundamentals and design", "knowledgeAcquired": ["Hash table structure and indexing", "Hash function requirements", "Load factor and performance", "Hash table vs array comparison", "Average vs worst-case performance"]},
+        {"stepNumber": 2, "title": "Hash Functions and Collision Resolution", "duration": 1, "summary": "Design hash functions and handle collisions", "knowledgeAcquired": ["Simple hash function implementation", "Division and multiplication methods", "Collision detection and handling", "Chaining with linked lists", "Open addressing techniques"]},
+        {"stepNumber": 3, "title": "Hash Table Implementation", "duration": 1, "summary": "Build complete hash table data structure", "knowledgeAcquired": ["Hash table insert, search, delete", "Dynamic hash table resizing", "Rehashing and table growth", "Hash table efficiency optimization", "Real-world hash table applications"]}
+      ]
+    },
+    {
+      "courseId": "3-035",
+      "courseNumber": 35,
+      "title": "Error Handling and Debugging",
+      "duration": 3,
+      "description": "Build robust programs with proper error handling and debugging skills",
+      "steps": [
+        {"stepNumber": 1, "title": "Error Types and Detection", "duration": 1, "summary": "Identify and categorize different types of errors", "knowledgeAcquired": ["Syntax errors and compilation issues", "Runtime errors and their causes", "Logic errors and detection techniques", "Memory errors (leaks, corruption)", "Input validation and bounds checking"]},
+        {"stepNumber": 2, "title": "Error Handling Strategies", "duration": 1, "summary": "Implement robust error handling mechanisms", "knowledgeAcquired": ["Return value error codes", "Global error variables (errno)", "Graceful error recovery techniques", "Resource cleanup in error paths", "Error propagation strategies"]},
+        {"stepNumber": 3, "title": "Debugging Tools and Techniques", "duration": 1, "summary": "Use debugging tools and techniques effectively", "knowledgeAcquired": ["GDB debugger usage", "Printf debugging techniques", "Valgrind for memory debugging", "Static analysis tools", "Code review and pair debugging"]}
+      ]
+    },
+    {
+      "courseId": "3-036",
+      "courseNumber": 36,
+      "title": "Memory Management and Optimization",
+      "duration": 3,
+      "description": "Optimize memory usage and prevent memory-related issues",
+      "steps": [
+        {"stepNumber": 1, "title": "Memory Layout and Management", "duration": 1, "summary": "Understand program memory organization", "knowledgeAcquired": ["Stack vs heap memory usage", "Memory segment organization", "Static vs dynamic allocation trade-offs", "Memory fragmentation issues", "Memory alignment and padding"]},
+        {"stepNumber": 2, "title": "Memory Leak Prevention", "duration": 1, "summary": "Prevent and detect memory leaks", "knowledgeAcquired": ["Memory leak identification", "RAII concepts in C", "Memory tracking techniques", "Tool-assisted leak detection", "Memory pool implementations"]},
+        {"stepNumber": 3, "title": "Performance Optimization", "duration": 1, "summary": "Optimize program performance and memory usage", "knowledgeAcquired": ["Cache-friendly programming", "Memory access pattern optimization", "Compiler optimization flags", "Profiling and benchmarking", "Algorithm vs implementation optimization"]}
+      ]
+    },
+    {
+      "courseId": "3-037",
+      "courseNumber": 37,
+      "title": "Advanced String Algorithms",
+      "duration": 3,
+      "description": "Implement sophisticated string processing and pattern matching algorithms",
+      "steps": [
+        {"stepNumber": 1, "title": "String Matching Algorithms", "duration": 1, "summary": "Implement efficient pattern matching algorithms", "knowledgeAcquired": ["Naive string matching algorithm", "KMP (Knuth-Morris-Pratt) algorithm", "Boyer-Moore algorithm basics", "Rabin-Karp rolling hash", "String matching performance comparison"]},
+        {"stepNumber": 2, "title": "String Manipulation Algorithms", "duration": 1, "summary": "Master advanced string transformation techniques", "knowledgeAcquired": ["String compression algorithms", "Edit distance calculation", "Longest common subsequence", "String reversal optimizations", "Anagram detection algorithms"]},
+        {"stepNumber": 3, "title": "Regular Expression Engine", "duration": 1, "summary": "Build basic regular expression matching", "knowledgeAcquired": ["Regular expression syntax basics", "Finite state machine construction", "Pattern compilation", "Match execution engine", "Capture group implementation"]}
+      ]
+    },
+    {
+      "courseId": "3-038",
+      "courseNumber": 38,
+      "title": "Graph Data Structures",
+      "duration": 3,
+      "description": "Implement graph representations and basic graph algorithms",
+      "steps": [
+        {"stepNumber": 1, "title": "Graph Representation", "duration": 1, "summary": "Implement different graph storage methods", "knowledgeAcquired": ["Adjacency matrix representation", "Adjacency list representation", "Edge list representation", "Directed vs undirected graphs", "Weighted vs unweighted graphs"]},
+        {"stepNumber": 2, "title": "Graph Traversal Algorithms", "duration": 1, "summary": "Navigate graphs using systematic approaches", "knowledgeAcquired": ["Depth-First Search (DFS) implementation", "Breadth-First Search (BFS) implementation", "Graph traversal applications", "Visited node tracking", "Cycle detection in graphs"]},
+        {"stepNumber": 3, "title": "Basic Graph Algorithms", "duration": 1, "summary": "Solve fundamental graph problems", "knowledgeAcquired": ["Connected components finding", "Path finding between nodes", "Shortest path in unweighted graphs", "Topological sorting", "Graph coloring basics"]}
+      ]
+    },
+    {
+      "courseId": "3-039",
+      "courseNumber": 39,
+      "title": "Advanced Algorithms and Complexity",
+      "duration": 3,
+      "description": "Master algorithm design techniques and complexity analysis",
+      "steps": [
+        {"stepNumber": 1, "title": "Algorithm Design Paradigms", "duration": 1, "summary": "Learn fundamental algorithm design approaches", "knowledgeAcquired": ["Divide and conquer strategy", "Greedy algorithm approach", "Dynamic programming introduction", "Backtracking algorithm design", "Branch and bound techniques"]},
+        {"stepNumber": 2, "title": "Complexity Analysis Mastery", "duration": 1, "summary": "Analyze algorithm efficiency comprehensively", "knowledgeAcquired": ["Advanced Big O analysis", "Amortized analysis concepts", "Best, average, worst case analysis", "Space complexity analysis", "Complexity class understanding"]},
+        {"stepNumber": 3, "title": "Optimization Techniques", "duration": 1, "summary": "Optimize algorithms and data structures", "knowledgeAcquired": ["Algorithm optimization strategies", "Data structure selection criteria", "Time-space trade-off analysis", "Empirical performance measurement", "Optimization validation techniques"]}
+      ]
+    },
+    {
+      "courseId": "3-040",
+      "courseNumber": 40,
+      "title": "System Programming Concepts",
+      "duration": 3,
+      "description": "Interface with the operating system and understand low-level programming",
+      "steps": [
+        {"stepNumber": 1, "title": "Process and Program Concepts", "duration": 1, "summary": "Understand processes and program execution", "knowledgeAcquired": ["Process vs program distinction", "Process lifecycle and states", "Process memory layout", "Program loading and execution", "Command line argument processing"]},
+        {"stepNumber": 2, "title": "System Calls and Library Functions", "duration": 1, "summary": "Interface with the operating system", "knowledgeAcquired": ["System call vs library function", "File system interface (open, read, write)", "Process control system calls", "Error handling in system calls", "Buffered vs unbuffered I/O"]},
+        {"stepNumber": 3, "title": "Signals and Inter-process Communication", "duration": 1, "summary": "Handle asynchronous events and process communication", "knowledgeAcquired": ["Signal concepts and handling", "Signal handler implementation", "Process creation with fork()", "Basic pipe communication", "Shared memory concepts"]}
+      ]
+    },
+    {
+      "courseId": "3-041",
+      "courseNumber": 41,
+      "title": "Networking Programming Basics",
+      "duration": 3,
+      "description": "Create networked applications using socket programming",
+      "steps": [
+        {"stepNumber": 1, "title": "Network Programming Concepts", "duration": 1, "summary": "Understand networking fundamentals for programming", "knowledgeAcquired": ["Client-server architecture", "TCP vs UDP protocols", "IP addresses and ports", "Network byte order", "Socket concepts and types"]},
+        {"stepNumber": 2, "title": "Socket Programming Implementation", "duration": 1, "summary": "Implement basic client-server communication", "knowledgeAcquired": ["Socket creation and configuration", "Server socket binding and listening", "Client connection establishment", "Data transmission over sockets", "Socket cleanup and closure"]},
+        {"stepNumber": 3, "title": "Network Application Development", "duration": 1, "summary": "Build complete networked applications", "knowledgeAcquired": ["Echo server implementation", "Simple chat application", "Protocol design basics", "Error handling in network code", "Concurrent server concepts"]}
+      ]
+    },
+    {
+      "courseId": "3-042",
+      "courseNumber": 42,
+      "title": "Multithreading and Concurrency",
+      "duration": 3,
+      "description": "Create programs that execute multiple tasks concurrently",
+      "steps": [
+        {"stepNumber": 1, "title": "Thread Concepts and Creation", "duration": 1, "summary": "Understand multithreading and create threads", "knowledgeAcquired": ["Thread vs process concepts", "POSIX threads (pthreads) library", "Thread creation and termination", "Thread attribute management", "Thread vs main program execution"]},
+        {"stepNumber": 2, "title": "Thread Synchronization", "duration": 1, "summary": "Coordinate thread execution safely", "knowledgeAcquired": ["Race condition identification", "Mutex locks for critical sections", "Semaphore usage", "Condition variables", "Deadlock prevention strategies"]},
+        {"stepNumber": 3, "title": "Concurrent Programming Patterns", "duration": 1, "summary": "Apply common concurrency patterns", "knowledgeAcquired": ["Producer-consumer problem", "Reader-writer problem", "Thread pool implementation", "Atomic operations", "Thread-safe data structures"]}
+      ]
+    },
+    {
+      "courseId": "3-043",
+      "courseNumber": 43,
+      "title": "Database Integration with C",
+      "duration": 3,
+      "description": "Connect C programs to databases for persistent data storage",
+      "steps": [
+        {"stepNumber": 1, "title": "Database Connectivity Concepts", "duration": 1, "summary": "Understand database integration approaches", "knowledgeAcquired": ["Database API concepts", "SQLite embedded database", "MySQL C API basics", "PostgreSQL libpq library", "Database connection management"]},
+        {"stepNumber": 2, "title": "SQL Execution and Results", "duration": 1, "summary": "Execute SQL commands and process results", "knowledgeAcquired": ["SQL statement preparation", "Query execution and result handling", "Parameter binding for safety", "Transaction management", "Error handling in database operations"]},
+        {"stepNumber": 3, "title": "Database Application Development", "duration": 1, "summary": "Build complete database-driven applications", "knowledgeAcquired": ["CRUD operations implementation", "Connection pooling concepts", "Database schema design", "Data validation and sanitization", "Performance optimization for database apps"]}
+      ]
+    },
+    {
+      "courseId": "3-044",
+      "courseNumber": 44,
+      "title": "GUI Programming with C",
+      "duration": 3,
+      "description": "Create graphical user interfaces using C and GUI libraries",
+      "steps": [
+        {"stepNumber": 1, "title": "GUI Programming Concepts", "duration": 1, "summary": "Understand graphical user interface development", "knowledgeAcquired": ["Event-driven programming model", "GUI toolkit comparison (GTK, Qt)", "Window management concepts", "Widget hierarchy and layout", "Event handling mechanisms"]},
+        {"stepNumber": 2, "title": "GTK+ Programming Basics", "duration": 1, "summary": "Create basic GUI applications with GTK+", "knowledgeAcquired": ["GTK+ installation and setup", "Window and widget creation", "Button and label implementation", "Layout containers usage", "Signal and callback handling"]},
+        {"stepNumber": 3, "title": "Advanced GUI Features", "duration": 1, "summary": "Implement complex GUI functionality", "knowledgeAcquired": ["Menu and toolbar creation", "Dialog boxes and user input", "File selection and saving", "Image display and manipulation", "GUI application deployment"]}
+      ]
+    },
+    {
+      "courseId": "3-045",
+      "courseNumber": 45,
+      "title": "Embedded Systems Programming",
+      "duration": 3,
+      "description": "Program microcontrollers and embedded systems with C",
+      "steps": [
+        {"stepNumber": 1, "title": "Embedded Systems Concepts", "duration": 1, "summary": "Understand embedded programming constraints", "knowledgeAcquired": ["Embedded vs desktop programming", "Microcontroller architecture", "Memory constraints and optimization", "Real-time programming concepts", "Cross-compilation toolchains"]},
+        {"stepNumber": 2, "title": "Hardware Interface Programming", "duration": 1, "summary": "Control hardware components directly", "knowledgeAcquired": ["GPIO pin control", "Register-level programming", "Interrupt service routines", "Timer and counter usage", "Serial communication protocols"]},
+        {"stepNumber": 3, "title": "Embedded Application Development", "duration": 1, "summary": "Build complete embedded applications", "knowledgeAcquired": ["Sensor data acquisition", "Motor and actuator control", "Low-power programming techniques", "Embedded debugging strategies", "Firmware deployment methods"]}
+      ]
+    },
+    {
+      "courseId": "3-046",
+      "courseNumber": 46,
+      "title": "Game Programming Fundamentals",
+      "duration": 3,
+      "description": "Apply C programming to create simple games and interactive applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Game Programming Concepts", "duration": 1, "summary": "Understand game development fundamentals", "knowledgeAcquired": ["Game loop architecture", "State management in games", "Input handling and user interaction", "Graphics library basics (SDL)", "Game timing and frame rate"]},
+        {"stepNumber": 2, "title": "2D Game Development", "duration": 1, "summary": "Create simple 2D games with graphics", "knowledgeAcquired": ["Sprite handling and animation", "Collision detection algorithms", "Game physics simulation", "Sound integration basics", "Game state transitions"]},
+        {"stepNumber": 3, "title": "Complete Game Project", "duration": 1, "summary": "Build a complete playable game", "knowledgeAcquired": ["Game design and planning", "Asset management", "User interface implementation", "High score tracking", "Game deployment and distribution"]}
+      ]
+    },
+    {
+      "courseId": "3-047",
+      "courseNumber": 47,
+      "title": "Performance Profiling and Optimization",
+      "duration": 3,
+      "description": "Measure and improve program performance systematically",
+      "steps": [
+        {"stepNumber": 1, "title": "Performance Measurement", "duration": 1, "summary": "Measure program performance accurately", "knowledgeAcquired": ["Timing measurement techniques", "CPU profiling tools", "Memory usage profiling", "I/O performance analysis", "Bottleneck identification methods"]},
+        {"stepNumber": 2, "title": "Code Optimization Techniques", "duration": 1, "summary": "Apply optimization strategies effectively", "knowledgeAcquired": ["Algorithm optimization strategies", "Compiler optimization flags", "Loop optimization techniques", "Memory access optimization", "Function call optimization"]},
+        {"stepNumber": 3, "title": "Advanced Performance Tuning", "duration": 1, "summary": "Master advanced optimization techniques", "knowledgeAcquired": ["Cache-friendly programming", "SIMD instruction usage", "Parallel processing opportunities", "Memory pool implementations", "Performance regression testing"]}
+      ]
+    },
+    {
+      "courseId": "3-048",
+      "courseNumber": 48,
+      "title": "Cross-Platform Development",
+      "duration": 3,
+      "description": "Write C code that works across different operating systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Platform Abstraction Concepts", "duration": 1, "summary": "Design platform-independent code", "knowledgeAcquired": ["Platform-specific code isolation", "Preprocessor conditional compilation", "Abstract interface design", "Standard library portability", "Compiler differences handling"]},
+        {"stepNumber": 2, "title": "Cross-Platform Build Systems", "duration": 1, "summary": "Manage builds across different platforms", "knowledgeAcquired": ["Makefile portability", "CMake build system", "Autotools configuration", "Cross-compilation setup", "Continuous integration for multiple platforms"]},
+        {"stepNumber": 3, "title": "Platform-Specific Optimizations", "duration": 1, "summary": "Optimize for different platform characteristics", "knowledgeAcquired": ["Windows-specific optimizations", "Linux-specific features", "macOS development considerations", "Mobile platform constraints", "Platform testing strategies"]}
+      ]
+    },
+    {
+      "courseId": "3-049",
+      "courseNumber": 49,
+      "title": "Code Quality and Best Practices",
+      "duration": 3,
+      "description": "Write maintainable, professional-quality C code",
+      "steps": [
+        {"stepNumber": 1, "title": "Code Style and Standards", "duration": 1, "summary": "Follow professional coding standards", "knowledgeAcquired": ["Naming conventions and consistency", "Code formatting standards", "Comment and documentation practices", "Header file organization", "API design principles"]},
+        {"stepNumber": 2, "title": "Code Review and Quality Assurance", "duration": 1, "summary": "Ensure code quality through systematic review", "knowledgeAcquired": ["Code review best practices", "Static analysis tools", "Unit testing strategies", "Integration testing approaches", "Automated quality checks"]},
+        {"stepNumber": 3, "title": "Refactoring and Maintenance", "duration": 1, "summary": "Improve existing code systematically", "knowledgeAcquired": ["Code refactoring techniques", "Legacy code improvement", "Technical debt management", "Dependency management", "Version control best practices"]}
+      ]
+    },
+    {
+      "courseId": "3-050",
+      "courseNumber": 50,
+      "title": "Advanced Project Architecture",
+      "duration": 3,
+      "description": "Design and organize large-scale C projects effectively",
+      "steps": [
+        {"stepNumber": 1, "title": "Project Structure and Organization", "duration": 1, "summary": "Organize large C projects effectively", "knowledgeAcquired": ["Directory structure conventions", "Module separation strategies", "Header file dependency management", "Library vs executable organization", "Configuration management"]},
+        {"stepNumber": 2, "title": "Build System Mastery", "duration": 1, "summary": "Master advanced build and deployment systems", "knowledgeAcquired": ["Advanced Makefile techniques", "Dependency tracking automation", "Parallel build optimization", "Installation and packaging", "Distribution preparation"]},
+        {"stepNumber": 3, "title": "Documentation and Deployment", "duration": 1, "summary": "Document and deploy professional C projects", "knowledgeAcquired": ["API documentation generation", "User manual creation", "Installation guide development", "Deployment automation", "Maintenance planning"]}
+      ]
+    },
+    {
+      "courseId": "3-051",
+      "courseNumber": 51,
+      "title": "Capstone Project Planning",
+      "duration": 3,
+      "description": "Plan and design a comprehensive C programming project",
+      "steps": [
+        {"stepNumber": 1, "title": "Project Selection and Scope", "duration": 1, "summary": "Choose and define a challenging capstone project", "knowledgeAcquired": ["Project idea evaluation", "Scope definition and constraints", "Technology stack selection", "Timeline and milestone planning", "Resource requirement analysis"]},
+        {"stepNumber": 2, "title": "System Design and Architecture", "duration": 1, "summary": "Design the overall system architecture", "knowledgeAcquired": ["System architecture design", "Module interface specification", "Data structure design", "Algorithm selection", "Error handling strategy"]},
+        {"stepNumber": 3, "title": "Implementation Planning", "duration": 1, "summary": "Create detailed implementation plan", "knowledgeAcquired": ["Development methodology selection", "Testing strategy planning", "Code organization structure", "Version control strategy", "Documentation planning"]}
+      ]
+    },
+    {
+      "courseId": "3-052",
+      "courseNumber": 52,
+      "title": "Capstone Project Implementation",
+      "duration": 3,
+      "description": "Implement the comprehensive C programming capstone project",
+      "steps": [
+        {"stepNumber": 1, "title": "Core Implementation", "duration": 1, "summary": "Implement the core functionality of your project", "knowledgeAcquired": ["Iterative development approach", "Feature implementation priorities", "Integration testing as you build", "Code quality maintenance", "Problem-solving strategies"]},
+        {"stepNumber": 2, "title": "Advanced Features and Optimization", "duration": 1, "summary": "Add advanced features and optimize performance", "knowledgeAcquired": ["Advanced feature implementation", "Performance optimization application", "User interface development", "Error handling robustness", "Code refactoring and cleanup"]},
+        {"stepNumber": 3, "title": "Testing and Validation", "duration": 1, "summary": "Thoroughly test and validate your implementation", "knowledgeAcquired": ["Comprehensive testing strategies", "Bug fixing and debugging", "Performance validation", "User acceptance testing", "Code review and improvement"]}
+      ]
+    },
+    {
+      "courseId": "3-053",
+      "courseNumber": 53,
+      "title": "Capstone Project Documentation and Presentation",
+      "duration": 4,
+      "description": "Document and present your C programming expertise through the capstone project",
+      "steps": [
+        {"stepNumber": 1, "title": "Technical Documentation", "duration": 1, "summary": "Create comprehensive technical documentation", "knowledgeAcquired": ["Code documentation standards", "API reference creation", "Architecture documentation", "Installation and setup guides", "Troubleshooting documentation"]},
+        {"stepNumber": 2, "title": "User Documentation and Deployment", "duration": 1, "summary": "Prepare user-facing documentation and deployment", "knowledgeAcquired": ["User manual creation", "Tutorial development", "Deployment package preparation", "Installation testing", "User support planning"]},
+        {"stepNumber": 3, "title": "Project Presentation and Portfolio", "duration": 1, "summary": "Present your project professionally and add to portfolio", "knowledgeAcquired": ["Project presentation skills", "Demo preparation and delivery", "Portfolio documentation", "Professional networking", "Continuous learning planning"]},
+        {"stepNumber": 4, "title": "Career Preparation and Next Steps", "duration": 1, "summary": "Prepare for next career steps in C programming", "knowledgeAcquired": ["Resume and portfolio optimization", "Interview preparation for C positions", "Open source contribution strategies", "Continuing education paths", "Professional C development opportunities"]}
+      ]
+    }
+  ]
+}

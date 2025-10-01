@@ -1,0 +1,78 @@
+{
+  "nodeId": "s3-m3",
+  "courseName": "Containers & DevOps Foundations",
+  "totalDuration": 3,
+  "overview": "Master containerization with Docker and implement DevOps practices with automated testing, continuous integration, and deployment pipelines.",
+  "learningObjectives": [
+    "Containerize applications using Docker and Docker Compose",
+    "Build automated CI/CD pipelines for code quality and deployment",
+    "Implement infrastructure as code and environment management",
+    "Apply DevOps principles for reliable software delivery"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Docker Fundamentals & Containerization",
+      "duration": 1,
+      "summary": "Learn to package applications into portable containers and manage container lifecycles.",
+      "knowledgeAcquired": [
+        "Container vs virtual machine concepts",
+        "Docker architecture: images, containers, registries",
+        "Dockerfile creation and multi-stage builds",
+        "Container networking and volume management",
+        "Docker image optimization and security scanning",
+        "Container registry usage (Docker Hub, private registries)"
+      ],
+      "practicalExercises": [
+        "Containerize web application with proper Dockerfile",
+        "Optimize Docker images for size and security",
+        "Push and pull images from container registries"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Docker Compose & Multi-Container Applications",
+      "duration": 1,
+      "summary": "Orchestrate multi-service applications using Docker Compose and manage development environments.",
+      "knowledgeAcquired": [
+        "Docker Compose YAML configuration",
+        "Service orchestration and inter-service communication",
+        "Environment variable management and secrets",
+        "Development vs production compose configurations",
+        "Database containers and data persistence",
+        "Load balancing and service discovery basics"
+      ],
+      "practicalExercises": [
+        "Create docker-compose.yml for full-stack application",
+        "Set up development environment with hot reloading",
+        "Configure separate environments (dev, staging, prod)"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Continuous Integration & Deployment Pipelines",
+      "duration": 1,
+      "summary": "Build automated CI/CD pipelines that test, build, and deploy applications reliably.",
+      "knowledgeAcquired": [
+        "CI/CD pipeline concepts and workflow design",
+        "GitHub Actions or GitLab CI configuration",
+        "Automated testing integration (unit, integration, e2e)",
+        "Build automation and artifact management",
+        "Deployment strategies (blue-green, rolling, canary)",
+        "Pipeline monitoring and failure handling"
+      ],
+      "practicalExercises": [
+        "Build CI pipeline that runs tests on every Git push",
+        "Implement automated deployment to staging/production",
+        "Set up pipeline notifications and quality gates"
+      ]
+    }
+  ],
+  "prerequisites": ["Web Hosting & Deployment", "Git & Collaboration", "Advanced Backend & API Design"],
+  "assessmentMethod": "Dockerized application with docker-compose.yml and CI pipeline that runs tests on Git push",
+  "resources": [
+    "Docker documentation and best practices guide",
+    "The DevOps Handbook by Gene Kim",
+    "GitHub Actions or GitLab CI documentation"
+  ]
+}

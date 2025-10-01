@@ -1,0 +1,78 @@
+{
+  "nodeId": "s3-m4",
+  "courseName": "Cloud Fundamentals",
+  "totalDuration": 3,
+  "overview": "Understand modern cloud infrastructure, deploy applications to major cloud platforms, and manage costs while ensuring high availability and scalability.",
+  "learningObjectives": [
+    "Understand cloud service models (IaaS, PaaS, SaaS) and deployment models",
+    "Deploy and manage applications on major cloud platforms (AWS/GCP/Azure)",
+    "Implement cloud monitoring, logging, and cost optimization",
+    "Design for cloud-native scalability and reliability"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Cloud Service Models & Platform Overview",
+      "duration": 1,
+      "summary": "Learn cloud computing fundamentals and compare major cloud service providers and their offerings.",
+      "knowledgeAcquired": [
+        "IaaS vs PaaS vs SaaS service models",
+        "Public, private, and hybrid cloud deployment models",
+        "AWS, Google Cloud, and Azure service comparison",
+        "Cloud networking: VPCs, subnets, security groups",
+        "Identity and Access Management (IAM) basics",
+        "Cloud pricing models and cost factors"
+      ],
+      "practicalExercises": [
+        "Set up cloud account and configure IAM users/roles",
+        "Create virtual networks with proper security groups",
+        "Compare pricing for different service tiers"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Container Orchestration & Cloud Deployment",
+      "duration": 1,
+      "summary": "Deploy containerized applications using cloud container services and orchestration platforms.",
+      "knowledgeAcquired": [
+        "Container orchestration with Kubernetes basics",
+        "Cloud container services (ECS, GKE, AKS)",
+        "Load balancers and auto-scaling configuration",
+        "Container registry integration and image management",
+        "Service mesh and microservices communication",
+        "Blue-green and rolling deployment strategies"
+      ],
+      "practicalExercises": [
+        "Deploy containerized app to cloud container service",
+        "Configure auto-scaling based on CPU/memory metrics",
+        "Set up load balancing for high availability"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Cloud Monitoring, Logging & Cost Management",
+      "duration": 1,
+      "summary": "Implement comprehensive monitoring and logging while optimizing cloud costs and resource usage.",
+      "knowledgeAcquired": [
+        "Cloud monitoring services and metric collection",
+        "Centralized logging and log aggregation",
+        "Alerting and notification systems",
+        "Cost monitoring and budget alerts",
+        "Resource optimization and right-sizing",
+        "Disaster recovery and backup strategies"
+      ],
+      "practicalExercises": [
+        "Deploy containerized app with monitoring and cost tracking",
+        "Set up automated scaling and cost alerts",
+        "Implement backup and disaster recovery procedures"
+      ]
+    }
+  ],
+  "prerequisites": ["Containers & DevOps Foundations", "Web Hosting & Deployment"],
+  "assessmentMethod": "Deploy containerized app on cloud VM or container service with monitoring and cost optimization",
+  "resources": [
+    "AWS Well-Architected Framework",
+    "Google Cloud Architecture Center",
+    "Cloud provider free tier documentation"
+  ]
+}

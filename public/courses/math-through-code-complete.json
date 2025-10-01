@@ -1,0 +1,968 @@
+{
+  "moduleId": "s1-m5",
+  "moduleName": "Math Through Code: Logic & Discrete Structures",
+  "totalHours": 60,
+  "overview": "Master mathematical concepts through programming, covering logic, discrete mathematics, statistics, and computational mathematics. Learn to implement mathematical algorithms and solve real-world problems using code.",
+  "courses": [
+    {
+      "courseId": "5-001",
+      "courseNumber": 1,
+      "title": "Mathematical Logic and Boolean Algebra",
+      "duration": 3,
+      "description": "Master propositional logic and Boolean algebra through programming",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Propositional Logic Implementation",
+          "duration": 1,
+          "summary": "Implement logical operators and truth tables",
+          "knowledgeAcquired": [
+            "Boolean data types and operations",
+            "Truth table generation and verification",
+            "Logical operators (AND, OR, NOT, XOR)",
+            "Conditional and biconditional logic",
+            "Short-circuit evaluation in programming"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Boolean Expression Evaluation",
+          "duration": 1,
+          "summary": "Parse and evaluate complex Boolean expressions",
+          "knowledgeAcquired": [
+            "Boolean expression parsing",
+            "Operator precedence in logic",
+            "De Morgan's laws implementation",
+            "Boolean algebra simplification",
+            "Logic circuit simulation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Predicate Logic Programming",
+          "duration": 1,
+          "summary": "Implement first-order logic concepts",
+          "knowledgeAcquired": [
+            "Quantifier implementation (∀, ∃)",
+            "Predicate function programming",
+            "Domain and range validation",
+            "Logical inference engines",
+            "Automated theorem proving basics"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-002",
+      "courseNumber": 2,
+      "title": "Set Theory and Operations",
+      "duration": 3,
+      "description": "Implement set theory concepts and operations programmatically",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set Implementation and Representation",
+          "duration": 1,
+          "summary": "Implement mathematical sets using programming structures",
+          "knowledgeAcquired": [
+            "Set data structure implementation",
+            "Set membership testing",
+            "Set equality and subset relations",
+            "Empty set and universal set concepts",
+            "Set cardinality calculation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set Operations Programming",
+          "duration": 1,
+          "summary": "Implement fundamental set operations",
+          "knowledgeAcquired": [
+            "Union and intersection operations",
+            "Set difference and complement",
+            "Symmetric difference implementation",
+            "Cartesian product generation",
+            "Power set enumeration"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Set Theory Applications",
+          "duration": 1,
+          "summary": "Apply set theory to solve computational problems",
+          "knowledgeAcquired": [
+            "Venn diagram data analysis",
+            "Set-based algorithm optimization",
+            "Relation implementation using sets",
+            "Function domain and codomain validation",
+            "Set theory in database operations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-003",
+      "courseNumber": 3,
+      "title": "Proof Techniques and Verification",
+      "duration": 3,
+      "description": "Learn mathematical proof techniques through code verification",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Direct Proof Implementation",
+          "duration": 1,
+          "summary": "Implement direct proof verification systems",
+          "knowledgeAcquired": [
+            "Assumption and conclusion validation",
+            "Step-by-step proof verification",
+            "Logical deduction implementation",
+            "Proof by construction programming",
+            "Mathematical statement verification"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Proof by Contradiction and Contrapositive",
+          "duration": 1,
+          "summary": "Implement indirect proof techniques",
+          "knowledgeAcquired": [
+            "Contradiction detection algorithms",
+            "Contrapositive statement generation",
+            "Reductio ad absurdum implementation",
+            "Proof validation frameworks",
+            "Logical consistency checking"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Mathematical Induction Programming",
+          "duration": 1,
+          "summary": "Implement and verify inductive proofs",
+          "knowledgeAcquired": [
+            "Base case verification systems",
+            "Inductive step implementation",
+            "Strong induction programming",
+            "Structural induction on data types",
+            "Automated induction proof checkers"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-004",
+      "courseNumber": 4,
+      "title": "Combinatorics and Counting",
+      "duration": 3,
+      "description": "Master combinatorial mathematics through algorithmic implementation",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Basic Counting Principles",
+          "duration": 1,
+          "summary": "Implement fundamental counting algorithms",
+          "knowledgeAcquired": [
+            "Addition and multiplication principles",
+            "Permutation calculation algorithms",
+            "Combination (n choose k) implementation",
+            "Factorial computation and optimization",
+            "Counting with restrictions"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Advanced Combinatorial Algorithms",
+          "duration": 1,
+          "summary": "Implement complex combinatorial generation",
+          "knowledgeAcquired": [
+            "Permutation generation algorithms",
+            "Combination enumeration techniques",
+            "Subset generation and iteration",
+            "Partition enumeration algorithms",
+            "Combinatorial optimization problems"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Applications in Computer Science",
+          "duration": 1,
+          "summary": "Apply combinatorics to computational problems",
+          "knowledgeAcquired": [
+            "Algorithm complexity counting",
+            "Probabilistic algorithm analysis",
+            "Cryptographic key space calculation",
+            "Network topology enumeration",
+            "Resource allocation combinatorics"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-005",
+      "courseNumber": 5,
+      "title": "Graph Theory Programming",
+      "duration": 3,
+      "description": "Implement graph theory concepts and algorithms",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Graph Theory Fundamentals",
+          "duration": 1,
+          "summary": "Implement basic graph theory concepts",
+          "knowledgeAcquired": [
+            "Graph representation and storage",
+            "Vertex degree calculation",
+            "Path and cycle detection",
+            "Graph isomorphism basics",
+            "Subgraph and spanning subgraph"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Graph Properties and Invariants",
+          "duration": 1,
+          "summary": "Calculate graph properties programmatically",
+          "knowledgeAcquired": [
+            "Connectivity testing algorithms",
+            "Diameter and radius calculation",
+            "Graph coloring algorithms",
+            "Planarity testing basics",
+            "Euler path and circuit detection"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Special Graph Classes",
+          "duration": 1,
+          "summary": "Implement algorithms for special graph types",
+          "knowledgeAcquired": [
+            "Tree property verification",
+            "Bipartite graph detection",
+            "Complete graph generation",
+            "Regular graph validation",
+            "Hamiltonian path algorithms"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-006",
+      "courseNumber": 6,
+      "title": "Number Theory Algorithms",
+      "duration": 3,
+      "description": "Master number theory through algorithmic implementation",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Divisibility and Prime Numbers",
+          "duration": 1,
+          "summary": "Implement fundamental number theory algorithms",
+          "knowledgeAcquired": [
+            "Divisibility testing algorithms",
+            "Prime number generation (Sieve of Eratosthenes)",
+            "Prime factorization implementation",
+            "Greatest common divisor (Euclidean algorithm)",
+            "Least common multiple calculation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Modular Arithmetic Programming",
+          "duration": 1,
+          "summary": "Implement modular arithmetic operations",
+          "knowledgeAcquired": [
+            "Modular addition and multiplication",
+            "Modular exponentiation (fast algorithm)",
+            "Modular inverse calculation",
+            "Chinese Remainder Theorem implementation",
+            "Congruence solving algorithms"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Cryptographic Number Theory",
+          "duration": 1,
+          "summary": "Apply number theory to cryptographic algorithms",
+          "knowledgeAcquired": [
+            "RSA algorithm implementation",
+            "Diffie-Hellman key exchange",
+            "Primality testing algorithms",
+            "Random number generation",
+            "Hash function mathematics"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-007",
+      "courseNumber": 7,
+      "title": "Probability and Statistics Programming",
+      "duration": 3,
+      "description": "Implement statistical and probabilistic computations",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Probability Computation",
+          "duration": 1,
+          "summary": "Calculate probabilities programmatically",
+          "knowledgeAcquired": [
+            "Sample space enumeration",
+            "Event probability calculation",
+            "Conditional probability implementation",
+            "Bayes' theorem computation",
+            "Independence testing algorithms"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Random Variables and Distributions",
+          "duration": 1,
+          "summary": "Implement probability distributions",
+          "knowledgeAcquired": [
+            "Discrete distribution implementation",
+            "Continuous distribution approximation",
+            "Expected value and variance calculation",
+            "Normal distribution functions",
+            "Random number generation from distributions"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Statistical Analysis Programming",
+          "duration": 1,
+          "summary": "Implement basic statistical analyses",
+          "knowledgeAcquired": [
+            "Descriptive statistics calculation",
+            "Correlation and regression analysis",
+            "Hypothesis testing implementation",
+            "Confidence interval calculation",
+            "Statistical significance testing"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-008",
+      "courseNumber": 8,
+      "title": "Linear Algebra Implementation",
+      "duration": 3,
+      "description": "Implement linear algebra operations and algorithms",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Vector Operations Programming",
+          "duration": 1,
+          "summary": "Implement vector arithmetic and operations",
+          "knowledgeAcquired": [
+            "Vector addition and subtraction",
+            "Scalar multiplication implementation",
+            "Dot product and cross product",
+            "Vector magnitude and normalization",
+            "Vector space operations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Matrix Operations and Algorithms",
+          "duration": 1,
+          "summary": "Implement fundamental matrix operations",
+          "knowledgeAcquired": [
+            "Matrix addition and multiplication",
+            "Matrix transpose and inverse",
+            "Determinant calculation algorithms",
+            "Matrix rank computation",
+            "Elementary row operations"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Linear System Solving",
+          "duration": 1,
+          "summary": "Implement algorithms for solving linear systems",
+          "knowledgeAcquired": [
+            "Gaussian elimination implementation",
+            "LU decomposition algorithm",
+            "Eigenvalue and eigenvector computation",
+            "Least squares solution methods",
+            "Matrix decomposition techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-009",
+      "courseNumber": 9,
+      "title": "Numerical Methods and Algorithms",
+      "duration": 3,
+      "description": "Master numerical computation and approximation methods",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Numerical Precision and Error Analysis",
+          "duration": 1,
+          "summary": "Understand and implement error analysis",
+          "knowledgeAcquired": [
+            "Floating-point arithmetic limitations",
+            "Rounding error accumulation",
+            "Numerical stability analysis",
+            "Error propagation calculation",
+            "Precision vs accuracy implementation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Root Finding Algorithms",
+          "duration": 1,
+          "summary": "Implement equation solving methods",
+          "knowledgeAcquired": [
+            "Bisection method implementation",
+            "Newton-Raphson method",
+            "Secant method algorithm",
+            "Fixed-point iteration",
+            "Convergence analysis and criteria"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Interpolation and Approximation",
+          "duration": 1,
+          "summary": "Implement function approximation methods",
+          "knowledgeAcquired": [
+            "Polynomial interpolation (Lagrange, Newton)",
+            "Spline interpolation implementation",
+            "Least squares approximation",
+            "Numerical integration (trapezoidal, Simpson's)",
+            "Taylor series computation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-010",
+      "courseNumber": 10,
+      "title": "Calculus Through Programming",
+      "duration": 3,
+      "description": "Implement calculus concepts through numerical methods",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Numerical Differentiation",
+          "duration": 1,
+          "summary": "Implement derivative approximation methods",
+          "knowledgeAcquired": [
+            "Forward difference approximation",
+            "Backward difference method",
+            "Central difference formula",
+            "Higher-order derivative computation",
+            "Partial derivative implementation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Numerical Integration Methods",
+          "duration": 1,
+          "summary": "Implement definite integral approximation",
+          "knowledgeAcquired": [
+            "Riemann sum implementation",
+            "Trapezoidal rule algorithm",
+            "Simpson's rule computation",
+            "Adaptive integration methods",
+            "Monte Carlo integration"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Optimization and Extrema Finding",
+          "duration": 1,
+          "summary": "Implement optimization algorithms",
+          "knowledgeAcquired": [
+            "Gradient descent implementation",
+            "Golden section search",
+            "Multi-variable optimization",
+            "Constraint optimization basics",
+            "Function minimization algorithms"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-011",
+      "courseNumber": 11,
+      "title": "Discrete Probability and Markov Chains",
+      "duration": 3,
+      "description": "Implement discrete probability models and stochastic processes",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Discrete Probability Models",
+          "duration": 1,
+          "summary": "Implement discrete probability systems",
+          "knowledgeAcquired": [
+            "State space enumeration",
+            "Transition probability calculation",
+            "Probability mass function implementation",
+            "Discrete random walk simulation",
+            "Gambler's ruin problem modeling"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Markov Chain Implementation",
+          "duration": 1,
+          "summary": "Program Markov chain models and analysis",
+          "knowledgeAcquired": [
+            "Transition matrix representation",
+            "State classification algorithms",
+            "Steady-state probability calculation",
+            "Absorption probability computation",
+            "Expected hitting time analysis"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Stochastic Process Applications",
+          "duration": 1,
+          "summary": "Apply stochastic models to real problems",
+          "knowledgeAcquired": [
+            "Queueing theory simulation",
+            "Population model implementation",
+            "Financial model programming",
+            "Network reliability analysis",
+            "Monte Carlo method applications"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-012",
+      "courseNumber": 12,
+      "title": "Information Theory and Coding",
+      "duration": 3,
+      "description": "Master information theory concepts through programming",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Information Measure Implementation",
+          "duration": 1,
+          "summary": "Calculate information-theoretic measures",
+          "knowledgeAcquired": [
+            "Entropy calculation algorithms",
+            "Mutual information computation",
+            "Conditional entropy implementation",
+            "Cross-entropy and KL divergence",
+            "Information gain calculation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Source Coding Algorithms",
+          "duration": 1,
+          "summary": "Implement data compression techniques",
+          "knowledgeAcquired": [
+            "Huffman coding implementation",
+            "Arithmetic coding basics",
+            "Lempel-Ziv compression",
+            "Run-length encoding",
+            "Compression ratio analysis"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Error Correction and Channel Coding",
+          "duration": 1,
+          "summary": "Implement error detection and correction",
+          "knowledgeAcquired": [
+            "Hamming code implementation",
+            "Cyclic redundancy check (CRC)",
+            "Reed-Solomon code basics",
+            "Error detection algorithms",
+            "Channel capacity calculation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-013",
+      "courseNumber": 13,
+      "title": "Game Theory Programming",
+      "duration": 3,
+      "description": "Implement game-theoretic concepts and algorithms",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Strategic Form Games",
+          "duration": 1,
+          "summary": "Implement and analyze strategic games",
+          "knowledgeAcquired": [
+            "Payoff matrix representation",
+            "Nash equilibrium calculation",
+            "Dominant strategy identification",
+            "Best response algorithm",
+            "Zero-sum game analysis"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Extensive Form Games",
+          "duration": 1,
+          "summary": "Model sequential decision games",
+          "knowledgeAcquired": [
+            "Game tree representation",
+            "Backward induction algorithm",
+            "Subgame perfect equilibrium",
+            "Information set modeling",
+            "Sequential game analysis"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Algorithmic Game Theory",
+          "duration": 1,
+          "summary": "Apply game theory to computational problems",
+          "knowledgeAcquired": [
+            "Auction mechanism design",
+            "Algorithmic mechanism design",
+            "Price of anarchy calculation",
+            "Evolutionary game dynamics",
+            "Multi-agent system modeling"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-014",
+      "courseNumber": 14,
+      "title": "Cryptography and Security Mathematics",
+      "duration": 3,
+      "description": "Implement cryptographic algorithms and security mathematics",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Classical Cryptography Implementation",
+          "duration": 1,
+          "summary": "Implement historical cryptographic methods",
+          "knowledgeAcquired": [
+            "Caesar cipher implementation",
+            "Vigenère cipher programming",
+            "Substitution cipher algorithms",
+            "Frequency analysis tools",
+            "Cryptanalysis techniques"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Modern Symmetric Cryptography",
+          "duration": 1,
+          "summary": "Implement modern encryption algorithms",
+          "knowledgeAcquired": [
+            "Advanced Encryption Standard (AES) basics",
+            "Block cipher modes of operation",
+            "Stream cipher implementation",
+            "Key generation algorithms",
+            "Padding and initialization vectors"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Public Key Cryptography Mathematics",
+          "duration": 1,
+          "summary": "Implement asymmetric cryptographic systems",
+          "knowledgeAcquired": [
+            "RSA algorithm detailed implementation",
+            "Elliptic curve cryptography basics",
+            "Digital signature algorithms",
+            "Key exchange protocols",
+            "Cryptographic hash functions"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-015",
+      "courseNumber": 15,
+      "title": "Mathematical Modeling and Simulation",
+      "duration": 3,
+      "description": "Create mathematical models and simulations",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mathematical Model Development",
+          "duration": 1,
+          "summary": "Design and implement mathematical models",
+          "knowledgeAcquired": [
+            "Problem abstraction techniques",
+            "Variable identification and modeling",
+            "Relationship modeling methods",
+            "Model validation strategies",
+            "Parameter estimation techniques"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Simulation Programming",
+          "duration": 1,
+          "summary": "Implement computer simulations of mathematical models",
+          "knowledgeAcquired": [
+            "Discrete event simulation",
+            "Continuous system simulation",
+            "Monte Carlo simulation methods",
+            "Agent-based modeling basics",
+            "Simulation result analysis"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Model Analysis and Optimization",
+          "duration": 1,
+          "summary": "Analyze and optimize mathematical models",
+          "knowledgeAcquired": [
+            "Sensitivity analysis implementation",
+            "Model calibration techniques",
+            "Optimization algorithm application",
+            "Uncertainty quantification",
+            "Model comparison methods"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-016",
+      "courseNumber": 16,
+      "title": "Computational Geometry",
+      "duration": 3,
+      "description": "Implement geometric algorithms and computational geometry",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Basic Geometric Primitives",
+          "duration": 1,
+          "summary": "Implement fundamental geometric operations",
+          "knowledgeAcquired": [
+            "Point and line representation",
+            "Distance calculation algorithms",
+            "Line intersection computation",
+            "Polygon area calculation",
+            "Convexity testing algorithms"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Advanced Geometric Algorithms",
+          "duration": 1,
+          "summary": "Implement complex geometric computations",
+          "knowledgeAcquired": [
+            "Convex hull algorithms (Graham scan)",
+            "Point-in-polygon testing",
+            "Closest pair of points",
+            "Voronoi diagram basics",
+            "Triangulation algorithms"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "3D Geometry and Applications",
+          "duration": 1,
+          "summary": "Extend to three-dimensional geometry",
+          "knowledgeAcquired": [
+            "3D point and vector operations",
+            "Plane and sphere intersection",
+            "3D convex hull computation",
+            "Rotation and transformation matrices",
+            "Computer graphics mathematics"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-017",
+      "courseNumber": 17,
+      "title": "Operations Research and Optimization",
+      "duration": 3,
+      "description": "Implement optimization algorithms and operations research methods",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Linear Programming Implementation",
+          "duration": 1,
+          "summary": "Implement linear programming algorithms",
+          "knowledgeAcquired": [
+            "Simplex method implementation",
+            "Linear constraint representation",
+            "Feasible region visualization",
+            "Dual problem formulation",
+            "Sensitivity analysis"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Network Flow Algorithms",
+          "duration": 1,
+          "summary": "Implement network optimization algorithms",
+          "knowledgeAcquired": [
+            "Maximum flow algorithms (Ford-Fulkerson)",
+            "Minimum cut computation",
+            "Shortest path algorithms (Dijkstra, Floyd-Warshall)",
+            "Minimum spanning tree algorithms",
+            "Network optimization applications"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Integer and Combinatorial Optimization",
+          "duration": 1,
+          "summary": "Implement discrete optimization methods",
+          "knowledgeAcquired": [
+            "Branch and bound algorithm",
+            "Cutting plane methods",
+            "Traveling salesman problem heuristics",
+            "Knapsack problem variations",
+            "Approximation algorithm implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-018",
+      "courseNumber": 18,
+      "title": "Machine Learning Mathematics",
+      "duration": 3,
+      "description": "Implement mathematical foundations of machine learning",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Statistical Learning Theory",
+          "duration": 1,
+          "summary": "Implement basic statistical learning algorithms",
+          "knowledgeAcquired": [
+            "Linear regression implementation",
+            "Logistic regression algorithm",
+            "Maximum likelihood estimation",
+            "Bias-variance trade-off analysis",
+            "Cross-validation implementation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Optimization for Machine Learning",
+          "duration": 1,
+          "summary": "Implement optimization algorithms for ML",
+          "knowledgeAcquired": [
+            "Gradient descent variants",
+            "Stochastic gradient descent",
+            "Newton's method for optimization",
+            "Lagrange multipliers",
+            "Constrained optimization methods"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Dimensionality Reduction Mathematics",
+          "duration": 1,
+          "summary": "Implement dimensionality reduction techniques",
+          "knowledgeAcquired": [
+            "Principal Component Analysis (PCA)",
+            "Singular Value Decomposition (SVD)",
+            "Eigenvalue decomposition applications",
+            "Feature selection algorithms",
+            "Kernel methods basics"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-019",
+      "courseNumber": 19,
+      "title": "Mathematical Software Development",
+      "duration": 3,
+      "description": "Develop robust mathematical software and libraries",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Numerical Software Design",
+          "duration": 1,
+          "summary": "Design reliable numerical computation software",
+          "knowledgeAcquired": [
+            "Error handling in numerical code",
+            "Numerical library design patterns",
+            "Performance optimization techniques",
+            "Memory management for large computations",
+            "Parallel computation basics"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mathematical Visualization",
+          "duration": 1,
+          "summary": "Create visual representations of mathematical concepts",
+          "knowledgeAcquired": [
+            "Function plotting algorithms",
+            "2D and 3D mathematical visualization",
+            "Interactive mathematical interfaces",
+            "Animation of mathematical processes",
+            "Data visualization for analysis"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Mathematical Software Testing",
+          "duration": 1,
+          "summary": "Test and validate mathematical software",
+          "knowledgeAcquired": [
+            "Unit testing for mathematical functions",
+            "Property-based testing methods",
+            "Benchmark and performance testing",
+            "Numerical accuracy validation",
+            "Mathematical software documentation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-020",
+      "courseNumber": 20,
+      "title": "Mathematics Through Code Capstone",
+      "duration": 3,
+      "description": "Comprehensive project integrating mathematical programming concepts",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mathematical Problem Selection and Analysis",
+          "duration": 1,
+          "summary": "Choose and analyze a complex mathematical problem",
+          "knowledgeAcquired": [
+            "Real-world problem identification",
+            "Mathematical model formulation",
+            "Algorithm selection and design",
+            "Computational complexity analysis",
+            "Implementation strategy planning"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Comprehensive Implementation",
+          "duration": 1,
+          "summary": "Implement complete mathematical solution",
+          "knowledgeAcquired": [
+            "Multi-algorithm integration",
+            "Performance optimization implementation",
+            "User interface development",
+            "Visualization and reporting features",
+            "Error handling and validation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Analysis and Documentation",
+          "duration": 1,
+          "summary": "Analyze results and document the mathematical solution",
+          "knowledgeAcquired": [
+            "Result validation and verification",
+            "Mathematical and computational analysis",
+            "Performance benchmarking",
+            "Comprehensive documentation",
+            "Future enhancement planning"
+          ]
+        }
+      ]
+    }
+  ]
+}

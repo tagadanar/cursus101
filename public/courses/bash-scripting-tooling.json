@@ -1,0 +1,78 @@
+{
+  "nodeId": "s1-m2",
+  "courseName": "Bash Scripting & Command Line Tooling",
+  "totalDuration": 3,
+  "overview": "Master the Unix philosophy by automating tasks, manipulating files, and building powerful command-line tools with Bash scripting.",
+  "learningObjectives": [
+    "Write efficient Bash scripts for task automation",
+    "Master Unix command-line tools and pipes",
+    "Understand the Unix philosophy and tool composition",
+    "Create personal productivity toolkits"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Bash Syntax & Script Fundamentals",
+      "duration": 1,
+      "summary": "Learn core Bash syntax, variables, conditions, and loops to build your first automation scripts.",
+      "knowledgeAcquired": [
+        "Shebang lines and script execution permissions",
+        "Variables, parameter expansion, and environment variables",
+        "Conditional statements (if/else, case)",
+        "Loops (for, while, until) and iteration patterns",
+        "Command substitution and backticks vs $() syntax",
+        "Exit codes and error handling ($?)"
+      ],
+      "practicalExercises": [
+        "Write a system information script that displays CPU, memory, disk usage",
+        "Create a file organizer that sorts downloads by extension",
+        "Build a backup script with date-based naming"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Advanced Text Processing & Unix Tools",
+      "duration": 1,
+      "summary": "Master powerful Unix tools for text manipulation, data processing, and pipeline composition.",
+      "knowledgeAcquired": [
+        "Text processing with sed, awk, and grep patterns",
+        "File operations with find, xargs, and sort/uniq",
+        "Pipeline composition and tool chaining",
+        "Regular expressions for pattern matching",
+        "Process management and job control",
+        "Signal handling and trap commands"
+      ],
+      "practicalExercises": [
+        "Parse log files to extract error patterns",
+        "Build a CSV processor that filters and transforms data",
+        "Create a batch file renamer with pattern replacement"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Functions, Libraries & Production Scripts",
+      "duration": 1,
+      "summary": "Structure complex scripts with functions, create reusable libraries, and apply best practices.",
+      "knowledgeAcquired": [
+        "Function definition and parameter handling",
+        "Local vs global variables and scope management",
+        "Script organization and modular design",
+        "Error handling and debugging techniques",
+        "Command-line argument parsing (getopts)",
+        "Script documentation and usage messages"
+      ],
+      "practicalExercises": [
+        "Build a personal productivity toolkit with multiple utilities",
+        "Create a deployment script with rollback functionality",
+        "Write a system monitoring dashboard in pure Bash"
+      ]
+    }
+  ],
+  "prerequisites": ["Linux Installation & Shell Basics"],
+  "assessmentMethod": "Personal productivity toolkit: backup script, log cleaner, and file renamer with proper error handling",
+  "resources": [
+    "Advanced Bash-Scripting Guide by Mendel Cooper",
+    "Unix Power Tools by O'Reilly",
+    "ShellCheck for script validation"
+  ]
+}

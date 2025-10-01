@@ -1,0 +1,248 @@
+{
+  "moduleId": "s3-m7",
+  "moduleName": "Algorithms & Data Structures (Advanced)",
+  "totalHours": 60,
+  "overview": "Master advanced algorithms and sophisticated data structures for high-performance applications. Learn tree algorithms, graph algorithms, dynamic programming, hash maps, heaps, and optimization techniques. Build efficient solutions for complex computational problems.",
+  "courses": [
+    {
+      "courseId": "7-001",
+      "courseNumber": 1,
+      "title": "Advanced Tree Algorithms",
+      "duration": 3,
+      "description": "Master sophisticated tree data structures and algorithms",
+      "steps": [
+        {"stepNumber": 1, "title": "Balanced Binary Search Trees", "duration": 1, "summary": "Implement self-balancing trees", "knowledgeAcquired": ["AVL tree implementation", "Red-black tree properties", "Tree rotation algorithms", "Balance factor calculations", "Insertion and deletion complexity"]},
+        {"stepNumber": 2, "title": "B-Trees and Variants", "duration": 1, "summary": "Work with multi-way search trees", "knowledgeAcquired": ["B-tree structure and operations", "B+ tree for databases", "2-3 trees", "Node splitting and merging", "Disk-based tree optimization"]},
+        {"stepNumber": 3, "title": "Tree Traversal Algorithms", "duration": 1, "summary": "Implement efficient tree traversals", "knowledgeAcquired": ["Morris traversal algorithm", "Iterative traversal with stacks", "Level-order traversal", "Tree serialization", "Parent pointer techniques"]}
+      ]
+    },
+    {
+      "courseId": "7-002",
+      "courseNumber": 2,
+      "title": "Graph Algorithms and Applications",
+      "duration": 3,
+      "description": "Solve complex problems using graph algorithms",
+      "steps": [
+        {"stepNumber": 1, "title": "Graph Representation and Basic Algorithms", "duration": 1, "summary": "Represent and traverse graphs efficiently", "knowledgeAcquired": ["Adjacency matrix vs adjacency list", "Depth-first search implementation", "Breadth-first search applications", "Topological sorting", "Strongly connected components"]},
+        {"stepNumber": 2, "title": "Shortest Path Algorithms", "duration": 1, "summary": "Find optimal paths in graphs", "knowledgeAcquired": ["Dijkstra's algorithm implementation", "Bellman-Ford algorithm", "Floyd-Warshall algorithm", "A* search algorithm", "Negative cycle detection"]},
+        {"stepNumber": 3, "title": "Minimum Spanning Tree", "duration": 1, "summary": "Build minimum spanning trees", "knowledgeAcquired": ["Kruskal's algorithm with Union-Find", "Prim's algorithm implementation", "Borůvka's algorithm", "MST applications", "Parallel MST algorithms"]}
+      ]
+    },
+    {
+      "courseId": "7-003",
+      "courseNumber": 3,
+      "title": "Dynamic Programming Mastery",
+      "duration": 3,
+      "description": "Solve optimization problems with dynamic programming",
+      "steps": [
+        {"stepNumber": 1, "title": "Classic DP Problems", "duration": 1, "summary": "Solve fundamental DP problems", "knowledgeAcquired": ["Fibonacci sequence optimization", "Longest common subsequence", "0/1 knapsack problem", "Edit distance algorithm", "Coin change problem"]},
+        {"stepNumber": 2, "title": "Advanced DP Techniques", "duration": 1, "summary": "Apply sophisticated DP patterns", "knowledgeAcquired": ["Matrix chain multiplication", "Optimal binary search trees", "Traveling salesman problem", "Bitmasking in DP", "DP on trees"]},
+        {"stepNumber": 3, "title": "Space and Time Optimization", "duration": 1, "summary": "Optimize DP solutions", "knowledgeAcquired": ["Space-optimized DP", "Memoization vs tabulation", "Rolling array technique", "Divide and conquer optimization", "Convex hull optimization"]}
+      ]
+    },
+    {
+      "courseId": "7-004",
+      "courseNumber": 4,
+      "title": "Hash Tables and Hash Functions",
+      "duration": 3,
+      "description": "Implement efficient hash-based data structures",
+      "steps": [
+        {"stepNumber": 1, "title": "Hash Function Design", "duration": 1, "summary": "Create effective hash functions", "knowledgeAcquired": ["Division method", "Multiplication method", "Universal hashing", "Cryptographic hash functions", "Hash function evaluation metrics"]},
+        {"stepNumber": 2, "title": "Collision Resolution", "duration": 1, "summary": "Handle hash collisions efficiently", "knowledgeAcquired": ["Chaining with linked lists", "Open addressing schemes", "Linear and quadratic probing", "Double hashing", "Robin Hood hashing"]},
+        {"stepNumber": 3, "title": "Advanced Hash Tables", "duration": 1, "summary": "Implement sophisticated hash structures", "knowledgeAcquired": ["Consistent hashing", "Cuckoo hashing", "Bloom filters", "Count-Min sketch", "HyperLogLog algorithm"]}
+      ]
+    },
+    {
+      "courseId": "7-005",
+      "courseNumber": 5,
+      "title": "Heap Data Structures and Priority Queues",
+      "duration": 3,
+      "description": "Master heap-based data structures and applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Binary Heap Implementation", "duration": 1, "summary": "Build efficient binary heaps", "knowledgeAcquired": ["Min-heap and max-heap properties", "Heap insertion and deletion", "Heapify algorithms", "Heap sort implementation", "Array-based heap representation"]},
+        {"stepNumber": 2, "title": "Advanced Heap Variants", "duration": 1, "summary": "Implement sophisticated heap structures", "knowledgeAcquired": ["Binomial heap operations", "Fibonacci heap structure", "Leftist heap properties", "Skew heap implementation", "Pairing heap algorithms"]},
+        {"stepNumber": 3, "title": "Priority Queue Applications", "duration": 1, "summary": "Apply heaps to solve problems", "knowledgeAcquired": ["Dijkstra's algorithm with heaps", "Huffman coding algorithm", "K-way merge algorithms", "Median maintenance", "Event-driven simulation"]}
+      ]
+    },
+    {
+      "courseId": "7-006",
+      "courseNumber": 6,
+      "title": "Advanced Sorting and Selection",
+      "duration": 3,
+      "description": "Implement efficient sorting and selection algorithms",
+      "steps": [
+        {"stepNumber": 1, "title": "Comparison-Based Sorting", "duration": 1, "summary": "Master advanced comparison sorts", "knowledgeAcquired": ["Merge sort optimization", "Quick sort improvements", "Introsort algorithm", "Tim sort principles", "3-way partitioning"]},
+        {"stepNumber": 2, "title": "Non-Comparison Sorting", "duration": 1, "summary": "Implement linear-time sorting", "knowledgeAcquired": ["Counting sort algorithm", "Radix sort implementation", "Bucket sort strategies", "Pigeonhole sort", "Flash sort algorithm"]},
+        {"stepNumber": 3, "title": "Selection Algorithms", "duration": 1, "summary": "Find elements efficiently", "knowledgeAcquired": ["Quickselect algorithm", "Median of medians", "Order statistics trees", "K-th smallest element", "Top-K algorithms"]}
+      ]
+    },
+    {
+      "courseId": "7-007",
+      "courseNumber": 7,
+      "title": "String Algorithms and Pattern Matching",
+      "duration": 3,
+      "description": "Process strings efficiently with advanced algorithms",
+      "steps": [
+        {"stepNumber": 1, "title": "String Matching Algorithms", "duration": 1, "summary": "Find patterns in strings", "knowledgeAcquired": ["KMP algorithm implementation", "Boyer-Moore algorithm", "Rabin-Karp rolling hash", "Z-algorithm for pattern matching", "Aho-Corasick algorithm"]},
+        {"stepNumber": 2, "title": "Suffix Arrays and Trees", "duration": 1, "summary": "Build efficient string indices", "knowledgeAcquired": ["Suffix array construction", "LCP array computation", "Suffix tree implementation", "Ukkonen's algorithm", "Applications in bioinformatics"]},
+        {"stepNumber": 3, "title": "String Processing Applications", "duration": 1, "summary": "Apply string algorithms", "knowledgeAcquired": ["Longest common substring", "String compression algorithms", "Regular expression matching", "Edit distance with operations", "Palindrome detection"]}
+      ]
+    },
+    {
+      "courseId": "7-008",
+      "courseNumber": 8,
+      "title": "Advanced Graph Algorithms",
+      "duration": 3,
+      "description": "Solve complex graph problems efficiently",
+      "steps": [
+        {"stepNumber": 1, "title": "Maximum Flow Algorithms", "duration": 1, "summary": "Compute maximum flows in networks", "knowledgeAcquired": ["Ford-Fulkerson method", "Edmonds-Karp algorithm", "Dinic's algorithm", "Push-relabel algorithm", "Min-cut max-flow theorem"]},
+        {"stepNumber": 2, "title": "Matching Algorithms", "duration": 1, "summary": "Find optimal matchings", "knowledgeAcquired": ["Bipartite matching", "Hungarian algorithm", "Hopcroft-Karp algorithm", "Stable marriage problem", "Blossom algorithm basics"]},
+        {"stepNumber": 3, "title": "Network Flow Applications", "duration": 1, "summary": "Apply flow algorithms", "knowledgeAcquired": ["Multi-commodity flow", "Minimum cost flow", "Circulation problems", "Edge-disjoint paths", "Vertex connectivity"]}
+      ]
+    },
+    {
+      "courseId": "7-009",
+      "courseNumber": 9,
+      "title": "Geometric Algorithms",
+      "duration": 3,
+      "description": "Solve computational geometry problems",
+      "steps": [
+        {"stepNumber": 1, "title": "Convex Hull Algorithms", "duration": 1, "summary": "Find convex hulls efficiently", "knowledgeAcquired": ["Graham scan algorithm", "Jarvis march (gift wrapping)", "QuickHull algorithm", "Divide and conquer approach", "3D convex hull basics"]},
+        {"stepNumber": 2, "title": "Line Intersection and Sweep Line", "duration": 1, "summary": "Process geometric objects", "knowledgeAcquired": ["Line segment intersection", "Sweep line algorithm", "Bentley-Ottmann algorithm", "Plane sweep paradigm", "Event point scheduling"]},
+        {"stepNumber": 3, "title": "Closest Pair and Voronoi", "duration": 1, "summary": "Solve proximity problems", "knowledgeAcquired": ["Closest pair of points", "Divide and conquer geometry", "Voronoi diagram construction", "Delaunay triangulation", "Range searching"]}
+      ]
+    },
+    {
+      "courseId": "7-010",
+      "courseNumber": 10,
+      "title": "Advanced Data Structure Design",
+      "duration": 3,
+      "description": "Design custom data structures for specific problems",
+      "steps": [
+        {"stepNumber": 1, "title": "Trie and Suffix Structures", "duration": 1, "summary": "Build prefix and suffix structures", "knowledgeAcquired": ["Trie implementation", "Compressed trie (PATRICIA)", "Suffix trie construction", "Ternary search trie", "Radix tree optimization"]},
+        {"stepNumber": 2, "title": "Segment Trees and Range Queries", "duration": 1, "summary": "Handle range queries efficiently", "knowledgeAcquired": ["Segment tree construction", "Lazy propagation", "Range minimum query", "Fenwick tree (Binary Indexed Tree)", "Square root decomposition"]},
+        {"stepNumber": 3, "title": "Union-Find and Disjoint Sets", "duration": 1, "summary": "Implement disjoint set operations", "knowledgeAcquired": ["Union-Find implementation", "Path compression optimization", "Union by rank", "Weighted Union-Find", "Online connectivity queries"]}
+      ]
+    },
+    {
+      "courseId": "7-011",
+      "courseNumber": 11,
+      "title": "Approximation Algorithms",
+      "duration": 3,
+      "description": "Design algorithms for NP-hard problems",
+      "steps": [
+        {"stepNumber": 1, "title": "Greedy Approximation", "duration": 1, "summary": "Use greedy strategies for approximation", "knowledgeAcquired": ["Vertex cover approximation", "Set cover greedy algorithm", "Load balancing approximation", "Approximation ratio analysis", "Greedy algorithm design"]},
+        {"stepNumber": 2, "title": "Linear Programming Relaxation", "duration": 1, "summary": "Use LP relaxation for approximation", "knowledgeAcquired": ["LP relaxation technique", "Rounding algorithms", "Dual LP problems", "Primal-dual method", "Integrality gap analysis"]},
+        {"stepNumber": 3, "title": "PTAS and FPTAS", "duration": 1, "summary": "Design polynomial-time approximation schemes", "knowledgeAcquired": ["PTAS design principles", "FPTAS implementation", "Dynamic programming approximation", "Core technique", "Approximation scheme analysis"]}
+      ]
+    },
+    {
+      "courseId": "7-012",
+      "courseNumber": 12,
+      "title": "Randomized Algorithms",
+      "duration": 3,
+      "description": "Use randomization for efficient algorithm design",
+      "steps": [
+        {"stepNumber": 1, "title": "Monte Carlo Algorithms", "duration": 1, "summary": "Design Monte Carlo algorithms", "knowledgeAcquired": ["Randomized primality testing", "Monte Carlo integration", "Probabilistic data structures", "Random sampling techniques", "Error probability analysis"]},
+        {"stepNumber": 2, "title": "Las Vegas Algorithms", "duration": 1, "summary": "Implement Las Vegas algorithms", "knowledgeAcquired": ["Randomized quicksort", "Skip list implementation", "Randomized selection", "Expected time analysis", "Worst-case guarantees"]},
+        {"stepNumber": 3, "title": "Hashing and Load Balancing", "duration": 1, "summary": "Apply randomization to data structures", "knowledgeAcquired": ["Universal hash families", "Perfect hashing", "Consistent hashing", "Load balancing algorithms", "Randomized load distribution"]}
+      ]
+    },
+    {
+      "courseId": "7-013",
+      "courseNumber": 13,
+      "title": "Parallel and Concurrent Algorithms",
+      "duration": 3,
+      "description": "Design algorithms for parallel execution",
+      "steps": [
+        {"stepNumber": 1, "title": "Parallel Algorithm Models", "duration": 1, "summary": "Understand parallel computation models", "knowledgeAcquired": ["PRAM model", "Work-depth model", "Parallel complexity classes", "Speedup and efficiency", "Amdahl's law applications"]},
+        {"stepNumber": 2, "title": "Parallel Sorting and Searching", "duration": 1, "summary": "Implement parallel algorithms", "knowledgeAcquired": ["Parallel merge sort", "Bitonic sorting network", "Parallel binary search", "Parallel prefix computation", "Matrix multiplication"]},
+        {"stepNumber": 3, "title": "Lock-Free Data Structures", "duration": 1, "summary": "Build concurrent data structures", "knowledgeAcquired": ["Compare-and-swap operations", "ABA problem solutions", "Lock-free stacks and queues", "Memory ordering", "Hazard pointers"]}
+      ]
+    },
+    {
+      "courseId": "7-014",
+      "courseNumber": 14,
+      "title": "External Memory Algorithms",
+      "duration": 3,
+      "description": "Design algorithms for large datasets",
+      "steps": [
+        {"stepNumber": 1, "title": "External Sorting", "duration": 1, "summary": "Sort data larger than memory", "knowledgeAcquired": ["Multi-way merge sort", "Replacement selection", "B-tree sorting", "Polyphase merge", "I/O complexity analysis"]},
+        {"stepNumber": 2, "title": "External Searching", "duration": 1, "summary": "Search in external storage", "knowledgeAcquired": ["B-tree variants for external storage", "Exponential search trees", "Buffer tree technique", "Cache-oblivious algorithms", "External hashing"]},
+        {"stepNumber": 3, "title": "Streaming Algorithms", "duration": 1, "summary": "Process data streams", "knowledgeAcquired": ["Streaming model", "Space-efficient algorithms", "Reservoir sampling", "Count-distinct algorithms", "Heavy hitters detection"]}
+      ]
+    },
+    {
+      "courseId": "7-015",
+      "courseNumber": 15,
+      "title": "Algorithm Analysis and Complexity",
+      "duration": 3,
+      "description": "Analyze algorithm efficiency and complexity",
+      "steps": [
+        {"stepNumber": 1, "title": "Advanced Asymptotic Analysis", "duration": 1, "summary": "Master complexity analysis techniques", "knowledgeAcquired": ["Amortized analysis", "Potential method", "Aggregate method", "Accounting method", "Competitive analysis"]},
+        {"stepNumber": 2, "title": "Lower Bound Techniques", "duration": 1, "summary": "Prove algorithm lower bounds", "knowledgeAcquired": ["Adversary arguments", "Information-theoretic bounds", "Decision tree model", "Algebraic computation trees", "Communication complexity"]},
+        {"stepNumber": 3, "title": "Complexity Classes", "duration": 1, "summary": "Understand computational complexity", "knowledgeAcquired": ["P vs NP problem", "NP-completeness proofs", "Polynomial hierarchy", "PSPACE and EXPTIME", "Approximation complexity"]}
+      ]
+    },
+    {
+      "courseId": "7-016",
+      "courseNumber": 16,
+      "title": "Machine Learning Algorithms",
+      "duration": 3,
+      "description": "Implement fundamental machine learning algorithms",
+      "steps": [
+        {"stepNumber": 1, "title": "Supervised Learning Algorithms", "duration": 1, "summary": "Implement classification and regression", "knowledgeAcquired": ["K-nearest neighbors", "Decision tree construction", "Linear regression implementation", "Logistic regression", "Support vector machines basics"]},
+        {"stepNumber": 2, "title": "Unsupervised Learning", "duration": 1, "summary": "Implement clustering and dimensionality reduction", "knowledgeAcquired": ["K-means clustering", "Hierarchical clustering", "Principal component analysis", "DBSCAN algorithm", "Gaussian mixture models"]},
+        {"stepNumber": 3, "title": "Optimization for ML", "duration": 1, "summary": "Optimize machine learning algorithms", "knowledgeAcquired": ["Gradient descent variants", "Stochastic gradient descent", "Adam optimizer", "Regularization techniques", "Cross-validation"]}
+      ]
+    },
+    {
+      "courseId": "7-017",
+      "courseNumber": 17,
+      "title": "Algorithmic Game Theory",
+      "duration": 3,
+      "description": "Design algorithms for strategic environments",
+      "steps": [
+        {"stepNumber": 1, "title": "Mechanism Design", "duration": 1, "summary": "Design truthful mechanisms", "knowledgeAcquired": ["Auction algorithms", "VCG mechanism", "Incentive compatibility", "Revenue maximization", "Social welfare optimization"]},
+        {"stepNumber": 2, "title": "Equilibrium Computation", "duration": 1, "summary": "Compute game equilibria", "knowledgeAcquired": ["Nash equilibrium algorithms", "Correlated equilibrium", "Price of anarchy", "Selfish routing", "Congestion games"]},
+        {"stepNumber": 3, "title": "Online Algorithms", "duration": 1, "summary": "Design algorithms for online problems", "knowledgeAcquired": ["Competitive analysis", "Online paging algorithms", "Ski rental problem", "Online matching", "Secretary problem"]}
+      ]
+    },
+    {
+      "courseId": "7-018",
+      "courseNumber": 18,
+      "title": "Advanced Tree and Forest Algorithms",
+      "duration": 3,
+      "description": "Work with advanced tree structures and forest algorithms",
+      "steps": [
+        {"stepNumber": 1, "title": "Tree Decomposition", "duration": 1, "summary": "Decompose graphs into trees", "knowledgeAcquired": ["Tree decomposition algorithms", "Treewidth computation", "Dynamic programming on trees", "Clique tree construction", "Junction tree algorithms"]},
+        {"stepNumber": 2, "title": "Link-Cut Trees", "duration": 1, "summary": "Handle dynamic tree queries", "knowledgeAcquired": ["Link-cut tree operations", "Splay tree foundation", "Dynamic connectivity", "Path queries and updates", "Access operation implementation"]},
+        {"stepNumber": 3, "title": "Heavy-Light Decomposition", "duration": 1, "summary": "Decompose trees for efficient queries", "knowledgeAcquired": ["Heavy-light decomposition", "Centroid decomposition", "Tree path queries", "Lowest common ancestor", "Tree isomorphism"]}
+      ]
+    },
+    {
+      "courseId": "7-019",
+      "courseNumber": 19,
+      "title": "Quantum Algorithm Fundamentals",
+      "duration": 3,
+      "description": "Understand basic quantum algorithms and complexity",
+      "steps": [
+        {"stepNumber": 1, "title": "Quantum Computing Model", "duration": 1, "summary": "Understand quantum computation basics", "knowledgeAcquired": ["Quantum bits and superposition", "Quantum gates and circuits", "Measurement and collapse", "Quantum parallelism", "No-cloning theorem"]},
+        {"stepNumber": 2, "title": "Quantum Algorithms", "duration": 1, "summary": "Implement basic quantum algorithms", "knowledgeAcquired": ["Deutsch-Jozsa algorithm", "Grover's search algorithm", "Quantum Fourier transform", "Shor's factoring algorithm", "Quantum simulation"]},
+        {"stepNumber": 3, "title": "Quantum Complexity", "duration": 1, "summary": "Analyze quantum computational complexity", "knowledgeAcquired": ["BQP complexity class", "Quantum advantage", "Quantum supremacy", "Error correction basics", "Quantum vs classical complexity"]}
+      ]
+    },
+    {
+      "courseId": "7-020",
+      "courseNumber": 20,
+      "title": "Algorithms Capstone Project",
+      "duration": 3,
+      "description": "Design and implement a comprehensive algorithmic solution",
+      "steps": [
+        {"stepNumber": 1, "title": "Problem Analysis and Algorithm Selection", "duration": 1, "summary": "Analyze complex problems and choose algorithms", "knowledgeAcquired": ["Problem decomposition", "Algorithm selection criteria", "Complexity requirements analysis", "Trade-off evaluation", "Performance prediction"]},
+        {"stepNumber": 2, "title": "Implementation and Optimization", "duration": 1, "summary": "Implement and optimize the solution", "knowledgeAcquired": ["Efficient implementation techniques", "Performance profiling", "Memory optimization", "Parallel optimization", "Real-world constraints handling"]},
+        {"stepNumber": 3, "title": "Testing and Analysis", "duration": 1, "summary": "Test and analyze the complete solution", "knowledgeAcquired": ["Comprehensive testing strategies", "Performance benchmarking", "Scalability analysis", "Correctness verification", "Solution documentation"]}
+      ]
+    }
+  ]
+}

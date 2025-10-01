@@ -1,0 +1,331 @@
+{
+  "moduleId": "s4-m1",
+  "moduleName": "Distributed Systems (Foundations)",
+  "totalHours": 80,
+  "overview": "Master the fundamentals of distributed systems design and implementation. Learn to build software that works across multiple machines, handles failures gracefully, and scales to meet demand. Explore consensus algorithms, replication strategies, and the trade-offs inherent in distributed computing.",
+  "courses": [
+    {
+      "courseId": "1-001",
+      "courseNumber": 1,
+      "title": "Distributed Systems Fundamentals",
+      "duration": 3,
+      "description": "Understand core concepts and challenges of distributed systems",
+      "steps": [
+        {"stepNumber": 1, "title": "What Makes Systems Distributed", "duration": 1, "summary": "Define distributed systems and their characteristics", "knowledgeAcquired": ["Definition of distributed systems", "Network partitions and latency", "Independent failures and partial failures", "Concurrency and coordination challenges", "Scale and performance considerations"]},
+        {"stepNumber": 2, "title": "Distributed Systems Models", "duration": 1, "summary": "Explore fundamental distributed system models", "knowledgeAcquired": ["Synchronous vs asynchronous models", "Network reliability assumptions", "Node failure models (crash, Byzantine)", "Timing assumptions and clocks", "Shared memory vs message passing"]},
+        {"stepNumber": 3, "title": "Challenges and Trade-offs", "duration": 1, "summary": "Understand inherent distributed systems challenges", "knowledgeAcquired": ["Network unreliability and partitions", "Partial failures and error handling", "Concurrency and race conditions", "Performance vs consistency trade-offs", "Complexity vs reliability balance"]}
+      ]
+    },
+    {
+      "courseId": "1-002",
+      "courseNumber": 2,
+      "title": "CAP Theorem and Consistency Models",
+      "duration": 3,
+      "description": "Master consistency guarantees and the CAP theorem",
+      "steps": [
+        {"stepNumber": 1, "title": "CAP Theorem Deep Dive", "duration": 1, "summary": "Understand the fundamental CAP theorem", "knowledgeAcquired": ["Consistency, Availability, Partition tolerance", "Why you can't have all three", "CP vs AP system design choices", "Real-world CAP theorem examples", "Misconceptions about CAP theorem"]},
+        {"stepNumber": 2, "title": "Consistency Models Spectrum", "duration": 1, "summary": "Explore different consistency guarantees", "knowledgeAcquired": ["Strong consistency and linearizability", "Sequential and causal consistency", "Eventual consistency models", "Session consistency guarantees", "Weak consistency and conflict resolution"]},
+        {"stepNumber": 3, "title": "Practical Consistency Implementation", "duration": 1, "summary": "Implement consistency models in systems", "knowledgeAcquired": ["Read and write quorums", "Vector clocks and logical timestamps", "Conflict-free replicated data types (CRDTs)", "Multi-version concurrency control", "Consistency level configuration"]}
+      ]
+    },
+    {
+      "courseId": "1-003",
+      "courseNumber": 3,
+      "title": "Time and Ordering in Distributed Systems",
+      "duration": 3,
+      "description": "Handle time and event ordering across distributed nodes",
+      "steps": [
+        {"stepNumber": 1, "title": "Physical Clocks and Synchronization", "duration": 1, "summary": "Understand physical time in distributed systems", "knowledgeAcquired": ["Clock drift and skew problems", "Network Time Protocol (NTP)", "GPS and atomic clocks", "Clock synchronization algorithms", "Timestamp-based ordering limitations"]},
+        {"stepNumber": 2, "title": "Logical Clocks and Causality", "duration": 1, "summary": "Implement logical time for event ordering", "knowledgeAcquired": ["Lamport timestamps", "Happens-before relationship", "Vector clocks implementation", "Causal ordering of events", "Detecting concurrent events"]},
+        {"stepNumber": 3, "title": "Hybrid Logical Clocks", "duration": 1, "summary": "Combine physical and logical time", "knowledgeAcquired": ["Hybrid logical clock (HLC) design", "TrueTime and Spanner approach", "Bounded clock skew systems", "Causality preservation techniques", "Practical timestamp implementation"]}
+      ]
+    },
+    {
+      "courseId": "1-004",
+      "courseNumber": 4,
+      "title": "Leader Election and Consensus",
+      "duration": 3,
+      "description": "Implement algorithms for distributed agreement",
+      "steps": [
+        {"stepNumber": 1, "title": "Leader Election Algorithms", "duration": 1, "summary": "Elect leaders in distributed systems", "knowledgeAcquired": ["Bully algorithm implementation", "Ring algorithm for leader election", "Leader election in networks", "Failure detection and re-election", "Split-brain prevention techniques"]},
+        {"stepNumber": 2, "title": "Byzantine Consensus Fundamentals", "duration": 1, "summary": "Handle Byzantine failures in consensus", "knowledgeAcquired": ["Byzantine Generals Problem", "Byzantine fault tolerance (BFT)", "PBFT (Practical Byzantine Fault Tolerance)", "Byzantine failure models", "Threshold signatures and cryptography"]},
+        {"stepNumber": 3, "title": "Modern Consensus Protocols", "duration": 1, "summary": "Implement practical consensus algorithms", "knowledgeAcquired": ["Raft consensus algorithm", "Multi-Paxos implementation", "PBFT and HotStuff protocols", "Consensus in blockchain systems", "Performance vs fault tolerance trade-offs"]}
+      ]
+    },
+    {
+      "courseId": "1-005",
+      "courseNumber": 5,
+      "title": "Raft Consensus Algorithm",
+      "duration": 3,
+      "description": "Master the Raft consensus algorithm implementation",
+      "steps": [
+        {"stepNumber": 1, "title": "Raft Leader Election", "duration": 1, "summary": "Implement Raft leader election", "knowledgeAcquired": ["Raft state machine (follower, candidate, leader)", "Election timeout and randomization", "Vote counting and majority quorum", "Split vote handling", "Leader heartbeat mechanism"]},
+        {"stepNumber": 2, "title": "Raft Log Replication", "duration": 1, "summary": "Implement distributed log replication", "knowledgeAcquired": ["Log entry structure and indexing", "AppendEntries RPC implementation", "Log consistency checks", "Conflict resolution and log repair", "Commit index and application"]},
+        {"stepNumber": 3, "title": "Raft Safety and Optimization", "duration": 1, "summary": "Ensure Raft safety properties", "knowledgeAcquired": ["Leader completeness property", "Log matching property", "State machine safety", "Cluster membership changes", "Log compaction and snapshots"]}
+      ]
+    },
+    {
+      "courseId": "1-006",
+      "courseNumber": 6,
+      "title": "Distributed Data Storage",
+      "duration": 3,
+      "description": "Design distributed storage systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Partitioning Strategies", "duration": 1, "summary": "Partition data across multiple nodes", "knowledgeAcquired": ["Horizontal vs vertical partitioning", "Hash-based partitioning", "Range-based partitioning", "Directory-based partitioning", "Consistent hashing algorithms"]},
+        {"stepNumber": 2, "title": "Replication Strategies", "duration": 1, "summary": "Replicate data for availability", "knowledgeAcquired": ["Master-slave replication", "Master-master replication", "Chain replication", "Quorum-based replication", "Synchronous vs asynchronous replication"]},
+        {"stepNumber": 3, "title": "Distributed Hash Tables", "duration": 1, "summary": "Implement peer-to-peer storage", "knowledgeAcquired": ["Chord DHT implementation", "Consistent hashing with virtual nodes", "Finger table and routing", "Join and leave protocols", "Fault tolerance in DHTs"]}
+      ]
+    },
+    {
+      "courseId": "1-007",
+      "courseNumber": 7,
+      "title": "Replication and Consistency",
+      "duration": 3,
+      "description": "Implement data replication with consistency guarantees",
+      "steps": [
+        {"stepNumber": 1, "title": "Synchronous Replication", "duration": 1, "summary": "Implement strongly consistent replication", "knowledgeAcquired": ["Two-phase commit protocol", "Three-phase commit improvements", "Consensus-based replication", "Performance implications of sync replication", "Availability vs consistency trade-offs"]},
+        {"stepNumber": 2, "title": "Asynchronous Replication", "duration": 1, "summary": "Implement eventually consistent replication", "knowledgeAcquired": ["Primary-backup replication", "Multi-master replication", "Conflict detection and resolution", "Vector clocks for causality", "Read repair and anti-entropy"]},
+        {"stepNumber": 3, "title": "Quorum Systems", "duration": 1, "summary": "Implement quorum-based consistency", "knowledgeAcquired": ["Read and write quorums", "Sloppy quorums and hinted handoff", "Dynamo-style quorum systems", "Quorum intersection properties", "Tunable consistency levels"]}
+      ]
+    },
+    {
+      "courseId": "1-008",
+      "courseNumber": 8,
+      "title": "Distributed Transactions",
+      "duration": 3,
+      "description": "Implement transactions across distributed systems",
+      "steps": [
+        {"stepNumber": 1, "title": "ACID in Distributed Systems", "duration": 1, "summary": "Extend ACID properties to distributed transactions", "knowledgeAcquired": ["Distributed atomicity challenges", "Consistency across nodes", "Isolation in distributed context", "Durability with replication", "BASE vs ACID trade-offs"]},
+        {"stepNumber": 2, "title": "Two-Phase Commit Protocol", "duration": 1, "summary": "Implement atomic distributed transactions", "knowledgeAcquired": ["2PC coordinator and participant roles", "Prepare and commit phases", "Transaction log and recovery", "Blocking nature of 2PC", "Handling coordinator failures"]},
+        {"stepNumber": 3, "title": "Alternative Transaction Models", "duration": 1, "summary": "Explore alternatives to distributed transactions", "knowledgeAcquired": ["Saga pattern for long transactions", "Compensating transactions", "Event sourcing for transactions", "Microservices transaction patterns", "Eventually consistent transactions"]}
+      ]
+    },
+    {
+      "courseId": "1-009",
+      "courseNumber": 9,
+      "title": "Fault Tolerance and Recovery",
+      "duration": 3,
+      "description": "Build systems that handle failures gracefully",
+      "steps": [
+        {"stepNumber": 1, "title": "Failure Models and Detection", "duration": 1, "summary": "Classify and detect different failure types", "knowledgeAcquired": ["Crash vs Byzantine failures", "Network partition detection", "Failure detector properties", "Heartbeat and timeout mechanisms", "Suspicion vs confirmation of failures"]},
+        {"stepNumber": 2, "title": "Recovery Mechanisms", "duration": 1, "summary": "Implement recovery from failures", "knowledgeAcquired": ["Checkpointing and rollback", "Write-ahead logging", "State machine replication", "View change protocols", "Graceful degradation strategies"]},
+        {"stepNumber": 3, "title": "High Availability Patterns", "duration": 1, "summary": "Design for continuous availability", "knowledgeAcquired": ["Circuit breaker pattern", "Bulkhead pattern for isolation", "Retry with exponential backoff", "Health checking and monitoring", "Chaos engineering principles"]}
+      ]
+    },
+    {
+      "courseId": "1-010",
+      "courseNumber": 10,
+      "title": "Load Balancing and Service Discovery",
+      "duration": 3,
+      "description": "Distribute load and discover services dynamically",
+      "steps": [
+        {"stepNumber": 1, "title": "Load Balancing Algorithms", "duration": 1, "summary": "Implement various load balancing strategies", "knowledgeAcquired": ["Round-robin and weighted round-robin", "Least connections algorithm", "Consistent hashing for load balancing", "Health-aware load balancing", "Geographic load distribution"]},
+        {"stepNumber": 2, "title": "Service Discovery Mechanisms", "duration": 1, "summary": "Implement dynamic service discovery", "knowledgeAcquired": ["DNS-based service discovery", "Registry-based discovery (Consul, etcd)", "Client-side vs server-side discovery", "Service mesh and proxy-based discovery", "Health checks and service registration"]},
+        {"stepNumber": 3, "title": "Dynamic Scaling and Adaptation", "duration": 1, "summary": "Scale services based on demand", "knowledgeAcquired": ["Auto-scaling strategies", "Metric-based scaling decisions", "Predictive scaling algorithms", "Blue-green and canary deployments", "Traffic splitting and routing"]}
+      ]
+    },
+    {
+      "courseId": "1-011",
+      "courseNumber": 11,
+      "title": "Distributed Coordination",
+      "duration": 3,
+      "description": "Coordinate activities across distributed nodes",
+      "steps": [
+        {"stepNumber": 1, "title": "Distributed Locking", "duration": 1, "summary": "Implement distributed mutual exclusion", "knowledgeAcquired": ["Lamport's distributed mutual exclusion", "Ricart-Agrawala algorithm", "Token-based mutual exclusion", "Lease-based locking", "Deadlock detection and prevention"]},
+        {"stepNumber": 2, "title": "Coordination Services", "duration": 1, "summary": "Use coordination services for distributed systems", "knowledgeAcquired": ["Apache ZooKeeper architecture", "etcd and Consul usage", "Distributed configuration management", "Group membership services", "Barrier and queue implementations"]},
+        {"stepNumber": 3, "title": "Event Ordering and Synchronization", "duration": 1, "summary": "Coordinate events across distributed systems", "knowledgeAcquired": ["Global event ordering", "Distributed barriers", "Rendezvous and synchronization points", "Phase-based coordination", "Workflow orchestration patterns"]}
+      ]
+    },
+    {
+      "courseId": "1-012",
+      "courseNumber": 12,
+      "title": "Message Passing and Communication",
+      "duration": 3,
+      "description": "Implement reliable communication between distributed nodes",
+      "steps": [
+        {"stepNumber": 1, "title": "Reliable Message Delivery", "duration": 1, "summary": "Ensure message delivery in unreliable networks", "knowledgeAcquired": ["At-most-once delivery semantics", "At-least-once delivery semantics", "Exactly-once delivery semantics", "Message acknowledgments and retries", "Duplicate detection and idempotency"]},
+        {"stepNumber": 2, "title": "Ordered Message Delivery", "duration": 1, "summary": "Maintain message ordering across nodes", "knowledgeAcquired": ["FIFO ordering guarantees", "Causal ordering implementation", "Total ordering with consensus", "Virtual synchrony model", "Message sequencing techniques"]},
+        {"stepNumber": 3, "title": "Group Communication", "duration": 1, "summary": "Implement multicast and broadcast protocols", "knowledgeAcquired": ["Reliable multicast protocols", "Atomic broadcast implementation", "Gossip protocols for dissemination", "Epidemic algorithms", "Membership and view changes"]}
+      ]
+    },
+    {
+      "courseId": "1-013",
+      "courseNumber": 13,
+      "title": "Distributed Algorithms",
+      "duration": 3,
+      "description": "Implement fundamental distributed algorithms",
+      "steps": [
+        {"stepNumber": 1, "title": "Spanning Tree Algorithms", "duration": 1, "summary": "Build spanning trees in distributed networks", "knowledgeAcquired": ["Distributed breadth-first search", "GHS (Gallager-Humblet-Spira) algorithm", "Minimum spanning tree construction", "Tree-based routing algorithms", "Parent-child relationships in trees"]},
+        {"stepNumber": 2, "title": "Graph Algorithms in Distributed Settings", "duration": 1, "summary": "Solve graph problems distributedly", "knowledgeAcquired": ["Distributed shortest path algorithms", "All-pairs shortest paths", "Graph coloring algorithms", "Maximal independent set", "Dominating set algorithms"]},
+        {"stepNumber": 3, "title": "Resource Allocation Algorithms", "duration": 1, "summary": "Allocate resources fairly across nodes", "knowledgeAcquired": ["Distributed resource allocation", "Fair share scheduling", "Auction-based allocation", "Load balancing algorithms", "Deadlock avoidance in resource allocation"]}
+      ]
+    },
+    {
+      "courseId": "1-014",
+      "courseNumber": 14,
+      "title": "Distributed Monitoring and Observability",
+      "duration": 3,
+      "description": "Monitor and observe distributed system behavior",
+      "steps": [
+        {"stepNumber": 1, "title": "Distributed Tracing", "duration": 1, "summary": "Trace requests across distributed services", "knowledgeAcquired": ["Trace and span concepts", "Correlation ID propagation", "Sampling strategies for traces", "Distributed tracing implementation", "Performance impact of tracing"]},
+        {"stepNumber": 2, "title": "Metrics and Monitoring", "duration": 1, "summary": "Collect and aggregate metrics from distributed nodes", "knowledgeAcquired": ["Pull vs push metrics collection", "Time series data aggregation", "Distributed monitoring architecture", "Alerting in distributed systems", "Monitoring consensus and coordination"]},
+        {"stepNumber": 3, "title": "Log Aggregation and Analysis", "duration": 1, "summary": "Aggregate and analyze logs from multiple nodes", "knowledgeAcquired": ["Centralized log aggregation", "Log shipping and buffering", "Structured logging for distributed systems", "Log correlation across services", "Real-time log analysis"]}
+      ]
+    },
+    {
+      "courseId": "1-015",
+      "courseNumber": 15,
+      "title": "Distributed Security",
+      "duration": 3,
+      "description": "Secure distributed systems and communications",
+      "steps": [
+        {"stepNumber": 1, "title": "Authentication in Distributed Systems", "duration": 1, "summary": "Authenticate entities across distributed nodes", "knowledgeAcquired": ["Distributed authentication protocols", "Kerberos authentication system", "Token-based authentication", "Certificate-based authentication", "Identity federation and SSO"]},
+        {"stepNumber": 2, "title": "Secure Communication", "duration": 1, "summary": "Secure communication between distributed nodes", "knowledgeAcquired": ["TLS/SSL for distributed systems", "Message-level encryption", "Key exchange protocols", "Certificate management", "Perfect forward secrecy"]},
+        {"stepNumber": 3, "title": "Authorization and Access Control", "duration": 1, "summary": "Control access in distributed environments", "knowledgeAcquired": ["Distributed authorization models", "Role-based access control (RBAC)", "Attribute-based access control (ABAC)", "Capability-based security", "Access control in microservices"]}
+      ]
+    },
+    {
+      "courseId": "1-016",
+      "courseNumber": 16,
+      "title": "Performance and Scalability",
+      "duration": 3,
+      "description": "Optimize performance and scale distributed systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Performance Modeling", "duration": 1, "summary": "Model and predict distributed system performance", "knowledgeAcquired": ["Latency and throughput modeling", "Queueing theory for distributed systems", "Performance bottleneck identification", "Capacity planning techniques", "Performance testing strategies"]},
+        {"stepNumber": 2, "title": "Caching in Distributed Systems", "duration": 1, "summary": "Implement distributed caching strategies", "knowledgeAcquired": ["Distributed cache coherence", "Cache consistency protocols", "Cache partitioning strategies", "Cache replacement policies", "Distributed cache architectures"]},
+        {"stepNumber": 3, "title": "Horizontal Scaling Patterns", "duration": 1, "summary": "Scale systems horizontally", "knowledgeAcquired": ["Stateless service design", "Data partitioning for scale", "Sharding strategies", "Read replicas and scaling", "Auto-scaling implementations"]}
+      ]
+    },
+    {
+      "courseId": "1-017",
+      "courseNumber": 17,
+      "title": "Distributed Databases",
+      "duration": 3,
+      "description": "Understand distributed database systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Distributed Database Architecture", "duration": 1, "summary": "Design distributed database systems", "knowledgeAcquired": ["Shared-nothing vs shared-disk architectures", "Horizontal vs vertical partitioning", "Distributed query processing", "Join algorithms in distributed databases", "Transaction management across nodes"]},
+        {"stepNumber": 2, "title": "NoSQL and NewSQL Systems", "duration": 1, "summary": "Explore modern distributed database systems", "knowledgeAcquired": ["CAP theorem in database design", "Eventually consistent databases", "Document and graph databases", "NewSQL database architectures", "Multi-model database systems"]},
+        {"stepNumber": 3, "title": "Distributed Query Optimization", "duration": 1, "summary": "Optimize queries in distributed databases", "knowledgeAcquired": ["Distributed query planning", "Cost-based optimization", "Semi-join and join location", "Data movement minimization", "Parallel query execution"]}
+      ]
+    },
+    {
+      "courseId": "1-018",
+      "courseNumber": 18,
+      "title": "Consensus in Practice",
+      "duration": 3,
+      "description": "Implement practical consensus systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Multi-Paxos Implementation", "duration": 1, "summary": "Implement Multi-Paxos consensus protocol", "knowledgeAcquired": ["Basic Paxos vs Multi-Paxos", "Proposer, acceptor, and learner roles", "Proposal numbers and ordering", "Paxos optimization techniques", "Handling Paxos edge cases"]},
+        {"stepNumber": 2, "title": "Practical Consensus Optimizations", "duration": 1, "summary": "Optimize consensus for real-world usage", "knowledgeAcquired": ["Fast Paxos optimizations", "Mencius for high-throughput consensus", "EPaxos (Egalitarian Paxos)", "Batching and pipelining", "Consensus performance tuning"]},
+        {"stepNumber": 3, "title": "Consensus System Design", "duration": 1, "summary": "Design complete consensus-based systems", "knowledgeAcquired": ["Replicated state machine design", "Consensus-based configuration management", "Consensus for service coordination", "Handling dynamic membership", "Production consensus deployment"]}
+      ]
+    },
+    {
+      "courseId": "1-019",
+      "courseNumber": 19,
+      "title": "Distributed File Systems",
+      "duration": 3,
+      "description": "Build and understand distributed file systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Distributed File System Design", "duration": 1, "summary": "Design distributed file systems", "knowledgeAcquired": ["File system interface design", "Metadata management", "Block vs object storage", "Directory structure distribution", "File system consistency models"]},
+        {"stepNumber": 2, "title": "Replication and Consistency", "duration": 1, "summary": "Implement file replication and consistency", "knowledgeAcquired": ["File replication strategies", "Consistency semantics for files", "Conflict resolution in file systems", "Version control and snapshots", "Cache coherence for files"]},
+        {"stepNumber": 3, "title": "Performance and Fault Tolerance", "duration": 1, "summary": "Optimize file system performance and reliability", "knowledgeAcquired": ["Caching and prefetching", "Striping and RAID in distributed systems", "Failure detection and recovery", "Load balancing for file access", "Performance optimization techniques"]}
+      ]
+    },
+    {
+      "courseId": "1-020",
+      "courseNumber": 20,
+      "title": "Stream Processing and Real-time Systems",
+      "duration": 3,
+      "description": "Process streams of data in distributed systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Stream Processing Models", "duration": 1, "summary": "Understand stream processing fundamentals", "knowledgeAcquired": ["Batch vs stream processing", "Event time vs processing time", "Windowing strategies", "Watermarks and late data", "Exactly-once processing guarantees"]},
+        {"stepNumber": 2, "title": "Distributed Stream Processing", "duration": 1, "summary": "Implement distributed stream processing", "knowledgeAcquired": ["Stream partitioning strategies", "State management in stream processing", "Checkpointing and recovery", "Backpressure handling", "Stream processing topologies"]},
+        {"stepNumber": 3, "title": "Real-time Distributed Systems", "duration": 1, "summary": "Build real-time distributed applications", "knowledgeAcquired": ["Real-time constraints in distributed systems", "Low-latency communication patterns", "Event-driven architectures", "Complex event processing", "Real-time analytics systems"]}
+      ]
+    },
+    {
+      "courseId": "1-021",
+      "courseNumber": 21,
+      "title": "Blockchain and Distributed Ledgers",
+      "duration": 3,
+      "description": "Understand blockchain as a distributed system",
+      "steps": [
+        {"stepNumber": 1, "title": "Blockchain Fundamentals", "duration": 1, "summary": "Understand blockchain as a distributed data structure", "knowledgeAcquired": ["Hash chains and merkle trees", "Proof of work consensus", "Mining and block creation", "Fork resolution mechanisms", "Cryptocurrency basics"]},
+        {"stepNumber": 2, "title": "Alternative Consensus Mechanisms", "duration": 1, "summary": "Explore blockchain consensus alternatives", "knowledgeAcquired": ["Proof of stake consensus", "Delegated proof of stake", "Practical Byzantine fault tolerance in blockchains", "Consensus finality guarantees", "Energy efficiency considerations"]},
+        {"stepNumber": 3, "title": "Distributed Ledger Applications", "duration": 1, "summary": "Apply distributed ledger concepts", "knowledgeAcquired": ["Smart contracts and execution", "Permissioned vs permissionless networks", "Distributed ledger use cases", "Scalability challenges and solutions", "Integration with traditional systems"]}
+      ]
+    },
+    {
+      "courseId": "1-022",
+      "courseNumber": 22,
+      "title": "Microservices Architecture",
+      "duration": 3,
+      "description": "Design and implement microservices-based systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Microservices Design Principles", "duration": 1, "summary": "Design effective microservices architectures", "knowledgeAcquired": ["Service decomposition strategies", "Domain-driven design for services", "Service boundaries and ownership", "Data consistency across services", "Inter-service communication patterns"]},
+        {"stepNumber": 2, "title": "Service Communication", "duration": 1, "summary": "Implement communication between microservices", "knowledgeAcquired": ["Synchronous vs asynchronous communication", "Service mesh architectures", "API gateways and routing", "Event-driven communication", "Distributed tracing in microservices"]},
+        {"stepNumber": 3, "title": "Microservices Operational Concerns", "duration": 1, "summary": "Operate microservices in production", "knowledgeAcquired": ["Service deployment strategies", "Configuration management", "Health checking and monitoring", "Failure isolation and circuit breakers", "Testing strategies for microservices"]}
+      ]
+    },
+    {
+      "courseId": "1-023",
+      "courseNumber": 23,
+      "title": "Distributed System Testing",
+      "duration": 3,
+      "description": "Test distributed systems effectively",
+      "steps": [
+        {"stepNumber": 1, "title": "Distributed System Testing Challenges", "duration": 1, "summary": "Understand unique testing challenges", "knowledgeAcquired": ["Non-determinism in distributed systems", "Partial failures and testing", "Network partition simulation", "Time-based testing challenges", "State space explosion problems"]},
+        {"stepNumber": 2, "title": "Testing Strategies and Tools", "duration": 1, "summary": "Apply testing strategies for distributed systems", "knowledgeAcquired": ["Property-based testing", "Model checking for distributed systems", "Chaos engineering principles", "Fault injection techniques", "Load testing for distributed systems"]},
+        {"stepNumber": 3, "title": "Verification and Validation", "duration": 1, "summary": "Verify distributed system correctness", "knowledgeAcquired": ["Formal verification techniques", "TLA+ for system specification", "Simulation-based testing", "Invariant checking", "Liveness and safety property verification"]}
+      ]
+    },
+    {
+      "courseId": "1-024",
+      "courseNumber": 24,
+      "title": "Distributed System Deployment",
+      "duration": 3,
+      "description": "Deploy and operate distributed systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Container Orchestration", "duration": 1, "summary": "Orchestrate containers in distributed deployments", "knowledgeAcquired": ["Kubernetes for distributed systems", "Service discovery and load balancing", "Rolling updates and deployments", "Configuration and secret management", "Resource management and scheduling"]},
+        {"stepNumber": 2, "title": "Infrastructure as Code", "duration": 1, "summary": "Manage infrastructure programmatically", "knowledgeAcquired": ["Infrastructure automation tools", "Cloud resource provisioning", "Network configuration automation", "Infrastructure versioning", "Disaster recovery automation"]},
+        {"stepNumber": 3, "title": "Production Operations", "duration": 1, "summary": "Operate distributed systems in production", "knowledgeAcquired": ["Monitoring and alerting", "Incident response procedures", "Capacity planning and scaling", "Performance tuning", "Security operations"]}
+      ]
+    },
+    {
+      "courseId": "1-025",
+      "courseNumber": 25,
+      "title": "Case Studies in Distributed Systems",
+      "duration": 3,
+      "description": "Analyze real-world distributed system implementations",
+      "steps": [
+        {"stepNumber": 1, "title": "Large-Scale Storage Systems", "duration": 1, "summary": "Study distributed storage system designs", "knowledgeAcquired": ["Google File System (GFS) design", "Amazon S3 architecture", "HDFS implementation details", "Cassandra consistency model", "Trade-offs in storage system design"]},
+        {"stepNumber": 2, "title": "Distributed Computing Platforms", "duration": 1, "summary": "Analyze distributed computing frameworks", "knowledgeAcquired": ["MapReduce programming model", "Apache Spark architecture", "Stream processing systems (Kafka, Storm)", "Distributed machine learning systems", "Container orchestration platforms"]},
+        {"stepNumber": 3, "title": "Internet-Scale Services", "duration": 1, "summary": "Study internet-scale service architectures", "knowledgeAcquired": ["Content delivery networks (CDNs)", "Social media platform architectures", "E-commerce system design", "Video streaming architectures", "Search engine distributed design"]}
+      ]
+    },
+    {
+      "courseId": "1-026",
+      "courseNumber": 26,
+      "title": "Future of Distributed Systems",
+      "duration": 3,
+      "description": "Explore emerging trends and future directions",
+      "steps": [
+        {"stepNumber": 1, "title": "Edge Computing and IoT", "duration": 1, "summary": "Understand edge computing distribution patterns", "knowledgeAcquired": ["Edge computing architectures", "Fog computing models", "IoT device coordination", "Latency optimization at the edge", "Edge-cloud hybrid systems"]},
+        {"stepNumber": 2, "title": "Serverless and Function-as-a-Service", "duration": 1, "summary": "Explore serverless distributed computing", "knowledgeAcquired": ["Serverless architecture patterns", "Function coordination and orchestration", "State management in serverless", "Cold start optimization", "Serverless distributed applications"]},
+        {"stepNumber": 3, "title": "Quantum and Emerging Technologies", "duration": 1, "summary": "Consider future technological impacts", "knowledgeAcquired": ["Quantum computing implications", "Neuromorphic computing architectures", "DNA storage systems", "Optical computing networks", "Next-generation distributed paradigms"]}
+      ]
+    },
+    {
+      "courseId": "1-027",
+      "courseNumber": 27,
+      "title": "Distributed Key-Value Store Capstone Project",
+      "duration": 2,
+      "description": "Implement a complete distributed key-value store with consensus",
+      "steps": [
+        {"stepNumber": 1, "title": "System Design and Implementation Planning", "duration": 1, "summary": "Design distributed key-value store architecture", "knowledgeAcquired": ["System requirements analysis", "Architecture design decisions", "Consensus algorithm selection", "Replication strategy design", "API interface specification"]},
+        {"stepNumber": 2, "title": "Implementation and Testing", "duration": 1, "summary": "Build and test the distributed system", "knowledgeAcquired": ["Multi-node implementation", "Leader election implementation", "Replication and consistency", "Fault tolerance testing", "Performance evaluation and optimization"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "nodeId": "s2-m7",
+  "courseName": "Application Security Basics",
+  "totalDuration": 3,
+  "overview": "Think like a hacker to protect your applications. Learn to identify, exploit, and defend against the most common web application vulnerabilities.",
+  "learningObjectives": [
+    "Identify and exploit common web application vulnerabilities",
+    "Implement security measures to protect against attacks",
+    "Perform basic security testing and code audits",
+    "Apply secure coding practices in web development"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Common Web Vulnerabilities (OWASP Top 10)",
+      "duration": 1,
+      "summary": "Learn the most critical web application security risks and how they can be exploited by attackers.",
+      "knowledgeAcquired": [
+        "SQL Injection: identification and exploitation techniques",
+        "Cross-Site Scripting (XSS): reflected, stored, and DOM-based",
+        "Cross-Site Request Forgery (CSRF) and session management",
+        "Insecure direct object references and access controls",
+        "Security misconfiguration and default credentials",
+        "OWASP Top 10 overview and threat modeling"
+      ],
+      "practicalExercises": [
+        "Demonstrate SQL injection on vulnerable applications",
+        "Create XSS payloads and test different attack vectors",
+        "Exploit CSRF vulnerabilities in web forms"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Secure Coding & Defense Techniques",
+      "duration": 1,
+      "summary": "Learn defensive programming techniques and how to implement security controls in your applications.",
+      "knowledgeAcquired": [
+        "Input validation and sanitization techniques",
+        "Parameterized queries and prepared statements",
+        "Output encoding and context-aware escaping",
+        "Authentication and session management best practices",
+        "Password hashing with salt (bcrypt, scrypt, Argon2)",
+        "Security headers and HTTPS implementation"
+      ],
+      "practicalExercises": [
+        "Implement secure input validation for all user inputs",
+        "Replace vulnerable queries with prepared statements",
+        "Add security headers to prevent common attacks"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Security Testing & Vulnerability Assessment",
+      "duration": 1,
+      "summary": "Learn to systematically test applications for security vulnerabilities and perform code reviews.",
+      "knowledgeAcquired": [
+        "Manual penetration testing techniques",
+        "Automated vulnerability scanning tools",
+        "Code review for security issues",
+        "Security testing methodology and documentation",
+        "Burp Suite and OWASP ZAP for web testing",
+        "Risk assessment and vulnerability reporting"
+      ],
+      "practicalExercises": [
+        "Perform comprehensive security audit of blog application",
+        "Use automated tools to scan for vulnerabilities",
+        "Create detailed vulnerability report with remediation steps"
+      ]
+    }
+  ],
+  "prerequisites": ["Backend Programming", "Database Fundamentals (SQL)", "HTML/CSS/JavaScript"],
+  "assessmentMethod": "Security audit of blog app: test for SQL injection, XSS, and weak passwords with remediation report",
+  "resources": [
+    "OWASP Web Security Testing Guide",
+    "The Web Application Hacker's Handbook",
+    "Burp Suite and OWASP ZAP documentation"
+  ]
+}

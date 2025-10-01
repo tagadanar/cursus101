@@ -1,0 +1,331 @@
+{
+  "moduleId": "s3-m3",
+  "moduleName": "Containers & DevOps Foundations",
+  "totalHours": 80,
+  "overview": "Master containerization with Docker and DevOps practices for modern software delivery. Learn container orchestration, CI/CD pipelines, infrastructure as code, and automation. Build skills to deploy and manage scalable applications in production environments.",
+  "courses": [
+    {
+      "courseId": "3-001",
+      "courseNumber": 1,
+      "title": "Docker Fundamentals and Container Concepts",
+      "duration": 3,
+      "description": "Master Docker basics and containerization principles",
+      "steps": [
+        {"stepNumber": 1, "title": "Container Technology Overview", "duration": 1, "summary": "Understand containerization fundamentals", "knowledgeAcquired": ["Container vs virtual machine differences", "Linux namespace and cgroups", "Container runtime architecture", "Benefits of containerization", "Use cases for containers"]},
+        {"stepNumber": 2, "title": "Docker Architecture", "duration": 1, "summary": "Learn Docker system components", "knowledgeAcquired": ["Docker daemon and client", "Docker registry concepts", "Image and container relationship", "Docker networking basics", "Volume management introduction"]},
+        {"stepNumber": 3, "title": "First Docker Commands", "duration": 1, "summary": "Execute basic Docker operations", "knowledgeAcquired": ["Running first container", "Image pulling and listing", "Container lifecycle management", "Basic container inspection", "Log viewing and debugging"]}
+      ]
+    },
+    {
+      "courseId": "3-002",
+      "courseNumber": 2,
+      "title": "Dockerfile and Image Creation",
+      "duration": 3,
+      "description": "Build efficient and secure Docker images",
+      "steps": [
+        {"stepNumber": 1, "title": "Dockerfile Syntax and Instructions", "duration": 1, "summary": "Write effective Dockerfiles", "knowledgeAcquired": ["FROM, RUN, COPY instruction usage", "ENV and ARG for environment variables", "EXPOSE and WORKDIR setup", "CMD vs ENTRYPOINT differences", "Dockerfile best practices"]},
+        {"stepNumber": 2, "title": "Multi-stage Builds", "duration": 1, "summary": "Optimize image size and security", "knowledgeAcquired": ["Multi-stage build patterns", "Build-time vs runtime dependencies", "Image size optimization", "Security layer reduction", "Build artifact management"]},
+        {"stepNumber": 3, "title": "Image Management", "duration": 1, "summary": "Manage Docker images effectively", "knowledgeAcquired": ["Image tagging strategies", "Image layer caching", "Registry pushing and pulling", "Image vulnerability scanning", "Cleanup and pruning"]}
+      ]
+    },
+    {
+      "courseId": "3-003",
+      "courseNumber": 3,
+      "title": "Docker Networking and Storage",
+      "duration": 3,
+      "description": "Configure container networking and persistent storage",
+      "steps": [
+        {"stepNumber": 1, "title": "Docker Networking", "duration": 1, "summary": "Configure container communication", "knowledgeAcquired": ["Bridge network configuration", "Host and none network modes", "Custom network creation", "Container-to-container communication", "Port mapping and exposure"]},
+        {"stepNumber": 2, "title": "Volume Management", "duration": 1, "summary": "Handle persistent data in containers", "knowledgeAcquired": ["Volume vs bind mount differences", "Named volume creation", "Data backup and restoration", "Volume driver options", "Tmpfs mounts for temporary data"]},
+        {"stepNumber": 3, "title": "Security Considerations", "duration": 1, "summary": "Secure container deployments", "knowledgeAcquired": ["User and privilege management", "Secrets handling", "Network security policies", "Resource limits and constraints", "Image vulnerability assessment"]}
+      ]
+    },
+    {
+      "courseId": "3-004",
+      "courseNumber": 4,
+      "title": "Docker Compose for Multi-Container Applications",
+      "duration": 3,
+      "description": "Orchestrate multi-container applications locally",
+      "steps": [
+        {"stepNumber": 1, "title": "Docker Compose Basics", "duration": 1, "summary": "Define multi-container applications", "knowledgeAcquired": ["Compose file structure and syntax", "Service definition and configuration", "Dependency management between services", "Environment variable handling", "Volume and network sharing"]},
+        {"stepNumber": 2, "title": "Advanced Compose Features", "duration": 1, "summary": "Use sophisticated compose patterns", "knowledgeAcquired": ["Override files for environments", "Scaling services", "Health checks configuration", "Init containers and dependencies", "Secrets and config management"]},
+        {"stepNumber": 3, "title": "Development Workflows", "duration": 1, "summary": "Optimize development with Compose", "knowledgeAcquired": ["Hot reloading and development", "Testing with Compose", "Database initialization", "Log aggregation", "Debugging multi-container apps"]}
+      ]
+    },
+    {
+      "courseId": "3-005",
+      "courseNumber": 5,
+      "title": "Container Registry and Distribution",
+      "duration": 3,
+      "description": "Manage and distribute container images",
+      "steps": [
+        {"stepNumber": 1, "title": "Registry Concepts", "duration": 1, "summary": "Understand image distribution", "knowledgeAcquired": ["Public vs private registries", "Registry authentication", "Image naming conventions", "Manifest and layer structure", "Registry API usage"]},
+        {"stepNumber": 2, "title": "Private Registry Setup", "duration": 1, "summary": "Deploy private registries", "knowledgeAcquired": ["Docker Registry deployment", "Authentication and authorization", "Storage backend configuration", "SSL certificate setup", "Registry maintenance"]},
+        {"stepNumber": 3, "title": "Image Security and Scanning", "duration": 1, "summary": "Secure image distribution", "knowledgeAcquired": ["Vulnerability scanning tools", "Image signing and verification", "Security policy enforcement", "Compliance scanning", "Automated security updates"]}
+      ]
+    },
+    {
+      "courseId": "3-006",
+      "courseNumber": 6,
+      "title": "DevOps Culture and Principles",
+      "duration": 3,
+      "description": "Understand DevOps philosophy and cultural transformation",
+      "steps": [
+        {"stepNumber": 1, "title": "DevOps Philosophy", "duration": 1, "summary": "Grasp DevOps core principles", "knowledgeAcquired": ["Development and operations collaboration", "Continuous integration principles", "Continuous delivery benefits", "Automation importance", "Feedback loop optimization"]},
+        {"stepNumber": 2, "title": "Cultural Transformation", "duration": 1, "summary": "Foster DevOps culture", "knowledgeAcquired": ["Breaking down silos", "Shared responsibility model", "Blameless post-mortems", "Learning from failures", "Cross-functional team building"]},
+        {"stepNumber": 3, "title": "Measuring Success", "duration": 1, "summary": "Define and track DevOps metrics", "knowledgeAcquired": ["Lead time measurement", "Deployment frequency tracking", "Mean time to recovery", "Change failure rate", "Customer satisfaction metrics"]}
+      ]
+    },
+    {
+      "courseId": "3-007",
+      "courseNumber": 7,
+      "title": "Version Control and Git Workflows",
+      "duration": 3,
+      "description": "Master advanced Git workflows for team collaboration",
+      "steps": [
+        {"stepNumber": 1, "title": "Git Branching Strategies", "duration": 1, "summary": "Implement effective branching models", "knowledgeAcquired": ["Git Flow methodology", "GitHub Flow simplicity", "Feature branch workflows", "Release branch management", "Hotfix procedures"]},
+        {"stepNumber": 2, "title": "Collaborative Git Practices", "duration": 1, "summary": "Work effectively in teams", "knowledgeAcquired": ["Pull request workflows", "Code review best practices", "Merge vs rebase strategies", "Conflict resolution", "Commit message conventions"]},
+        {"stepNumber": 3, "title": "Git Automation", "duration": 1, "summary": "Automate Git workflows", "knowledgeAcquired": ["Git hooks implementation", "Automated testing triggers", "Branch protection rules", "Automated merging", "Semantic versioning"]}
+      ]
+    },
+    {
+      "courseId": "3-008",
+      "courseNumber": 8,
+      "title": "Continuous Integration (CI) Fundamentals",
+      "duration": 3,
+      "description": "Implement automated testing and integration pipelines",
+      "steps": [
+        {"stepNumber": 1, "title": "CI Pipeline Design", "duration": 1, "summary": "Design effective CI workflows", "knowledgeAcquired": ["Pipeline stages and gates", "Build automation", "Test automation integration", "Artifact generation", "Pipeline optimization"]},
+        {"stepNumber": 2, "title": "Automated Testing in CI", "duration": 1, "summary": "Integrate comprehensive testing", "knowledgeAcquired": ["Unit test automation", "Integration test execution", "Test parallelization", "Test result reporting", "Test failure handling"]},
+        {"stepNumber": 3, "title": "CI Tools and Platforms", "duration": 1, "summary": "Use CI/CD platforms effectively", "knowledgeAcquired": ["Jenkins pipeline creation", "GitHub Actions workflows", "GitLab CI configuration", "Tool comparison and selection", "Migration strategies"]}
+      ]
+    },
+    {
+      "courseId": "3-009",
+      "courseNumber": 9,
+      "title": "Continuous Deployment (CD) Strategies",
+      "duration": 3,
+      "description": "Automate deployment and release processes",
+      "steps": [
+        {"stepNumber": 1, "title": "Deployment Strategies", "duration": 1, "summary": "Implement safe deployment patterns", "knowledgeAcquired": ["Blue-green deployments", "Canary release process", "Rolling deployments", "Feature flags usage", "Rollback mechanisms"]},
+        {"stepNumber": 2, "title": "Environment Management", "duration": 1, "summary": "Manage multiple environments", "knowledgeAcquired": ["Environment promotion", "Configuration management", "Environment parity", "Staging vs production", "Test environment automation"]},
+        {"stepNumber": 3, "title": "Release Automation", "duration": 1, "summary": "Automate release workflows", "knowledgeAcquired": ["Automated deployment scripts", "Release approval processes", "Deployment monitoring", "Post-deployment validation", "Automated rollback triggers"]}
+      ]
+    },
+    {
+      "courseId": "3-010",
+      "courseNumber": 10,
+      "title": "Infrastructure as Code (IaC) Concepts",
+      "duration": 3,
+      "description": "Manage infrastructure through code and automation",
+      "steps": [
+        {"stepNumber": 1, "title": "IaC Principles", "duration": 1, "summary": "Understand infrastructure automation", "knowledgeAcquired": ["Declarative vs imperative approaches", "Infrastructure versioning", "Reproducible environments", "State management", "Drift detection"]},
+        {"stepNumber": 2, "title": "Infrastructure Provisioning", "duration": 1, "summary": "Provision resources programmatically", "knowledgeAcquired": ["Resource templates", "Dependency management", "Parameter handling", "Output management", "Resource lifecycle"]},
+        {"stepNumber": 3, "title": "IaC Best Practices", "duration": 1, "summary": "Implement IaC effectively", "knowledgeAcquired": ["Modular infrastructure design", "Testing infrastructure code", "Security in IaC", "Cost optimization", "Documentation standards"]}
+      ]
+    },
+    {
+      "courseId": "3-011",
+      "courseNumber": 11,
+      "title": "Configuration Management",
+      "duration": 3,
+      "description": "Manage system configuration at scale",
+      "steps": [
+        {"stepNumber": 1, "title": "Configuration Management Concepts", "duration": 1, "summary": "Understand configuration automation", "knowledgeAcquired": ["Configuration drift prevention", "Idempotent operations", "Configuration templates", "Variable management", "Environment-specific config"]},
+        {"stepNumber": 2, "title": "Ansible Fundamentals", "duration": 1, "summary": "Automate with Ansible", "knowledgeAcquired": ["Playbook creation", "Inventory management", "Module usage", "Role organization", "Vault for secrets"]},
+        {"stepNumber": 3, "title": "Advanced Configuration Patterns", "duration": 1, "summary": "Implement sophisticated configuration", "knowledgeAcquired": ["Dynamic inventory", "Conditional execution", "Error handling", "Testing playbooks", "Integration with CI/CD"]}
+      ]
+    },
+    {
+      "courseId": "3-012",
+      "courseNumber": 12,
+      "title": "Monitoring and Observability",
+      "duration": 3,
+      "description": "Implement comprehensive system monitoring",
+      "steps": [
+        {"stepNumber": 1, "title": "Monitoring Fundamentals", "duration": 1, "summary": "Design monitoring strategies", "knowledgeAcquired": ["Metrics, logs, and traces", "Monitoring vs observability", "SLI and SLO definition", "Alert design principles", "Monitoring coverage"]},
+        {"stepNumber": 2, "title": "Metrics and Alerting", "duration": 1, "summary": "Implement metrics collection", "knowledgeAcquired": ["Application metrics", "Infrastructure metrics", "Custom metric creation", "Alert rule configuration", "Notification channels"]},
+        {"stepNumber": 3, "title": "Log Management", "duration": 1, "summary": "Centralize and analyze logs", "knowledgeAcquired": ["Log aggregation strategies", "Structured logging", "Log parsing and analysis", "Log retention policies", "Security considerations"]}
+      ]
+    },
+    {
+      "courseId": "3-013",
+      "courseNumber": 13,
+      "title": "Container Orchestration Introduction",
+      "duration": 3,
+      "description": "Understand container orchestration concepts",
+      "steps": [
+        {"stepNumber": 1, "title": "Orchestration Concepts", "duration": 1, "summary": "Grasp orchestration fundamentals", "knowledgeAcquired": ["Service discovery mechanisms", "Load balancing strategies", "Health checking", "Auto-scaling principles", "Rolling updates"]},
+        {"stepNumber": 2, "title": "Docker Swarm Basics", "duration": 1, "summary": "Use Docker's native orchestration", "knowledgeAcquired": ["Swarm cluster setup", "Service deployment", "Overlay networks", "Secret management", "Stack deployments"]},
+        {"stepNumber": 3, "title": "Kubernetes Introduction", "duration": 1, "summary": "Understand Kubernetes basics", "knowledgeAcquired": ["Kubernetes architecture", "Pods and services", "Deployments and ReplicaSets", "ConfigMaps and Secrets", "Namespace organization"]}
+      ]
+    },
+    {
+      "courseId": "3-014",
+      "courseNumber": 14,
+      "title": "Security in DevOps (DevSecOps)",
+      "duration": 3,
+      "description": "Integrate security throughout the development lifecycle",
+      "steps": [
+        {"stepNumber": 1, "title": "Security in CI/CD", "duration": 1, "summary": "Secure the pipeline", "knowledgeAcquired": ["Static code analysis", "Dependency vulnerability scanning", "Secret scanning", "Security testing automation", "Compliance checking"]},
+        {"stepNumber": 2, "title": "Container Security", "duration": 1, "summary": "Secure containerized applications", "knowledgeAcquired": ["Image security scanning", "Runtime security monitoring", "Least privilege principles", "Security policies", "Compliance frameworks"]},
+        {"stepNumber": 3, "title": "Infrastructure Security", "duration": 1, "summary": "Secure infrastructure and deployments", "knowledgeAcquired": ["Network security policies", "Access control management", "Encryption in transit and at rest", "Security monitoring", "Incident response"]}
+      ]
+    },
+    {
+      "courseId": "3-015",
+      "courseNumber": 15,
+      "title": "Performance and Capacity Planning",
+      "duration": 3,
+      "description": "Plan and optimize system performance",
+      "steps": [
+        {"stepNumber": 1, "title": "Performance Monitoring", "duration": 1, "summary": "Monitor system performance", "knowledgeAcquired": ["Performance metrics identification", "Baseline establishment", "Bottleneck identification", "Trending analysis", "Performance alerting"]},
+        {"stepNumber": 2, "title": "Load Testing", "duration": 1, "summary": "Test system under load", "knowledgeAcquired": ["Load testing strategies", "Performance testing tools", "Test scenario design", "Result analysis", "Performance regression testing"]},
+        {"stepNumber": 3, "title": "Capacity Planning", "duration": 1, "summary": "Plan for future growth", "knowledgeAcquired": ["Resource utilization analysis", "Growth projection", "Scaling strategies", "Cost optimization", "Resource allocation"]}
+      ]
+    },
+    {
+      "courseId": "3-016",
+      "courseNumber": 16,
+      "title": "Backup and Disaster Recovery",
+      "duration": 3,
+      "description": "Implement robust backup and recovery strategies",
+      "steps": [
+        {"stepNumber": 1, "title": "Backup Strategies", "duration": 1, "summary": "Design comprehensive backup plans", "knowledgeAcquired": ["Full vs incremental backups", "Backup scheduling", "Data retention policies", "Backup verification", "Cross-region backup"]},
+        {"stepNumber": 2, "title": "Disaster Recovery Planning", "duration": 1, "summary": "Prepare for system failures", "knowledgeAcquired": ["RTO and RPO definition", "Disaster recovery procedures", "Failover mechanisms", "Data replication", "Recovery testing"]},
+        {"stepNumber": 3, "title": "High Availability Design", "duration": 1, "summary": "Design resilient systems", "knowledgeAcquired": ["Redundancy planning", "Load distribution", "Fault tolerance", "Graceful degradation", "Circuit breaker patterns"]}
+      ]
+    },
+    {
+      "courseId": "3-017",
+      "courseNumber": 17,
+      "title": "Cost Optimization and Resource Management",
+      "duration": 3,
+      "description": "Optimize infrastructure costs and resource usage",
+      "steps": [
+        {"stepNumber": 1, "title": "Resource Monitoring", "duration": 1, "summary": "Track resource utilization", "knowledgeAcquired": ["Resource usage metrics", "Cost tracking", "Waste identification", "Right-sizing strategies", "Usage pattern analysis"]},
+        {"stepNumber": 2, "title": "Auto-scaling Implementation", "duration": 1, "summary": "Scale resources dynamically", "knowledgeAcquired": ["Horizontal vs vertical scaling", "Scaling triggers", "Scaling policies", "Cost-aware scaling", "Predictive scaling"]},
+        {"stepNumber": 3, "title": "Cost Optimization Strategies", "duration": 1, "summary": "Reduce infrastructure costs", "knowledgeAcquired": ["Reserved vs on-demand resources", "Spot instance usage", "Resource scheduling", "Multi-cloud strategies", "Cost allocation"]}
+      ]
+    },
+    {
+      "courseId": "3-018",
+      "courseNumber": 18,
+      "title": "API and Service Management",
+      "duration": 3,
+      "description": "Manage APIs and services in production",
+      "steps": [
+        {"stepNumber": 1, "title": "Service Discovery", "duration": 1, "summary": "Implement service discovery", "knowledgeAcquired": ["Service registry patterns", "Health check implementation", "Load balancing integration", "Service mesh basics", "Dynamic configuration"]},
+        {"stepNumber": 2, "title": "API Gateway Implementation", "duration": 1, "summary": "Manage API traffic", "knowledgeAcquired": ["API gateway configuration", "Rate limiting", "Authentication integration", "Request/response transformation", "API versioning"]},
+        {"stepNumber": 3, "title": "Circuit Breaker and Resilience", "duration": 1, "summary": "Build resilient services", "knowledgeAcquired": ["Circuit breaker implementation", "Retry mechanisms", "Timeout configuration", "Bulkhead isolation", "Graceful degradation"]}
+      ]
+    },
+    {
+      "courseId": "3-019",
+      "courseNumber": 19,
+      "title": "Database DevOps",
+      "duration": 3,
+      "description": "Apply DevOps practices to database management",
+      "steps": [
+        {"stepNumber": 1, "title": "Database Migration Strategies", "duration": 1, "summary": "Manage database schema changes", "knowledgeAcquired": ["Migration script creation", "Rollback procedures", "Zero-downtime migrations", "Schema versioning", "Data migration patterns"]},
+        {"stepNumber": 2, "title": "Database CI/CD", "duration": 1, "summary": "Automate database deployments", "knowledgeAcquired": ["Database testing automation", "Schema validation", "Performance regression testing", "Data quality checks", "Deployment automation"]},
+        {"stepNumber": 3, "title": "Database Monitoring", "duration": 1, "summary": "Monitor database performance", "knowledgeAcquired": ["Performance metrics tracking", "Query optimization", "Index management", "Backup verification", "Capacity planning"]}
+      ]
+    },
+    {
+      "courseId": "3-020",
+      "courseNumber": 20,
+      "title": "Environment Management and Promotion",
+      "duration": 3,
+      "description": "Manage multiple environments effectively",
+      "steps": [
+        {"stepNumber": 1, "title": "Environment Strategy", "duration": 1, "summary": "Design environment architecture", "knowledgeAcquired": ["Environment types and purposes", "Environment parity principles", "Resource allocation", "Access control", "Environment lifecycle"]},
+        {"stepNumber": 2, "title": "Configuration Management", "duration": 1, "summary": "Manage environment configurations", "knowledgeAcquired": ["Environment-specific configuration", "Secret management", "Feature flag usage", "Configuration promotion", "Validation procedures"]},
+        {"stepNumber": 3, "title": "Promotion Pipelines", "duration": 1, "summary": "Automate environment promotion", "knowledgeAcquired": ["Promotion criteria", "Automated testing", "Approval workflows", "Rollback procedures", "Promotion monitoring"]}
+      ]
+    },
+    {
+      "courseId": "3-021",
+      "courseNumber": 21,
+      "title": "Incident Management and Response",
+      "duration": 3,
+      "description": "Handle production incidents effectively",
+      "steps": [
+        {"stepNumber": 1, "title": "Incident Response Planning", "duration": 1, "summary": "Prepare for production incidents", "knowledgeAcquired": ["Incident classification", "Response procedures", "Escalation paths", "Communication protocols", "Tools and runbooks"]},
+        {"stepNumber": 2, "title": "Incident Detection and Alerting", "duration": 1, "summary": "Detect issues quickly", "knowledgeAcquired": ["Alert design principles", "Notification routing", "Alert fatigue prevention", "SLA monitoring", "Anomaly detection"]},
+        {"stepNumber": 3, "title": "Post-Incident Review", "duration": 1, "summary": "Learn from incidents", "knowledgeAcquired": ["Blameless post-mortems", "Root cause analysis", "Action item tracking", "Process improvement", "Knowledge sharing"]}
+      ]
+    },
+    {
+      "courseId": "3-022",
+      "courseNumber": 22,
+      "title": "DevOps Metrics and KPIs",
+      "duration": 3,
+      "description": "Measure and improve DevOps performance",
+      "steps": [
+        {"stepNumber": 1, "title": "DORA Metrics", "duration": 1, "summary": "Implement key DevOps metrics", "knowledgeAcquired": ["Lead time for changes", "Deployment frequency", "Mean time to recovery", "Change failure rate", "Reliability metrics"]},
+        {"stepNumber": 2, "title": "Custom Metrics", "duration": 1, "summary": "Define organization-specific metrics", "knowledgeAcquired": ["Business metric alignment", "Custom KPI definition", "Metric collection strategies", "Dashboard design", "Trend analysis"]},
+        {"stepNumber": 3, "title": "Continuous Improvement", "duration": 1, "summary": "Use metrics for improvement", "knowledgeAcquired": ["Performance baseline establishment", "Improvement goal setting", "Progress tracking", "Process optimization", "Team retrospectives"]}
+      ]
+    },
+    {
+      "courseId": "3-023",
+      "courseNumber": 23,
+      "title": "Collaboration and Communication Tools",
+      "duration": 3,
+      "description": "Enhance team collaboration with DevOps tools",
+      "steps": [
+        {"stepNumber": 1, "title": "Collaboration Platforms", "duration": 1, "summary": "Use collaboration tools effectively", "knowledgeAcquired": ["Chat platform integration", "Video conferencing best practices", "Document collaboration", "Knowledge management", "Team communication"]},
+        {"stepNumber": 2, "title": "Issue and Project Tracking", "duration": 1, "summary": "Track work and issues", "knowledgeAcquired": ["Issue tracking systems", "Agile project management", "Sprint planning", "Burndown tracking", "Release planning"]},
+        {"stepNumber": 3, "title": "Documentation and Knowledge Sharing", "duration": 1, "summary": "Share knowledge effectively", "knowledgeAcquired": ["Documentation strategies", "Runbook creation", "Knowledge base management", "Training material", "Onboarding processes"]}
+      ]
+    },
+    {
+      "courseId": "3-024",
+      "courseNumber": 24,
+      "title": "Compliance and Governance",
+      "duration": 3,
+      "description": "Implement governance in DevOps practices",
+      "steps": [
+        {"stepNumber": 1, "title": "Regulatory Compliance", "duration": 1, "summary": "Meet regulatory requirements", "knowledgeAcquired": ["Compliance frameworks", "Audit trail maintenance", "Evidence collection", "Policy enforcement", "Risk management"]},
+        {"stepNumber": 2, "title": "Change Management", "duration": 1, "summary": "Manage changes systematically", "knowledgeAcquired": ["Change approval processes", "Impact assessment", "Change documentation", "Rollback planning", "Change tracking"]},
+        {"stepNumber": 3, "title": "Access Control and Security", "duration": 1, "summary": "Secure access and operations", "knowledgeAcquired": ["Role-based access control", "Privilege management", "Audit logging", "Security policies", "Compliance monitoring"]}
+      ]
+    },
+    {
+      "courseId": "3-025",
+      "courseNumber": 25,
+      "title": "DevOps Tool Chain Integration",
+      "duration": 3,
+      "description": "Integrate and optimize DevOps toolchains",
+      "steps": [
+        {"stepNumber": 1, "title": "Tool Selection and Evaluation", "duration": 1, "summary": "Choose appropriate tools", "knowledgeAcquired": ["Tool evaluation criteria", "Cost-benefit analysis", "Integration capabilities", "Vendor assessment", "Migration planning"]},
+        {"stepNumber": 2, "title": "Tool Integration Patterns", "duration": 1, "summary": "Integrate tools effectively", "knowledgeAcquired": ["API integration", "Webhook configuration", "Data synchronization", "Single sign-on", "Tool chain automation"]},
+        {"stepNumber": 3, "title": "Tool Chain Optimization", "duration": 1, "summary": "Optimize tool performance", "knowledgeAcquired": ["Performance tuning", "License optimization", "User experience improvement", "Training and adoption", "Tool chain evolution"]}
+      ]
+    },
+    {
+      "courseId": "3-026",
+      "courseNumber": 26,
+      "title": "Advanced Container Patterns",
+      "duration": 3,
+      "description": "Implement sophisticated container deployment patterns",
+      "steps": [
+        {"stepNumber": 1, "title": "Sidecar and Ambassador Patterns", "duration": 1, "summary": "Use advanced container patterns", "knowledgeAcquired": ["Sidecar container design", "Ambassador pattern implementation", "Proxy container usage", "Adapter pattern", "Init container patterns"]},
+        {"stepNumber": 2, "title": "Container Performance Optimization", "duration": 1, "summary": "Optimize container performance", "knowledgeAcquired": ["Resource constraint tuning", "Image optimization", "Startup time reduction", "Memory management", "CPU allocation"]},
+        {"stepNumber": 3, "title": "Container Security Hardening", "duration": 1, "summary": "Secure containers in production", "knowledgeAcquired": ["Runtime security policies", "Network security", "Secret injection", "Vulnerability management", "Compliance scanning"]}
+      ]
+    },
+    {
+      "courseId": "3-027",
+      "courseNumber": 27,
+      "title": "DevOps Capstone Project - Complete CI/CD Pipeline",
+      "duration": 2,
+      "description": "Build a comprehensive DevOps pipeline from development to production",
+      "steps": [
+        {"stepNumber": 1, "title": "Pipeline Design and Implementation", "duration": 1, "summary": "Create end-to-end CI/CD pipeline", "knowledgeAcquired": ["Multi-stage pipeline design", "Containerized application deployment", "Infrastructure as code implementation", "Monitoring and alerting setup", "Security integration throughout pipeline"]},
+        {"stepNumber": 2, "title": "Production Deployment and Optimization", "duration": 1, "summary": "Deploy and optimize in production", "knowledgeAcquired": ["Production deployment strategies", "Performance monitoring implementation", "Incident response procedures", "Cost optimization techniques", "Documentation and knowledge transfer"]}
+      ]
+    }
+  ]
+}

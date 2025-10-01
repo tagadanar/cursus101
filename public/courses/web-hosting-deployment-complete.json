@@ -1,0 +1,1291 @@
+{
+  "moduleId": "s2-m4",
+  "moduleName": "Web Hosting & Deployment",
+  "totalHours": 80,
+  "overview": "Comprehensive web hosting and deployment course covering everything from basic web server setup to modern cloud deployment strategies. Students will learn to configure web servers, manage DNS, implement SSL/TLS security, automate deployments, and monitor production applications. This module provides essential DevOps and infrastructure knowledge for web developers.",
+  "courses": [
+    {
+      "courseId": "4-001",
+      "courseNumber": 1,
+      "title": "Web Server Fundamentals",
+      "duration": 3,
+      "description": "Understand web server architecture and basic configuration",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Web Server Architecture",
+          "duration": 1,
+          "summary": "Learn how web servers work and their role in web applications",
+          "knowledgeAcquired": [
+            "HTTP request-response cycle",
+            "Web server vs application server",
+            "Multi-threaded vs event-driven architectures",
+            "Load balancing and reverse proxy concepts",
+            "Static vs dynamic content serving"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Popular Web Server Software",
+          "duration": 1,
+          "summary": "Compare and understand different web server options",
+          "knowledgeAcquired": [
+            "Apache HTTP Server features and configuration",
+            "Nginx architecture and performance benefits",
+            "IIS for Windows environments",
+            "Lighttpd and other lightweight servers",
+            "Choosing the right web server"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Basic Web Server Installation",
+          "duration": 1,
+          "summary": "Install and configure a basic web server",
+          "knowledgeAcquired": [
+            "Installing Apache on Linux systems",
+            "Basic Apache configuration files",
+            "Starting and stopping web services",
+            "Firewall configuration for web traffic",
+            "Basic security hardening"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-002",
+      "courseNumber": 2,
+      "title": "Apache HTTP Server Configuration",
+      "duration": 3,
+      "description": "Master Apache configuration for production hosting",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Apache Configuration Structure",
+          "duration": 1,
+          "summary": "Understand Apache configuration files and directives",
+          "knowledgeAcquired": [
+            "Main configuration file (httpd.conf)",
+            "Virtual host configuration",
+            "Module loading and configuration",
+            "Directory-specific configuration (.htaccess)",
+            "Configuration syntax and best practices"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Virtual Hosts and Site Management",
+          "duration": 1,
+          "summary": "Configure multiple websites on a single server",
+          "knowledgeAcquired": [
+            "Name-based virtual hosts",
+            "IP-based virtual hosts",
+            "Document root configuration",
+            "Custom error pages",
+            "Site enable/disable management"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apache Modules and Extensions",
+          "duration": 1,
+          "summary": "Extend Apache functionality with modules",
+          "knowledgeAcquired": [
+            "Essential Apache modules",
+            "URL rewriting with mod_rewrite",
+            "SSL/TLS configuration with mod_ssl",
+            "Compression with mod_deflate",
+            "Custom module installation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-003",
+      "courseNumber": 3,
+      "title": "Nginx Configuration and Performance",
+      "duration": 3,
+      "description": "Configure Nginx for high-performance web serving",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Nginx Architecture and Installation",
+          "duration": 1,
+          "summary": "Understand Nginx architecture and install it properly",
+          "knowledgeAcquired": [
+            "Event-driven architecture benefits",
+            "Master-worker process model",
+            "Installation from package manager",
+            "Compiling from source",
+            "Basic configuration structure"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Nginx Configuration Directives",
+          "duration": 1,
+          "summary": "Master Nginx configuration syntax and common directives",
+          "knowledgeAcquired": [
+            "Configuration file hierarchy",
+            "Server block configuration",
+            "Location directive patterns",
+            "Upstream server configuration",
+            "Variable usage in configuration"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Performance Optimization",
+          "duration": 1,
+          "summary": "Optimize Nginx for maximum performance",
+          "knowledgeAcquired": [
+            "Worker process optimization",
+            "Gzip compression configuration",
+            "Browser caching headers",
+            "Static file serving optimization",
+            "Rate limiting and DDoS protection"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-004",
+      "courseNumber": 4,
+      "title": "Domain Name System (DNS) Management",
+      "duration": 3,
+      "description": "Understand and configure DNS for web hosting",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "DNS Fundamentals",
+          "duration": 1,
+          "summary": "Understand how DNS works and its role in web hosting",
+          "knowledgeAcquired": [
+            "DNS hierarchy and resolution process",
+            "Record types: A, AAAA, CNAME, MX, TXT",
+            "TTL (Time To Live) concepts",
+            "Authoritative vs recursive DNS servers",
+            "DNS propagation and caching"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "DNS Zone Configuration",
+          "duration": 1,
+          "summary": "Configure DNS zones and records for websites",
+          "knowledgeAcquired": [
+            "Zone file syntax and structure",
+            "SOA record configuration",
+            "Forward and reverse DNS zones",
+            "Subdomain configuration",
+            "DNS record management best practices"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "DNS Tools and Troubleshooting",
+          "duration": 1,
+          "summary": "Use DNS tools for configuration and troubleshooting",
+          "knowledgeAcquired": [
+            "dig command for DNS queries",
+            "nslookup for DNS resolution testing",
+            "DNS propagation checking tools",
+            "Common DNS configuration errors",
+            "DNS security considerations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-005",
+      "courseNumber": 5,
+      "title": "SSL/TLS Certificates and HTTPS",
+      "duration": 3,
+      "description": "Implement SSL/TLS encryption for secure web hosting",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "SSL/TLS Concepts and Certificate Types",
+          "duration": 1,
+          "summary": "Understand SSL/TLS encryption and certificate management",
+          "knowledgeAcquired": [
+            "Symmetric vs asymmetric encryption",
+            "Certificate authority (CA) role",
+            "Domain validation vs extended validation",
+            "Wildcard and multi-domain certificates",
+            "Certificate chain and trust hierarchy"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Certificate Installation and Configuration",
+          "duration": 1,
+          "summary": "Install and configure SSL certificates on web servers",
+          "knowledgeAcquired": [
+            "Certificate signing request (CSR) generation",
+            "Apache SSL configuration",
+            "Nginx SSL configuration",
+            "Certificate installation verification",
+            "HTTP to HTTPS redirection"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Let's Encrypt and Certificate Automation",
+          "duration": 1,
+          "summary": "Implement automated certificate management with Let's Encrypt",
+          "knowledgeAcquired": [
+            "Let's Encrypt ACME protocol",
+            "Certbot installation and usage",
+            "Automatic certificate renewal",
+            "Certificate monitoring and alerting",
+            "Backup and recovery procedures"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-006",
+      "courseNumber": 6,
+      "title": "Shared Hosting vs VPS vs Dedicated Servers",
+      "duration": 3,
+      "description": "Compare hosting options and choose the right solution",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Hosting Types and Trade-offs",
+          "duration": 1,
+          "summary": "Compare different hosting options and their characteristics",
+          "knowledgeAcquired": [
+            "Shared hosting limitations and benefits",
+            "VPS isolation and resource allocation",
+            "Dedicated server control and responsibility",
+            "Cost vs performance considerations",
+            "Scalability planning"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Virtual Private Server (VPS) Management",
+          "duration": 1,
+          "summary": "Set up and manage VPS hosting environments",
+          "knowledgeAcquired": [
+            "VPS provider selection criteria",
+            "Initial server configuration",
+            "Resource monitoring and optimization",
+            "Security hardening for VPS",
+            "Backup and disaster recovery"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Server Administration Basics",
+          "duration": 1,
+          "summary": "Learn essential server administration skills",
+          "knowledgeAcquired": [
+            "User and permission management",
+            "System service management",
+            "Log file monitoring and rotation",
+            "Performance monitoring tools",
+            "Security update management"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-007",
+      "courseNumber": 7,
+      "title": "Cloud Hosting Platforms",
+      "duration": 3,
+      "description": "Deploy applications on major cloud hosting platforms",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cloud Computing Fundamentals",
+          "duration": 1,
+          "summary": "Understand cloud computing models and benefits",
+          "knowledgeAcquired": [
+            "IaaS, PaaS, and SaaS models",
+            "Public, private, and hybrid clouds",
+            "Cloud cost models and optimization",
+            "Vendor lock-in considerations",
+            "Cloud security shared responsibility"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Amazon Web Services (AWS) Basics",
+          "duration": 1,
+          "summary": "Deploy applications on AWS infrastructure",
+          "knowledgeAcquired": [
+            "EC2 instance creation and management",
+            "S3 storage for static assets",
+            "RDS for database hosting",
+            "CloudFront CDN configuration",
+            "IAM security and access control"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Alternative Cloud Platforms",
+          "duration": 1,
+          "summary": "Explore other cloud hosting options",
+          "knowledgeAcquired": [
+            "Google Cloud Platform services",
+            "Microsoft Azure fundamentals",
+            "DigitalOcean simplicity benefits",
+            "Heroku platform-as-a-service",
+            "Platform comparison and selection"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-008",
+      "courseNumber": 8,
+      "title": "Content Delivery Networks (CDN)",
+      "duration": 3,
+      "description": "Implement CDN for improved performance and global reach",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "CDN Concepts and Benefits",
+          "duration": 1,
+          "summary": "Understand how CDNs improve web performance",
+          "knowledgeAcquired": [
+            "Edge server and caching concepts",
+            "Geographic latency reduction",
+            "Bandwidth cost optimization",
+            "DDoS protection benefits",
+            "Cache hit ratio optimization"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "CDN Configuration and Integration",
+          "duration": 1,
+          "summary": "Configure CDN services for web applications",
+          "knowledgeAcquired": [
+            "CloudFlare CDN setup",
+            "AWS CloudFront configuration",
+            "Cache control headers",
+            "Origin server configuration",
+            "SSL/TLS certificate management"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "CDN Optimization and Monitoring",
+          "duration": 1,
+          "summary": "Optimize CDN performance and monitor usage",
+          "knowledgeAcquired": [
+            "Cache invalidation strategies",
+            "Performance monitoring tools",
+            "Bandwidth usage analysis",
+            "Geographic performance optimization",
+            "Cost monitoring and optimization"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-009",
+      "courseNumber": 9,
+      "title": "File Transfer and Deployment Methods",
+      "duration": 3,
+      "description": "Master different methods for deploying files to web servers",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "FTP and SFTP File Transfer",
+          "duration": 1,
+          "summary": "Use FTP and SFTP for secure file transfer",
+          "knowledgeAcquired": [
+            "FTP protocol and security limitations",
+            "SFTP secure file transfer",
+            "FTP client configuration",
+            "Automated file transfer scripts",
+            "File synchronization techniques"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "SSH and SCP for Secure Deployment",
+          "duration": 1,
+          "summary": "Deploy files using SSH and SCP",
+          "knowledgeAcquired": [
+            "SSH key-based authentication",
+            "SCP for secure file copying",
+            "rsync for efficient synchronization",
+            "Remote command execution",
+            "SSH tunneling for secure connections"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Version Control Integration",
+          "duration": 1,
+          "summary": "Deploy directly from version control systems",
+          "knowledgeAcquired": [
+            "Git-based deployment workflows",
+            "Post-receive hooks for automation",
+            "Branch-based deployment strategies",
+            "Rollback and recovery procedures",
+            "Deployment security considerations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-010",
+      "courseNumber": 10,
+      "title": "Database Hosting and Management",
+      "duration": 3,
+      "description": "Host and manage databases for web applications",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Database Server Setup",
+          "duration": 1,
+          "summary": "Install and configure database servers",
+          "knowledgeAcquired": [
+            "MySQL/MariaDB installation and configuration",
+            "PostgreSQL setup and optimization",
+            "SQLite for lightweight applications",
+            "Database security hardening",
+            "User and privilege management"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Database Backup and Recovery",
+          "duration": 1,
+          "summary": "Implement reliable database backup strategies",
+          "knowledgeAcquired": [
+            "Automated backup scheduling",
+            "Full vs incremental backups",
+            "Point-in-time recovery",
+            "Backup verification procedures",
+            "Cross-region backup strategies"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Database Performance Optimization",
+          "duration": 1,
+          "summary": "Optimize database performance for web applications",
+          "knowledgeAcquired": [
+            "Query optimization techniques",
+            "Index creation and management",
+            "Connection pooling configuration",
+            "Database monitoring tools",
+            "Scaling strategies (replication, sharding)"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-011",
+      "courseNumber": 11,
+      "title": "Environment Management (Dev/Staging/Production)",
+      "duration": 3,
+      "description": "Set up and manage multiple deployment environments",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Environment Strategy and Design",
+          "duration": 1,
+          "summary": "Design effective multi-environment deployment strategies",
+          "knowledgeAcquired": [
+            "Development environment setup",
+            "Staging environment configuration",
+            "Production environment hardening",
+            "Environment parity principles",
+            "Configuration management across environments"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Environment Configuration Management",
+          "duration": 1,
+          "summary": "Manage configuration differences across environments",
+          "knowledgeAcquired": [
+            "Environment variable management",
+            "Configuration file templating",
+            "Secret management strategies",
+            "Database connection management",
+            "Feature flag implementation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Deployment Pipeline Design",
+          "duration": 1,
+          "summary": "Create deployment pipelines across environments",
+          "knowledgeAcquired": [
+            "Continuous integration setup",
+            "Automated testing integration",
+            "Staging deployment automation",
+            "Production deployment procedures",
+            "Rollback and recovery planning"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-012",
+      "courseNumber": 12,
+      "title": "Containerization with Docker",
+      "duration": 3,
+      "description": "Use Docker for consistent application deployment",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Docker Fundamentals for Deployment",
+          "duration": 1,
+          "summary": "Understand Docker concepts for application deployment",
+          "knowledgeAcquired": [
+            "Container vs virtual machine benefits",
+            "Docker image creation and optimization",
+            "Dockerfile best practices",
+            "Container registry usage",
+            "Image versioning strategies"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multi-Container Applications",
+          "duration": 1,
+          "summary": "Deploy multi-service applications with Docker Compose",
+          "knowledgeAcquired": [
+            "Docker Compose configuration",
+            "Service orchestration",
+            "Container networking",
+            "Volume management",
+            "Environment variable injection"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Container Deployment Strategies",
+          "duration": 1,
+          "summary": "Deploy containers to production environments",
+          "knowledgeAcquired": [
+            "Container hosting platforms",
+            "Blue-green deployment with containers",
+            "Rolling updates and rollbacks",
+            "Container monitoring and logging",
+            "Security scanning and updates"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-013",
+      "courseNumber": 13,
+      "title": "Automated Deployment with CI/CD",
+      "duration": 3,
+      "description": "Implement continuous integration and deployment pipelines",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "CI/CD Concepts and Benefits",
+          "duration": 1,
+          "summary": "Understand continuous integration and deployment principles",
+          "knowledgeAcquired": [
+            "Continuous integration workflow",
+            "Continuous deployment vs delivery",
+            "Automated testing integration",
+            "Build pipeline design",
+            "Deployment automation benefits"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "GitHub Actions for Deployment",
+          "duration": 1,
+          "summary": "Implement deployment automation with GitHub Actions",
+          "knowledgeAcquired": [
+            "GitHub Actions workflow syntax",
+            "Automated testing triggers",
+            "Build and deployment steps",
+            "Secret management in pipelines",
+            "Multi-environment deployment"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Jenkins and Alternative CI/CD Tools",
+          "duration": 1,
+          "summary": "Explore other CI/CD tools and platforms",
+          "knowledgeAcquired": [
+            "Jenkins pipeline configuration",
+            "GitLab CI/CD features",
+            "Travis CI setup",
+            "CircleCI workflow design",
+            "Tool selection criteria"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-014",
+      "courseNumber": 14,
+      "title": "Load Balancing and High Availability",
+      "duration": 3,
+      "description": "Implement load balancing for scalable and reliable hosting",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Load Balancing Concepts",
+          "duration": 1,
+          "summary": "Understand load balancing principles and algorithms",
+          "knowledgeAcquired": [
+            "Round-robin vs weighted algorithms",
+            "Health checking and failover",
+            "Session affinity considerations",
+            "Layer 4 vs Layer 7 load balancing",
+            "Horizontal vs vertical scaling"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Nginx Load Balancing",
+          "duration": 1,
+          "summary": "Configure Nginx as a load balancer",
+          "knowledgeAcquired": [
+            "Upstream server configuration",
+            "Load balancing method selection",
+            "Health check implementation",
+            "SSL termination at load balancer",
+            "Request routing based on content"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "High Availability Architecture",
+          "duration": 1,
+          "summary": "Design systems for maximum uptime",
+          "knowledgeAcquired": [
+            "Single point of failure elimination",
+            "Redundancy planning",
+            "Disaster recovery procedures",
+            "Database replication strategies",
+            "Monitoring and alerting systems"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-015",
+      "courseNumber": 15,
+      "title": "Performance Monitoring and Optimization",
+      "duration": 3,
+      "description": "Monitor and optimize hosting performance",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Server Performance Monitoring",
+          "duration": 1,
+          "summary": "Monitor server resources and performance metrics",
+          "knowledgeAcquired": [
+            "CPU, memory, and disk monitoring",
+            "Network bandwidth tracking",
+            "System load analysis",
+            "Process monitoring",
+            "Historical performance trending"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Application Performance Monitoring",
+          "duration": 1,
+          "summary": "Monitor web application performance and user experience",
+          "knowledgeAcquired": [
+            "Response time measurement",
+            "Error rate tracking",
+            "User experience monitoring",
+            "Database query performance",
+            "Third-party service monitoring"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Performance Optimization Techniques",
+          "duration": 1,
+          "summary": "Optimize hosting performance based on monitoring data",
+          "knowledgeAcquired": [
+            "Caching strategy implementation",
+            "Database query optimization",
+            "Static asset optimization",
+            "Server configuration tuning",
+            "Capacity planning"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-016",
+      "courseNumber": 16,
+      "title": "Security and Hardening",
+      "duration": 3,
+      "description": "Secure hosting environments against threats",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Server Security Hardening",
+          "duration": 1,
+          "summary": "Implement security best practices for servers",
+          "knowledgeAcquired": [
+            "Operating system hardening",
+            "Unnecessary service removal",
+            "User privilege management",
+            "SSH security configuration",
+            "Regular security updates"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Web Application Security",
+          "duration": 1,
+          "summary": "Secure web applications and services",
+          "knowledgeAcquired": [
+            "HTTPS enforcement",
+            "Security headers implementation",
+            "Input validation and sanitization",
+            "SQL injection prevention",
+            "Cross-site scripting (XSS) protection"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Firewall and Intrusion Detection",
+          "duration": 1,
+          "summary": "Implement network security measures",
+          "knowledgeAcquired": [
+            "Firewall rule configuration",
+            "Port scanning protection",
+            "Intrusion detection systems",
+            "DDoS mitigation strategies",
+            "Security incident response"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-017",
+      "courseNumber": 17,
+      "title": "Backup and Disaster Recovery",
+      "duration": 3,
+      "description": "Implement comprehensive backup and recovery strategies",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Backup Strategy Design",
+          "duration": 1,
+          "summary": "Design effective backup strategies for hosting environments",
+          "knowledgeAcquired": [
+            "Backup frequency planning",
+            "Full vs incremental backups",
+            "Off-site backup storage",
+            "Backup retention policies",
+            "Recovery time objectives"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Automated Backup Implementation",
+          "duration": 1,
+          "summary": "Implement automated backup systems",
+          "knowledgeAcquired": [
+            "Cron job scheduling",
+            "Database backup automation",
+            "File system backup scripts",
+            "Cloud backup integration",
+            "Backup verification procedures"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Disaster Recovery Planning",
+          "duration": 1,
+          "summary": "Plan and test disaster recovery procedures",
+          "knowledgeAcquired": [
+            "Disaster recovery planning",
+            "Recovery testing procedures",
+            "Business continuity planning",
+            "Documentation and runbooks",
+            "Recovery time optimization"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-018",
+      "courseNumber": 18,
+      "title": "Domain and Email Configuration",
+      "duration": 3,
+      "description": "Configure domains and email services for hosting",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Domain Registration and Management",
+          "duration": 1,
+          "summary": "Manage domain registration and DNS configuration",
+          "knowledgeAcquired": [
+            "Domain registrar selection",
+            "Domain transfer procedures",
+            "WHOIS privacy protection",
+            "Domain renewal management",
+            "Subdomain strategy planning"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Email Server Configuration",
+          "duration": 1,
+          "summary": "Set up email services for domains",
+          "knowledgeAcquired": [
+            "MX record configuration",
+            "Email server installation (Postfix)",
+            "IMAP/POP3 configuration",
+            "Email security (SPF, DKIM, DMARC)",
+            "Spam filtering implementation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Email Hosting Alternatives",
+          "duration": 1,
+          "summary": "Explore cloud email hosting options",
+          "knowledgeAcquired": [
+            "Google Workspace integration",
+            "Microsoft 365 configuration",
+            "Third-party email services",
+            "Email forwarding setup",
+            "Email migration strategies"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-019",
+      "courseNumber": 19,
+      "title": "Static Site Hosting",
+      "duration": 3,
+      "description": "Host static websites efficiently and cost-effectively",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Static Site Generation",
+          "duration": 1,
+          "summary": "Generate static sites from dynamic content",
+          "knowledgeAcquired": [
+            "Static site generator concepts",
+            "Jekyll for GitHub Pages",
+            "Hugo for fast site generation",
+            "Gatsby for React-based sites",
+            "Build process automation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Static Hosting Platforms",
+          "duration": 1,
+          "summary": "Deploy static sites to hosting platforms",
+          "knowledgeAcquired": [
+            "GitHub Pages deployment",
+            "Netlify hosting features",
+            "Vercel platform benefits",
+            "AWS S3 static hosting",
+            "CloudFlare Pages setup"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Static Site Optimization",
+          "duration": 1,
+          "summary": "Optimize static sites for performance",
+          "knowledgeAcquired": [
+            "Asset optimization techniques",
+            "Image compression and formats",
+            "CSS and JavaScript minification",
+            "Progressive web app features",
+            "SEO optimization for static sites"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-020",
+      "courseNumber": 20,
+      "title": "Content Management System Hosting",
+      "duration": 3,
+      "description": "Host and manage popular CMS platforms",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "WordPress Hosting Setup",
+          "duration": 1,
+          "summary": "Install and configure WordPress hosting",
+          "knowledgeAcquired": [
+            "WordPress installation procedures",
+            "LAMP stack configuration",
+            "WordPress security hardening",
+            "Plugin and theme management",
+            "WordPress multisite configuration"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "CMS Performance Optimization",
+          "duration": 1,
+          "summary": "Optimize CMS performance for better user experience",
+          "knowledgeAcquired": [
+            "Caching plugin configuration",
+            "Database optimization",
+            "Image optimization",
+            "CDN integration",
+            "Performance monitoring tools"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Alternative CMS Platforms",
+          "duration": 1,
+          "summary": "Explore other CMS hosting options",
+          "knowledgeAcquired": [
+            "Drupal hosting requirements",
+            "Joomla installation and configuration",
+            "Headless CMS concepts",
+            "CMS migration strategies",
+            "Custom CMS development"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-021",
+      "courseNumber": 21,
+      "title": "E-commerce Hosting",
+      "duration": 3,
+      "description": "Host e-commerce platforms and handle special requirements",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "E-commerce Platform Hosting",
+          "duration": 1,
+          "summary": "Host popular e-commerce platforms",
+          "knowledgeAcquired": [
+            "WooCommerce hosting setup",
+            "Magento hosting requirements",
+            "Shopify integration options",
+            "Custom e-commerce solutions",
+            "Multi-store configuration"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "E-commerce Security Requirements",
+          "duration": 1,
+          "summary": "Implement security measures for e-commerce sites",
+          "knowledgeAcquired": [
+            "PCI DSS compliance requirements",
+            "SSL certificate management",
+            "Payment gateway integration",
+            "Customer data protection",
+            "Security audit procedures"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "E-commerce Performance and Scalability",
+          "duration": 1,
+          "summary": "Optimize e-commerce sites for high traffic",
+          "knowledgeAcquired": [
+            "Product catalog optimization",
+            "Shopping cart performance",
+            "Checkout process optimization",
+            "Inventory management system integration",
+            "Peak traffic handling"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-022",
+      "courseNumber": 22,
+      "title": "Web Application Firewalls",
+      "duration": 3,
+      "description": "Implement web application firewalls for enhanced security",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "WAF Concepts and Benefits",
+          "duration": 1,
+          "summary": "Understand web application firewall technology",
+          "knowledgeAcquired": [
+            "WAF vs network firewall differences",
+            "Application layer attack protection",
+            "OWASP Top 10 mitigation",
+            "False positive management",
+            "WAF deployment models"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "ModSecurity Implementation",
+          "duration": 1,
+          "summary": "Deploy ModSecurity on web servers",
+          "knowledgeAcquired": [
+            "ModSecurity installation and configuration",
+            "Core Rule Set (CRS) implementation",
+            "Custom rule creation",
+            "Audit logging configuration",
+            "Performance optimization"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Cloud-Based WAF Solutions",
+          "duration": 1,
+          "summary": "Implement cloud-based WAF services",
+          "knowledgeAcquired": [
+            "CloudFlare WAF configuration",
+            "AWS WAF setup",
+            "Azure Application Gateway",
+            "Cost-benefit analysis",
+            "Hybrid WAF deployment"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-023",
+      "courseNumber": 23,
+      "title": "Logging and Log Management",
+      "duration": 3,
+      "description": "Implement comprehensive logging and analysis systems",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Server Log Configuration",
+          "duration": 1,
+          "summary": "Configure comprehensive server logging",
+          "knowledgeAcquired": [
+            "Access log configuration",
+            "Error log management",
+            "Log format standardization",
+            "Log rotation policies",
+            "Centralized logging setup"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Log Analysis and Monitoring",
+          "duration": 1,
+          "summary": "Analyze logs for insights and security",
+          "knowledgeAcquired": [
+            "Log parsing and analysis tools",
+            "Security event detection",
+            "Performance bottleneck identification",
+            "User behavior analysis",
+            "Automated alerting setup"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "ELK Stack Implementation",
+          "duration": 1,
+          "summary": "Implement Elasticsearch, Logstash, and Kibana",
+          "knowledgeAcquired": [
+            "Elasticsearch cluster setup",
+            "Logstash configuration",
+            "Kibana dashboard creation",
+            "Log retention and archiving",
+            "Search and visualization techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-024",
+      "courseNumber": 24,
+      "title": "Cost Optimization and Resource Management",
+      "duration": 3,
+      "description": "Optimize hosting costs and resource utilization",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Resource Usage Analysis",
+          "duration": 1,
+          "summary": "Analyze and optimize resource utilization",
+          "knowledgeAcquired": [
+            "Server resource monitoring",
+            "Application resource profiling",
+            "Database resource optimization",
+            "Network bandwidth analysis",
+            "Storage usage optimization"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cost Monitoring and Optimization",
+          "duration": 1,
+          "summary": "Monitor and reduce hosting costs",
+          "knowledgeAcquired": [
+            "Cloud cost monitoring tools",
+            "Reserved instance strategies",
+            "Auto-scaling configuration",
+            "Resource scheduling",
+            "Cost allocation and budgeting"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Capacity Planning",
+          "duration": 1,
+          "summary": "Plan for future growth and capacity needs",
+          "knowledgeAcquired": [
+            "Traffic growth projection",
+            "Resource capacity planning",
+            "Scaling strategy development",
+            "Performance benchmark establishment",
+            "Budget planning for growth"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-025",
+      "courseNumber": 25,
+      "title": "Mobile and API-First Hosting",
+      "duration": 3,
+      "description": "Host applications designed for mobile and API consumption",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Mobile-Optimized Hosting",
+          "duration": 1,
+          "summary": "Optimize hosting for mobile applications",
+          "knowledgeAcquired": [
+            "Mobile performance optimization",
+            "Progressive web app hosting",
+            "Mobile CDN configuration",
+            "Offline capability support",
+            "Mobile-specific security considerations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "API Gateway Deployment",
+          "duration": 1,
+          "summary": "Deploy and manage API gateways",
+          "knowledgeAcquired": [
+            "API gateway architecture",
+            "Rate limiting implementation",
+            "API versioning strategies",
+            "Authentication and authorization",
+            "API monitoring and analytics"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Microservices Hosting",
+          "duration": 1,
+          "summary": "Host microservices architectures",
+          "knowledgeAcquired": [
+            "Container orchestration",
+            "Service mesh implementation",
+            "Inter-service communication",
+            "Distributed tracing",
+            "Circuit breaker patterns"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-026",
+      "courseNumber": 26,
+      "title": "International and Multi-Region Hosting",
+      "duration": 3,
+      "description": "Host applications for global audiences",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Global Hosting Strategy",
+          "duration": 1,
+          "summary": "Plan hosting for international audiences",
+          "knowledgeAcquired": [
+            "Geographic distribution planning",
+            "Latency optimization strategies",
+            "Content localization hosting",
+            "Regional compliance requirements",
+            "Currency and payment processing"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multi-Region Deployment",
+          "duration": 1,
+          "summary": "Deploy applications across multiple regions",
+          "knowledgeAcquired": [
+            "Multi-region architecture design",
+            "Data replication strategies",
+            "DNS-based load balancing",
+            "Regional failover procedures",
+            "Cross-region monitoring"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "International Compliance",
+          "duration": 1,
+          "summary": "Ensure compliance with international regulations",
+          "knowledgeAcquired": [
+            "GDPR compliance for EU users",
+            "Data sovereignty requirements",
+            "International privacy laws",
+            "Regulatory reporting requirements",
+            "Cross-border data transfer"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "4-027",
+      "courseNumber": 27,
+      "title": "Advanced Hosting Project: Multi-Tier Application Deployment",
+      "duration": 2,
+      "description": "Deploy a comprehensive multi-tier web application demonstrating all hosting concepts",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Project Architecture and Planning",
+          "duration": 1,
+          "summary": "Design a complete hosting architecture for a complex application",
+          "knowledgeAcquired": [
+            "Multi-tier architecture design",
+            "Infrastructure planning and sizing",
+            "Security architecture planning",
+            "Disaster recovery planning",
+            "Performance requirement analysis"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Complete Deployment Implementation",
+          "duration": 1,
+          "summary": "Implement the full hosting solution with monitoring and security",
+          "knowledgeAcquired": [
+            "End-to-end deployment automation",
+            "Comprehensive monitoring setup",
+            "Security implementation and testing",
+            "Performance optimization and testing",
+            "Documentation and operational procedures"
+          ]
+        }
+      ]
+    }
+  ]
+}

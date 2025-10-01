@@ -1,0 +1,78 @@
+{
+  "nodeId": "s3-m6",
+  "courseName": "Systems Programming & OS Internals",
+  "totalDuration": 3,
+  "overview": "Explore low-level system mechanisms including processes, memory management, and file systems using C programming to understand how operating systems work.",
+  "learningObjectives": [
+    "Understand process management and inter-process communication",
+    "Master memory management and virtual memory systems",
+    "Implement file system operations and I/O handling",
+    "Build system services with proper signal handling and concurrency"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Process Management & System Calls",
+      "duration": 1,
+      "summary": "Learn how operating systems manage processes and implement process creation, scheduling, and termination.",
+      "knowledgeAcquired": [
+        "Process lifecycle: creation, execution, termination",
+        "System calls: fork(), exec(), wait(), exit()",
+        "Process scheduling and priority management",
+        "Process groups and sessions",
+        "Environment variables and process inheritance",
+        "Process monitoring and resource usage"
+      ],
+      "practicalExercises": [
+        "Implement process tree visualization tool",
+        "Build custom shell with process management",
+        "Create process monitoring daemon"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Memory Management & File Systems",
+      "duration": 1,
+      "summary": "Master memory allocation, virtual memory concepts, and file system operations at the system level.",
+      "knowledgeAcquired": [
+        "Virtual memory and page management",
+        "Dynamic memory allocation (malloc, free, brk)",
+        "Memory mapping (mmap) and shared memory",
+        "File descriptors and I/O operations",
+        "File system structure and inode management",
+        "Directory operations and file permissions"
+      ],
+      "practicalExercises": [
+        "Implement custom memory allocator",
+        "Build file system monitoring tool",
+        "Create memory-mapped file processing utility"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Signals, IPC & System Services",
+      "duration": 1,
+      "summary": "Implement inter-process communication and build robust system services with proper signal handling.",
+      "knowledgeAcquired": [
+        "Signal handling and asynchronous events",
+        "Inter-process communication: pipes, fifos, message queues",
+        "Shared memory and semaphores",
+        "Daemon process implementation",
+        "Network sockets and system-level networking",
+        "Error handling and system robustness"
+      ],
+      "practicalExercises": [
+        "Build file watcher service with signal handling",
+        "Implement IPC communication between processes",
+        "Create system daemon with proper cleanup and logging"
+      ]
+    }
+  ],
+  "prerequisites": ["Programming in C (Part 1: Basics)", "Computer Architecture (Intro)", "Networking Fundamentals"],
+  "assessmentMethod": "File watcher service that logs changes to directory and handles signals cleanly",
+  "resources": [
+    "Advanced Programming in the UNIX Environment by Stevens",
+    "Linux System Programming by Robert Love",
+    "Operating System Concepts by Silberschatz"
+  ]
+}

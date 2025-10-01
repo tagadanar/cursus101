@@ -1,0 +1,78 @@
+{
+  "nodeId": "s3-m5",
+  "courseName": "Web & Network Security",
+  "totalDuration": 3,
+  "overview": "Master advanced security concepts to defend software from sophisticated attacks including CSRF, XSS, network intrusions, and implement comprehensive security measures.",
+  "learningObjectives": [
+    "Implement advanced web application security measures",
+    "Understand and defend against network-based attacks",
+    "Perform comprehensive security testing and penetration testing",
+    "Design secure system architectures with defense in depth"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Advanced Web Application Security",
+      "duration": 1,
+      "summary": "Master sophisticated web application attacks and implement comprehensive defensive measures.",
+      "knowledgeAcquired": [
+        "Advanced XSS attacks: DOM-based, blind, mutation-based",
+        "CSRF protection with tokens and SameSite cookies",
+        "Server-Side Request Forgery (SSRF) and prevention",
+        "Insecure deserialization and object injection",
+        "Authentication bypass and privilege escalation",
+        "Content Security Policy (CSP) implementation"
+      ],
+      "practicalExercises": [
+        "Implement comprehensive CSP headers",
+        "Build CSRF token validation system",
+        "Test and fix complex XSS vulnerabilities"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Network Security & Infrastructure Protection",
+      "duration": 1,
+      "summary": "Learn network-based attack vectors and implement network security controls and monitoring.",
+      "knowledgeAcquired": [
+        "Network reconnaissance and port scanning",
+        "Man-in-the-middle attacks and TLS security",
+        "Firewall configuration and network segmentation",
+        "Intrusion detection and prevention systems",
+        "VPN and secure remote access",
+        "Network monitoring and anomaly detection"
+      ],
+      "practicalExercises": [
+        "Configure advanced firewall rules and network policies",
+        "Implement network monitoring and intrusion detection",
+        "Set up secure remote access with proper authentication"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Security Testing & Vulnerability Management",
+      "duration": 1,
+      "summary": "Conduct comprehensive security assessments and implement vulnerability management processes.",
+      "knowledgeAcquired": [
+        "Penetration testing methodology and reporting",
+        "Automated vulnerability scanning and management",
+        "Security code review and static analysis",
+        "Threat modeling and risk assessment",
+        "Incident response planning and procedures",
+        "Security compliance frameworks (OWASP, NIST)"
+      ],
+      "practicalExercises": [
+        "Perform full penetration test on web application",
+        "Create comprehensive security audit report",
+        "Implement security monitoring and alerting system"
+      ]
+    }
+  ],
+  "prerequisites": ["Application Security Basics", "Networking Fundamentals", "Advanced Backend & API Design"],
+  "assessmentMethod": "Harden application and write comprehensive audit report detailing vulnerabilities and mitigation strategies",
+  "resources": [
+    "OWASP Testing Guide and Security Knowledge Framework",
+    "The Tangled Web by Michal Zalewski",
+    "Network Security Essentials by William Stallings"
+  ]
+}

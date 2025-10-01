@@ -1,0 +1,654 @@
+{
+  "moduleId": "s2-m7",
+  "moduleName": "Application Security Basics",
+  "totalHours": 40,
+  "overview": "Comprehensive introduction to application security covering fundamental security principles, common vulnerabilities, and defensive programming techniques. Students will learn to identify security threats, implement secure coding practices, and protect applications from common attacks. This module provides essential security knowledge for developers building secure software systems.",
+  "courses": [
+    {
+      "courseId": "7-001",
+      "courseNumber": 1,
+      "title": "Introduction to Application Security",
+      "duration": 3,
+      "description": "Understand fundamental security concepts and the importance of application security",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Security Fundamentals",
+          "duration": 1,
+          "summary": "Learn basic security principles and concepts",
+          "knowledgeAcquired": [
+            "Confidentiality, Integrity, and Availability (CIA triad)",
+            "Authentication vs Authorization concepts",
+            "Non-repudiation and accountability",
+            "Risk assessment and threat modeling",
+            "Security by design principles"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Application Security Landscape",
+          "duration": 1,
+          "summary": "Understand the current state of application security",
+          "knowledgeAcquired": [
+            "Common application security threats",
+            "Cost of security breaches",
+            "Security in software development lifecycle",
+            "Regulatory compliance requirements",
+            "Industry security standards"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Security Mindset Development",
+          "duration": 1,
+          "summary": "Develop a security-focused approach to programming",
+          "knowledgeAcquired": [
+            "Thinking like an attacker",
+            "Defense in depth strategy",
+            "Principle of least privilege",
+            "Fail-safe defaults",
+            "Security vs usability trade-offs"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-002",
+      "courseNumber": 2,
+      "title": "OWASP Top 10 Overview",
+      "duration": 3,
+      "description": "Explore the most critical web application security risks",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Understanding OWASP Top 10",
+          "duration": 1,
+          "summary": "Learn about the OWASP Top 10 framework and its importance",
+          "knowledgeAcquired": [
+            "OWASP organization and mission",
+            "Top 10 methodology and ranking criteria",
+            "Evolution of top security risks",
+            "Industry adoption and impact",
+            "Using OWASP as security guidance"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Top 10 Categories Overview",
+          "duration": 1,
+          "summary": "Survey all categories in the OWASP Top 10",
+          "knowledgeAcquired": [
+            "Injection vulnerabilities",
+            "Broken authentication mechanisms",
+            "Sensitive data exposure",
+            "Security misconfiguration",
+            "Cross-Site Scripting (XSS)"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Risk Assessment Framework",
+          "duration": 1,
+          "summary": "Learn to assess and prioritize security risks",
+          "knowledgeAcquired": [
+            "Threat agent assessment",
+            "Attack vector analysis",
+            "Weakness prevalence evaluation",
+            "Technical and business impact",
+            "Risk rating methodology"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-003",
+      "courseNumber": 3,
+      "title": "Input Validation and Sanitization",
+      "duration": 3,
+      "description": "Master secure input handling and validation techniques",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Validation Principles",
+          "duration": 1,
+          "summary": "Understand the importance and methods of input validation",
+          "knowledgeAcquired": [
+            "Server-side vs client-side validation",
+            "Whitelist vs blacklist validation",
+            "Input validation vs output encoding",
+            "Canonical form validation",
+            "Business logic validation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Data Type and Format Validation",
+          "duration": 1,
+          "summary": "Implement robust data validation mechanisms",
+          "knowledgeAcquired": [
+            "String length and format validation",
+            "Numeric range and type validation",
+            "Date and time validation",
+            "Email and URL validation",
+            "File upload validation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Input Sanitization Techniques",
+          "duration": 1,
+          "summary": "Clean and normalize input data safely",
+          "knowledgeAcquired": [
+            "HTML tag stripping and escaping",
+            "Special character handling",
+            "Unicode normalization",
+            "File path sanitization",
+            "Command injection prevention"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-004",
+      "courseNumber": 4,
+      "title": "SQL Injection Prevention",
+      "duration": 3,
+      "description": "Understand and prevent SQL injection attacks",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "SQL Injection Fundamentals",
+          "duration": 1,
+          "summary": "Learn how SQL injection attacks work",
+          "knowledgeAcquired": [
+            "SQL injection attack vectors",
+            "Union-based SQL injection",
+            "Boolean-based blind injection",
+            "Time-based blind injection",
+            "Second-order SQL injection"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Prepared Statements and Parameterization",
+          "duration": 1,
+          "summary": "Implement secure database query techniques",
+          "knowledgeAcquired": [
+            "Prepared statement implementation",
+            "Parameter binding techniques",
+            "Stored procedure security",
+            "Dynamic query construction pitfalls",
+            "ORM security considerations"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Database Security Best Practices",
+          "duration": 1,
+          "summary": "Apply comprehensive database security measures",
+          "knowledgeAcquired": [
+            "Database user privilege limitation",
+            "Database connection security",
+            "Error message information disclosure",
+            "Database schema protection",
+            "Query monitoring and logging"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-005",
+      "courseNumber": 5,
+      "title": "Cross-Site Scripting (XSS) Prevention",
+      "duration": 3,
+      "description": "Understand and prevent XSS attacks in web applications",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "XSS Attack Types",
+          "duration": 1,
+          "summary": "Learn different types of XSS attacks",
+          "knowledgeAcquired": [
+            "Reflected XSS attack vectors",
+            "Stored (persistent) XSS attacks",
+            "DOM-based XSS vulnerabilities",
+            "XSS impact and exploitation",
+            "XSS attack payload examples"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output Encoding and Escaping",
+          "duration": 1,
+          "summary": "Implement proper output encoding to prevent XSS",
+          "knowledgeAcquired": [
+            "HTML entity encoding",
+            "JavaScript string escaping",
+            "CSS value encoding",
+            "URL parameter encoding",
+            "Context-aware output encoding"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Content Security Policy (CSP)",
+          "duration": 1,
+          "summary": "Use CSP to provide additional XSS protection",
+          "knowledgeAcquired": [
+            "CSP directive configuration",
+            "Script source restrictions",
+            "Inline script prevention",
+            "CSP reporting mechanisms",
+            "CSP deployment strategies"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-006",
+      "courseNumber": 6,
+      "title": "Cross-Site Request Forgery (CSRF) Protection",
+      "duration": 3,
+      "description": "Protect applications from CSRF attacks",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "CSRF Attack Mechanism",
+          "duration": 1,
+          "summary": "Understand how CSRF attacks exploit user sessions",
+          "knowledgeAcquired": [
+            "CSRF attack prerequisites",
+            "State-changing operation targeting",
+            "Social engineering in CSRF attacks",
+            "CSRF vs clickjacking comparison",
+            "Real-world CSRF attack examples"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "CSRF Token Implementation",
+          "duration": 1,
+          "summary": "Implement CSRF tokens for request validation",
+          "knowledgeAcquired": [
+            "Synchronizer token pattern",
+            "CSRF token generation and validation",
+            "Token storage and transmission",
+            "Per-request vs per-session tokens",
+            "CSRF token in AJAX requests"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Additional CSRF Defenses",
+          "duration": 1,
+          "summary": "Apply multiple layers of CSRF protection",
+          "knowledgeAcquired": [
+            "SameSite cookie attribute",
+            "Double-submit cookie pattern",
+            "Custom header validation",
+            "Origin and Referer header checks",
+            "CSRF protection in REST APIs"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-007",
+      "courseNumber": 7,
+      "title": "Authentication Security",
+      "duration": 3,
+      "description": "Implement secure authentication mechanisms",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Password Security",
+          "duration": 1,
+          "summary": "Implement secure password handling",
+          "knowledgeAcquired": [
+            "Password complexity requirements",
+            "Secure password storage with hashing",
+            "Salt generation and usage",
+            "Password reset security",
+            "Account lockout mechanisms"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multi-Factor Authentication",
+          "duration": 1,
+          "summary": "Enhance security with additional authentication factors",
+          "knowledgeAcquired": [
+            "Something you know/have/are factors",
+            "Time-based One-Time Passwords (TOTP)",
+            "SMS and email verification",
+            "Hardware token authentication",
+            "Biometric authentication basics"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Authentication Vulnerabilities",
+          "duration": 1,
+          "summary": "Prevent common authentication security issues",
+          "knowledgeAcquired": [
+            "Brute force attack prevention",
+            "Credential stuffing protection",
+            "Session fixation prevention",
+            "Username enumeration prevention",
+            "Timing attack mitigation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-008",
+      "courseNumber": 8,
+      "title": "Session Management Security",
+      "duration": 3,
+      "description": "Secure user sessions and session data",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Secure Session Creation",
+          "duration": 1,
+          "summary": "Generate and initialize sessions securely",
+          "knowledgeAcquired": [
+            "Session ID generation best practices",
+            "Session entropy and randomness",
+            "Session creation upon authentication",
+            "Session regeneration techniques",
+            "Session domain and path settings"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Session Storage and Transmission",
+          "duration": 1,
+          "summary": "Store and transmit session data securely",
+          "knowledgeAcquired": [
+            "Server-side session storage",
+            "Cookie security attributes",
+            "HTTPS-only transmission",
+            "Session data encryption",
+            "Database session storage"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Session Lifecycle Management",
+          "duration": 1,
+          "summary": "Manage session lifecycle securely",
+          "knowledgeAcquired": [
+            "Session timeout implementation",
+            "Idle timeout vs absolute timeout",
+            "Secure session termination",
+            "Concurrent session handling",
+            "Session invalidation strategies"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-009",
+      "courseNumber": 9,
+      "title": "Authorization and Access Control",
+      "duration": 3,
+      "description": "Implement proper authorization and access control",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Access Control Models",
+          "duration": 1,
+          "summary": "Understand different access control approaches",
+          "knowledgeAcquired": [
+            "Role-based access control (RBAC)",
+            "Attribute-based access control (ABAC)",
+            "Discretionary access control (DAC)",
+            "Mandatory access control (MAC)",
+            "Access control matrix concepts"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Authorization Implementation",
+          "duration": 1,
+          "summary": "Implement authorization checks in applications",
+          "knowledgeAcquired": [
+            "Function-level access control",
+            "Data-level access control",
+            "URL-based authorization",
+            "API endpoint protection",
+            "Resource ownership validation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Privilege Escalation Prevention",
+          "duration": 1,
+          "summary": "Prevent unauthorized privilege escalation",
+          "knowledgeAcquired": [
+            "Horizontal privilege escalation",
+            "Vertical privilege escalation",
+            "Insecure direct object references",
+            "Parameter tampering prevention",
+            "Least privilege principle application"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-010",
+      "courseNumber": 10,
+      "title": "Cryptography for Developers",
+      "duration": 3,
+      "description": "Apply cryptographic techniques in application development",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Symmetric Cryptography",
+          "duration": 1,
+          "summary": "Use symmetric encryption for data protection",
+          "knowledgeAcquired": [
+            "AES encryption algorithm usage",
+            "Encryption modes and their applications",
+            "Key generation and management",
+            "Initialization vector (IV) handling",
+            "Authenticated encryption (AEAD)"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Asymmetric Cryptography",
+          "duration": 1,
+          "summary": "Implement public key cryptography",
+          "knowledgeAcquired": [
+            "RSA encryption and digital signatures",
+            "Elliptic Curve Cryptography (ECC)",
+            "Public key infrastructure (PKI) basics",
+            "Certificate validation",
+            "Hybrid cryptographic systems"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Cryptographic Hashing",
+          "duration": 1,
+          "summary": "Use cryptographic hash functions securely",
+          "knowledgeAcquired": [
+            "SHA-256 and SHA-3 hash functions",
+            "HMAC for message authentication",
+            "Password-based key derivation (PBKDF2)",
+            "Digital signatures and verification",
+            "Hash collision resistance"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-011",
+      "courseNumber": 11,
+      "title": "Secure File Upload and Download",
+      "duration": 3,
+      "description": "Implement secure file handling mechanisms",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "File Upload Security",
+          "duration": 1,
+          "summary": "Secure file upload functionality",
+          "knowledgeAcquired": [
+            "File type validation and restriction",
+            "File size and quota limitations",
+            "Malicious file detection",
+            "File content scanning",
+            "Upload directory security"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "File Storage Security",
+          "duration": 1,
+          "summary": "Store uploaded files securely",
+          "knowledgeAcquired": [
+            "File system permission configuration",
+            "Non-executable file storage",
+            "File path traversal prevention",
+            "File encryption at rest",
+            "Virus scanning integration"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Secure File Download",
+          "duration": 1,
+          "summary": "Provide secure file access and download",
+          "knowledgeAcquired": [
+            "Access control for file downloads",
+            "Direct file access prevention",
+            "Content-Type header security",
+            "File download rate limiting",
+            "Temporary download URLs"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-012",
+      "courseNumber": 12,
+      "title": "Error Handling and Information Disclosure",
+      "duration": 3,
+      "description": "Handle errors securely without revealing sensitive information",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Secure Error Handling",
+          "duration": 1,
+          "summary": "Implement error handling that doesn't leak information",
+          "knowledgeAcquired": [
+            "Generic error messages for users",
+            "Detailed logging for developers",
+            "Stack trace information hiding",
+            "Database error message sanitization",
+            "404 vs 403 error considerations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Information Disclosure Prevention",
+          "duration": 1,
+          "summary": "Prevent unintentional information disclosure",
+          "knowledgeAcquired": [
+            "Server header information hiding",
+            "Debug mode security implications",
+            "Comment and metadata removal",
+            "Directory listing prevention",
+            "Technology stack fingerprinting prevention"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Logging and Monitoring",
+          "duration": 1,
+          "summary": "Implement secure logging and monitoring",
+          "knowledgeAcquired": [
+            "Security event logging",
+            "Log injection prevention",
+            "Sensitive data in logs",
+            "Log integrity protection",
+            "Security monitoring and alerting"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-013",
+      "courseNumber": 13,
+      "title": "Secure Configuration Management",
+      "duration": 3,
+      "description": "Configure applications and systems securely",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Secure Configuration Principles",
+          "duration": 1,
+          "summary": "Apply security principles to configuration management",
+          "knowledgeAcquired": [
+            "Default configuration hardening",
+            "Unnecessary feature disabling",
+            "Security configuration standards",
+            "Configuration change management",
+            "Environment-specific security settings"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Secret Management",
+          "duration": 1,
+          "summary": "Securely manage application secrets and credentials",
+          "knowledgeAcquired": [
+            "Environment variable security",
+            "Configuration file protection",
+            "Secret rotation strategies",
+            "Hardware security modules (HSM)",
+            "Cloud secret management services"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Security Headers and Policies",
+          "duration": 1,
+          "summary": "Configure security headers and policies",
+          "knowledgeAcquired": [
+            "HTTP Strict Transport Security (HSTS)",
+            "X-Frame-Options header",
+            "X-Content-Type-Options header",
+            "Referrer-Policy configuration",
+            "Feature-Policy implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-014",
+      "courseNumber": 14,
+      "title": "Security Testing and Code Review",
+      "duration": 1,
+      "description": "Test applications for security vulnerabilities",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Security Testing Methodologies and Code Review",
+          "duration": 1,
+          "summary": "Learn to test and review code for security issues",
+          "knowledgeAcquired": [
+            "Static application security testing (SAST)",
+            "Dynamic application security testing (DAST)",
+            "Interactive application security testing (IAST)",
+            "Security-focused code review techniques",
+            "Penetration testing basics and vulnerability assessment"
+          ]
+        }
+      ]
+    }
+  ]
+}

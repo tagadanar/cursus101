@@ -1,0 +1,331 @@
+{
+  "moduleId": "s3-m1",
+  "moduleName": "Object-Oriented Programming & Software Design Patterns",
+  "totalHours": 80,
+  "overview": "Master object-oriented programming principles and software design patterns. Learn to structure scalable applications using time-tested architectural patterns like MVC, Factory, Singleton, and more. Transform from procedural to object-oriented thinking.",
+  "courses": [
+    {
+      "courseId": "1-001",
+      "courseNumber": 1,
+      "title": "Object-Oriented Programming Fundamentals",
+      "duration": 3,
+      "description": "Master the core principles of object-oriented programming",
+      "steps": [
+        {"stepNumber": 1, "title": "Classes and Objects Concepts", "duration": 1, "summary": "Understand the foundation of OOP", "knowledgeAcquired": ["Class vs object distinction", "Object instantiation and lifecycle", "Memory allocation for objects", "Object references and identity", "Real-world modeling with objects"]},
+        {"stepNumber": 2, "title": "Attributes and Methods", "duration": 1, "summary": "Define object properties and behaviors", "knowledgeAcquired": ["Instance vs class attributes", "Method definition and calling", "Parameter passing and return values", "Method overloading concepts", "Getter and setter methods"]},
+        {"stepNumber": 3, "title": "Object Interaction and Communication", "duration": 1, "summary": "Enable objects to work together", "knowledgeAcquired": ["Object collaboration patterns", "Method chaining techniques", "Object composition basics", "Message passing between objects", "Object lifecycle management"]}
+      ]
+    },
+    {
+      "courseId": "1-002",
+      "courseNumber": 2,
+      "title": "Encapsulation and Data Hiding",
+      "duration": 3,
+      "description": "Implement proper encapsulation and access control",
+      "steps": [
+        {"stepNumber": 1, "title": "Access Modifiers and Visibility", "duration": 1, "summary": "Control access to class members", "knowledgeAcquired": ["Public, private, and protected access", "Information hiding principles", "Interface vs implementation separation", "Access control best practices", "Encapsulation benefits and trade-offs"]},
+        {"stepNumber": 2, "title": "Property Patterns and Accessors", "duration": 1, "summary": "Implement controlled data access", "knowledgeAcquired": ["Property vs field differences", "Getter and setter implementation", "Validation in property setters", "Computed properties", "Immutable object patterns"]},
+        {"stepNumber": 3, "title": "Data Integrity and Validation", "duration": 1, "summary": "Ensure object state consistency", "knowledgeAcquired": ["Input validation strategies", "Invariant enforcement", "State validation methods", "Defensive programming techniques", "Error handling in encapsulation"]}
+      ]
+    },
+    {
+      "courseId": "1-003",
+      "courseNumber": 3,
+      "title": "Inheritance and Class Hierarchies",
+      "duration": 3,
+      "description": "Build extensible class hierarchies with inheritance",
+      "steps": [
+        {"stepNumber": 1, "title": "Basic Inheritance Concepts", "duration": 1, "summary": "Understand inheritance fundamentals", "knowledgeAcquired": ["Parent and child class relationships", "Method and attribute inheritance", "super keyword usage", "Constructor chaining", "Inheritance vs composition"]},
+        {"stepNumber": 2, "title": "Method Overriding and Extension", "duration": 1, "summary": "Customize inherited behavior", "knowledgeAcquired": ["Method overriding rules", "Calling parent methods", "Abstract method concepts", "Virtual method dispatch", "Override annotations and keywords"]},
+        {"stepNumber": 3, "title": "Inheritance Best Practices", "duration": 1, "summary": "Use inheritance effectively", "knowledgeAcquired": ["Is-a vs has-a relationships", "Inheritance depth considerations", "Fragile base class problem", "Favor composition over inheritance", "Liskov Substitution Principle"]}
+      ]
+    },
+    {
+      "courseId": "1-004",
+      "courseNumber": 4,
+      "title": "Polymorphism and Dynamic Behavior",
+      "duration": 3,
+      "description": "Implement flexible behavior with polymorphism",
+      "steps": [
+        {"stepNumber": 1, "title": "Runtime Polymorphism", "duration": 1, "summary": "Enable dynamic method dispatch", "knowledgeAcquired": ["Virtual method tables", "Late binding concepts", "Method resolution order", "Polymorphic behavior benefits", "Performance implications"]},
+        {"stepNumber": 2, "title": "Interface Implementation", "duration": 1, "summary": "Define contracts with interfaces", "knowledgeAcquired": ["Interface vs abstract class", "Multiple interface implementation", "Interface segregation principle", "Contract-based programming", "Interface evolution strategies"]},
+        {"stepNumber": 3, "title": "Duck Typing and Dynamic Polymorphism", "duration": 1, "summary": "Implement flexible object interactions", "knowledgeAcquired": ["Duck typing principles", "Protocol-based programming", "Dynamic method dispatch", "Type checking strategies", "Runtime type information"]}
+      ]
+    },
+    {
+      "courseId": "1-005",
+      "courseNumber": 5,
+      "title": "Abstract Classes and Interfaces",
+      "duration": 3,
+      "description": "Design flexible class hierarchies with abstraction",
+      "steps": [
+        {"stepNumber": 1, "title": "Abstract Class Design", "duration": 1, "summary": "Create partial implementations", "knowledgeAcquired": ["Abstract class vs concrete class", "Abstract method declarations", "Template method pattern basics", "Partial implementation strategies", "Abstract class instantiation rules"]},
+        {"stepNumber": 2, "title": "Interface Design Principles", "duration": 1, "summary": "Define clear contracts", "knowledgeAcquired": ["Interface design guidelines", "Single responsibility in interfaces", "Interface composition patterns", "Backward compatibility considerations", "Interface documentation standards"]},
+        {"stepNumber": 3, "title": "Multiple Inheritance and Mixins", "duration": 1, "summary": "Handle complex inheritance scenarios", "knowledgeAcquired": ["Multiple inheritance challenges", "Diamond problem solutions", "Mixin pattern implementation", "Trait-based programming", "Composition over inheritance"]}
+      ]
+    },
+    {
+      "courseId": "1-006",
+      "courseNumber": 6,
+      "title": "SOLID Design Principles",
+      "duration": 3,
+      "description": "Apply SOLID principles for maintainable code",
+      "steps": [
+        {"stepNumber": 1, "title": "Single Responsibility Principle", "duration": 1, "summary": "Design classes with single purposes", "knowledgeAcquired": ["SRP definition and importance", "Identifying multiple responsibilities", "Class refactoring techniques", "Cohesion vs coupling", "Responsibility assignment strategies"]},
+        {"stepNumber": 2, "title": "Open/Closed and Liskov Principles", "duration": 1, "summary": "Design for extension and substitution", "knowledgeAcquired": ["Open/Closed Principle implementation", "Extension point design", "Liskov Substitution Principle", "Behavioral subtyping", "Contract strengthening rules"]},
+        {"stepNumber": 3, "title": "Interface Segregation and Dependency Inversion", "duration": 1, "summary": "Minimize dependencies and coupling", "knowledgeAcquired": ["Interface segregation benefits", "Fat interface problems", "Dependency inversion principle", "Dependency injection patterns", "Inversion of control containers"]}
+      ]
+    },
+    {
+      "courseId": "1-007",
+      "courseNumber": 7,
+      "title": "Creational Design Patterns",
+      "duration": 3,
+      "description": "Master object creation patterns",
+      "steps": [
+        {"stepNumber": 1, "title": "Singleton and Factory Patterns", "duration": 1, "summary": "Control object creation and access", "knowledgeAcquired": ["Singleton pattern implementation", "Thread-safe singleton variants", "Factory method pattern", "Abstract factory pattern", "Simple factory pattern"]},
+        {"stepNumber": 2, "title": "Builder and Prototype Patterns", "duration": 1, "summary": "Construct complex objects efficiently", "knowledgeAcquired": ["Builder pattern for complex objects", "Fluent interface design", "Prototype pattern and cloning", "Deep vs shallow copying", "Object pool pattern"]},
+        {"stepNumber": 3, "title": "Dependency Injection", "duration": 1, "summary": "Manage object dependencies", "knowledgeAcquired": ["Constructor injection", "Setter injection", "Interface injection", "Dependency injection containers", "Service locator pattern"]}
+      ]
+    },
+    {
+      "courseId": "1-008",
+      "courseNumber": 8,
+      "title": "Structural Design Patterns",
+      "duration": 3,
+      "description": "Organize object relationships and structure",
+      "steps": [
+        {"stepNumber": 1, "title": "Adapter and Bridge Patterns", "duration": 1, "summary": "Connect incompatible interfaces", "knowledgeAcquired": ["Adapter pattern for legacy integration", "Object vs class adapters", "Bridge pattern for abstraction", "Implementation vs interface separation", "Pluggable adapter design"]},
+        {"stepNumber": 2, "title": "Composite and Decorator Patterns", "duration": 1, "summary": "Build flexible object hierarchies", "knowledgeAcquired": ["Composite pattern for tree structures", "Leaf and composite objects", "Decorator pattern for behavior extension", "Transparent vs safe composites", "Decorator vs inheritance"]},
+        {"stepNumber": 3, "title": "Facade and Proxy Patterns", "duration": 1, "summary": "Simplify and control object access", "knowledgeAcquired": ["Facade pattern for subsystem simplification", "Proxy pattern for access control", "Virtual proxy for lazy loading", "Protection proxy for security", "Remote proxy for distributed objects"]}
+      ]
+    },
+    {
+      "courseId": "1-009",
+      "courseNumber": 9,
+      "title": "Behavioral Design Patterns",
+      "duration": 3,
+      "description": "Define object interaction and responsibility patterns",
+      "steps": [
+        {"stepNumber": 1, "title": "Observer and Strategy Patterns", "duration": 1, "summary": "Implement flexible object interactions", "knowledgeAcquired": ["Observer pattern for notifications", "Subject-observer relationships", "Strategy pattern for algorithms", "Context and strategy collaboration", "Policy-based design"]},
+        {"stepNumber": 2, "title": "Command and State Patterns", "duration": 1, "summary": "Encapsulate actions and state changes", "knowledgeAcquired": ["Command pattern for request encapsulation", "Macro commands and undo operations", "State pattern for state machines", "State transitions and context", "Finite state automata"]},
+        {"stepNumber": 3, "title": "Template Method and Visitor Patterns", "duration": 1, "summary": "Define algorithmic frameworks", "knowledgeAcquired": ["Template method for algorithmic skeletons", "Hook methods and customization points", "Visitor pattern for operations on structures", "Double dispatch mechanism", "Acyclic visitor pattern"]}
+      ]
+    },
+    {
+      "courseId": "1-010",
+      "courseNumber": 10,
+      "title": "Model-View-Controller (MVC) Pattern",
+      "duration": 3,
+      "description": "Implement the foundational MVC architectural pattern",
+      "steps": [
+        {"stepNumber": 1, "title": "MVC Components and Separation", "duration": 1, "summary": "Understand MVC component roles", "knowledgeAcquired": ["Model responsibilities and data management", "View responsibilities and presentation", "Controller responsibilities and logic", "Separation of concerns principles", "Component communication patterns"]},
+        {"stepNumber": 2, "title": "MVC Implementation Strategies", "duration": 1, "summary": "Build MVC applications", "knowledgeAcquired": ["MVC in web applications", "MVC in desktop applications", "Model binding and data flow", "View updates and notifications", "Controller routing and dispatching"]},
+        {"stepNumber": 3, "title": "MVC Variants and Alternatives", "duration": 1, "summary": "Explore MVC pattern variations", "knowledgeAcquired": ["MVP (Model-View-Presenter) pattern", "MVVM (Model-View-ViewModel) pattern", "MVA (Model-View-Adapter) pattern", "Component-based architectures", "Choosing the right pattern"]}
+      ]
+    },
+    {
+      "courseId": "1-011",
+      "courseNumber": 11,
+      "title": "Object-Oriented Analysis and Design",
+      "duration": 3,
+      "description": "Analyze requirements and design object-oriented solutions",
+      "steps": [
+        {"stepNumber": 1, "title": "Requirements Analysis", "duration": 1, "summary": "Extract objects from requirements", "knowledgeAcquired": ["Use case analysis", "Actor identification", "Noun-verb analysis for objects", "Responsibility assignment", "Domain modeling techniques"]},
+        {"stepNumber": 2, "title": "Class Identification and Design", "duration": 1, "summary": "Design effective class structures", "knowledgeAcquired": ["Class identification strategies", "Attribute and method assignment", "Relationship modeling", "Class diagram creation", "Design validation techniques"]},
+        {"stepNumber": 3, "title": "Design Refinement", "duration": 1, "summary": "Improve and validate designs", "knowledgeAcquired": ["Design review processes", "Refactoring for better design", "Design pattern application", "Performance considerations", "Maintainability assessment"]}
+      ]
+    },
+    {
+      "courseId": "1-012",
+      "courseNumber": 12,
+      "title": "UML and Design Documentation",
+      "duration": 3,
+      "description": "Document designs with UML and other tools",
+      "steps": [
+        {"stepNumber": 1, "title": "Class and Object Diagrams", "duration": 1, "summary": "Model static structure with UML", "knowledgeAcquired": ["Class diagram notation", "Relationship types and notation", "Object diagram creation", "Package diagrams", "Design tool usage"]},
+        {"stepNumber": 2, "title": "Behavioral Diagrams", "duration": 1, "summary": "Model dynamic behavior", "knowledgeAcquired": ["Sequence diagrams", "Activity diagrams", "State machine diagrams", "Use case diagrams", "Interaction overview diagrams"]},
+        {"stepNumber": 3, "title": "Design Documentation Best Practices", "duration": 1, "summary": "Create maintainable design documentation", "knowledgeAcquired": ["Documentation standards", "Design decision recording", "Architecture decision records", "Code comments and documentation", "Living documentation approaches"]}
+      ]
+    },
+    {
+      "courseId": "1-013",
+      "courseNumber": 13,
+      "title": "Error Handling and Exception Design",
+      "duration": 3,
+      "description": "Design robust error handling in OOP systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Exception Hierarchy Design", "duration": 1, "summary": "Create meaningful exception types", "knowledgeAcquired": ["Exception class hierarchies", "Checked vs unchecked exceptions", "Custom exception creation", "Exception inheritance patterns", "Exception naming conventions"]},
+        {"stepNumber": 2, "title": "Error Handling Strategies", "duration": 1, "summary": "Implement robust error handling", "knowledgeAcquired": ["Try-catch-finally patterns", "Exception propagation strategies", "Error recovery techniques", "Fail-fast vs fail-safe approaches", "Resource cleanup patterns"]},
+        {"stepNumber": 3, "title": "Defensive Programming", "duration": 1, "summary": "Write resilient object-oriented code", "knowledgeAcquired": ["Precondition and postcondition checking", "Input validation strategies", "Null object pattern", "Error logging and monitoring", "Testing error scenarios"]}
+      ]
+    },
+    {
+      "courseId": "1-014",
+      "courseNumber": 14,
+      "title": "Memory Management and Object Lifecycle",
+      "duration": 3,
+      "description": "Manage object memory and lifecycle effectively",
+      "steps": [
+        {"stepNumber": 1, "title": "Object Creation and Initialization", "duration": 1, "summary": "Control object initialization", "knowledgeAcquired": ["Constructor patterns and best practices", "Object initialization strategies", "Factory methods for creation", "Lazy initialization techniques", "Object validation during creation"]},
+        {"stepNumber": 2, "title": "Object Lifetime Management", "duration": 1, "summary": "Manage object lifecycle", "knowledgeAcquired": ["Reference counting and garbage collection", "Manual memory management", "RAII (Resource Acquisition Is Initialization)", "Disposable pattern implementation", "Weak references and circular dependencies"]},
+        {"stepNumber": 3, "title": "Resource Management Patterns", "duration": 1, "summary": "Handle resources efficiently", "knowledgeAcquired": ["Using statement and context managers", "Resource pooling patterns", "Lazy loading and caching", "Memory leak prevention", "Performance optimization for objects"]}
+      ]
+    },
+    {
+      "courseId": "1-015",
+      "courseNumber": 15,
+      "title": "Threading and Concurrency in OOP",
+      "duration": 3,
+      "description": "Design thread-safe object-oriented systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Thread Safety Fundamentals", "duration": 1, "summary": "Understand concurrency challenges", "knowledgeAcquired": ["Race conditions and thread safety", "Shared state problems", "Atomic operations", "Thread-safe design principles", "Immutable object patterns"]},
+        {"stepNumber": 2, "title": "Synchronization Patterns", "duration": 1, "summary": "Implement thread-safe objects", "knowledgeAcquired": ["Lock-based synchronization", "Monitor pattern implementation", "Producer-consumer patterns", "Read-write locks", "Lock-free programming basics"]},
+        {"stepNumber": 3, "title": "Concurrent Design Patterns", "duration": 1, "summary": "Design for concurrent access", "knowledgeAcquired": ["Active object pattern", "Thread-safe singleton variants", "Concurrent collections", "Actor model basics", "Message passing patterns"]}
+      ]
+    },
+    {
+      "courseId": "1-016",
+      "courseNumber": 16,
+      "title": "Testing Object-Oriented Code",
+      "duration": 3,
+      "description": "Test OOP systems effectively",
+      "steps": [
+        {"stepNumber": 1, "title": "Unit Testing for Objects", "duration": 1, "summary": "Test individual classes and methods", "knowledgeAcquired": ["Test class design patterns", "Setup and teardown methods", "Test data builders", "Parameterized testing", "Test naming conventions"]},
+        {"stepNumber": 2, "title": "Mocking and Test Doubles", "duration": 1, "summary": "Isolate objects under test", "knowledgeAcquired": ["Mock objects and stubs", "Dependency injection for testing", "Test spy pattern", "Fake object implementation", "Mock framework usage"]},
+        {"stepNumber": 3, "title": "Integration and System Testing", "duration": 1, "summary": "Test object interactions", "knowledgeAcquired": ["Integration testing strategies", "Contract testing", "End-to-end testing approaches", "Test environment setup", "Continuous testing practices"]}
+      ]
+    },
+    {
+      "courseId": "1-017",
+      "courseNumber": 17,
+      "title": "Refactoring Object-Oriented Code",
+      "duration": 3,
+      "description": "Improve existing OOP code structure",
+      "steps": [
+        {"stepNumber": 1, "title": "Code Smell Identification", "duration": 1, "summary": "Recognize problematic code patterns", "knowledgeAcquired": ["Common OOP code smells", "Large class and long method problems", "Feature envy and inappropriate intimacy", "Duplicate code identification", "God object anti-pattern"]},
+        {"stepNumber": 2, "title": "Refactoring Techniques", "duration": 1, "summary": "Apply systematic code improvements", "knowledgeAcquired": ["Extract method and class", "Move method and field", "Replace inheritance with delegation", "Strategy pattern refactoring", "Interface extraction techniques"]},
+        {"stepNumber": 3, "title": "Safe Refactoring Practices", "duration": 1, "summary": "Refactor without breaking functionality", "knowledgeAcquired": ["Test-driven refactoring", "Incremental refactoring strategies", "Version control for refactoring", "Refactoring tools and IDEs", "Code review for refactoring"]}
+      ]
+    },
+    {
+      "courseId": "1-018",
+      "courseNumber": 18,
+      "title": "Performance Optimization in OOP",
+      "duration": 3,
+      "description": "Optimize object-oriented application performance",
+      "steps": [
+        {"stepNumber": 1, "title": "Object Creation Optimization", "duration": 1, "summary": "Optimize object instantiation", "knowledgeAcquired": ["Object pooling strategies", "Flyweight pattern for memory efficiency", "Lazy loading and initialization", "Prototype pattern for cloning", "Factory caching techniques"]},
+        {"stepNumber": 2, "title": "Method and Inheritance Optimization", "duration": 1, "summary": "Optimize method calls and inheritance", "knowledgeAcquired": ["Virtual method call overhead", "Inline method optimization", "Inheritance vs composition performance", "Interface dispatch optimization", "Hot path identification"]},
+        {"stepNumber": 3, "title": "Memory and Cache Optimization", "duration": 1, "summary": "Optimize memory usage and access patterns", "knowledgeAcquired": ["Cache-friendly object layout", "Data locality optimization", "Memory allocation patterns", "Garbage collection tuning", "Profile-guided optimization"]}
+      ]
+    },
+    {
+      "courseId": "1-019",
+      "courseNumber": 19,
+      "title": "Enterprise Design Patterns",
+      "duration": 3,
+      "description": "Apply patterns for enterprise applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Access Patterns", "duration": 1, "summary": "Manage data access in enterprise systems", "knowledgeAcquired": ["Repository pattern implementation", "Data mapper pattern", "Active record pattern", "Unit of work pattern", "Query object pattern"]},
+        {"stepNumber": 2, "title": "Service Layer Patterns", "duration": 1, "summary": "Design service-oriented architectures", "knowledgeAcquired": ["Service layer pattern", "Transaction script pattern", "Domain service pattern", "Application service pattern", "Service locator vs dependency injection"]},
+        {"stepNumber": 3, "title": "Domain Logic Patterns", "duration": 1, "summary": "Organize business logic effectively", "knowledgeAcquired": ["Domain model pattern", "Transaction script pattern", "Table module pattern", "Service layer pattern", "Domain-driven design basics"]}
+      ]
+    },
+    {
+      "courseId": "1-020",
+      "courseNumber": 20,
+      "title": "Architectural Patterns and Styles",
+      "duration": 3,
+      "description": "Design large-scale object-oriented systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Layered Architecture", "duration": 1, "summary": "Organize code in logical layers", "knowledgeAcquired": ["Presentation layer design", "Business logic layer", "Data access layer", "Cross-cutting concerns", "Layer communication patterns"]},
+        {"stepNumber": 2, "title": "Hexagonal and Clean Architecture", "duration": 1, "summary": "Design testable and maintainable systems", "knowledgeAcquired": ["Hexagonal architecture principles", "Ports and adapters pattern", "Clean architecture layers", "Dependency rule enforcement", "Framework independence"]},
+        {"stepNumber": 3, "title": "Microservices and Modular Design", "duration": 1, "summary": "Design for scalability and modularity", "knowledgeAcquired": ["Microservices architecture principles", "Service boundaries definition", "Inter-service communication", "Modular monolith design", "Domain-driven design integration"]}
+      ]
+    },
+    {
+      "courseId": "1-021",
+      "courseNumber": 21,
+      "title": "Domain-Driven Design Fundamentals",
+      "duration": 3,
+      "description": "Model complex business domains effectively",
+      "steps": [
+        {"stepNumber": 1, "title": "Strategic Domain Modeling", "duration": 1, "summary": "Understand and model business domains", "knowledgeAcquired": ["Ubiquitous language development", "Bounded context identification", "Context mapping techniques", "Domain vs subdomain", "Core domain identification"]},
+        {"stepNumber": 2, "title": "Tactical Domain Modeling", "duration": 1, "summary": "Implement domain models in code", "knowledgeAcquired": ["Entity and value object design", "Aggregate pattern implementation", "Domain service design", "Repository pattern for aggregates", "Domain event handling"]},
+        {"stepNumber": 3, "title": "DDD Implementation Strategies", "duration": 1, "summary": "Apply DDD in real projects", "knowledgeAcquired": ["Aggregate design guidelines", "Domain model isolation", "Infrastructure concerns separation", "Domain model testing", "Refactoring toward deeper insight"]}
+      ]
+    },
+    {
+      "courseId": "1-022",
+      "courseNumber": 22,
+      "title": "Event-Driven Architecture",
+      "duration": 3,
+      "description": "Design systems around events and messaging",
+      "steps": [
+        {"stepNumber": 1, "title": "Event-Driven Fundamentals", "duration": 1, "summary": "Understand event-driven principles", "knowledgeAcquired": ["Event vs command distinction", "Event sourcing basics", "Publish-subscribe pattern", "Event store design", "Event schema evolution"]},
+        {"stepNumber": 2, "title": "Event Processing Patterns", "duration": 1, "summary": "Process events effectively", "knowledgeAcquired": ["Event handler design", "Saga pattern for transactions", "Event choreography vs orchestration", "Dead letter queues", "Event replay and recovery"]},
+        {"stepNumber": 3, "title": "CQRS and Event Sourcing", "duration": 1, "summary": "Separate read and write models", "knowledgeAcquired": ["Command Query Responsibility Segregation", "Event sourcing implementation", "Read model projection", "Eventual consistency handling", "Snapshot strategies"]}
+      ]
+    },
+    {
+      "courseId": "1-023",
+      "courseNumber": 23,
+      "title": "API Design and Integration Patterns",
+      "duration": 3,
+      "description": "Design object-oriented APIs and integrations",
+      "steps": [
+        {"stepNumber": 1, "title": "API Design Principles", "duration": 1, "summary": "Create well-designed APIs", "knowledgeAcquired": ["API design principles", "RESTful resource modeling", "API versioning strategies", "Error handling in APIs", "API documentation patterns"]},
+        {"stepNumber": 2, "title": "Integration Patterns", "duration": 1, "summary": "Integrate with external systems", "knowledgeAcquired": ["Adapter pattern for integration", "Anti-corruption layer", "Gateway pattern", "Circuit breaker pattern", "Retry and timeout strategies"]},
+        {"stepNumber": 3, "title": "API Evolution and Maintenance", "duration": 1, "summary": "Maintain APIs over time", "knowledgeAcquired": ["Backward compatibility strategies", "API deprecation patterns", "Breaking change management", "API testing strategies", "Performance monitoring"]}
+      ]
+    },
+    {
+      "courseId": "1-024",
+      "courseNumber": 24,
+      "title": "Security Patterns in OOP",
+      "duration": 3,
+      "description": "Implement security in object-oriented systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Authentication and Authorization", "duration": 1, "summary": "Secure object access", "knowledgeAcquired": ["Authentication patterns", "Role-based access control", "Permission-based authorization", "Security context pattern", "Principal and identity objects"]},
+        {"stepNumber": 2, "title": "Input Validation and Sanitization", "duration": 1, "summary": "Validate and sanitize data", "knowledgeAcquired": ["Input validation patterns", "Data sanitization techniques", "SQL injection prevention", "XSS prevention patterns", "Command injection prevention"]},
+        {"stepNumber": 3, "title": "Secure Communication Patterns", "duration": 1, "summary": "Secure inter-object communication", "knowledgeAcquired": ["Encrypted communication patterns", "Certificate validation", "Secure session management", "Token-based authentication", "API security patterns"]}
+      ]
+    },
+    {
+      "courseId": "1-025",
+      "courseNumber": 25,
+      "title": "Monitoring and Observability Patterns",
+      "duration": 3,
+      "description": "Design observable object-oriented systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Logging and Audit Patterns", "duration": 1, "summary": "Implement comprehensive logging", "knowledgeAcquired": ["Structured logging patterns", "Audit trail implementation", "Log aggregation strategies", "Sensitive data handling in logs", "Performance impact of logging"]},
+        {"stepNumber": 2, "title": "Metrics and Monitoring", "duration": 1, "summary": "Monitor system health and performance", "knowledgeAcquired": ["Metrics collection patterns", "Health check implementation", "Performance counters", "Alerting strategies", "Dashboard design principles"]},
+        {"stepNumber": 3, "title": "Distributed Tracing", "duration": 1, "summary": "Trace requests across objects and services", "knowledgeAcquired": ["Correlation ID patterns", "Distributed tracing implementation", "Request context propagation", "Trace sampling strategies", "Observability-driven development"]}
+      ]
+    },
+    {
+      "courseId": "1-026",
+      "courseNumber": 26,
+      "title": "Configuration and Deployment Patterns",
+      "duration": 3,
+      "description": "Configure and deploy OOP applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Configuration Management", "duration": 1, "summary": "Manage application configuration", "knowledgeAcquired": ["Configuration object patterns", "Environment-specific configuration", "Configuration injection patterns", "Configuration validation", "Runtime configuration updates"]},
+        {"stepNumber": 2, "title": "Deployment Patterns", "duration": 1, "summary": "Deploy applications effectively", "knowledgeAcquired": ["Blue-green deployment", "Canary deployment patterns", "Rolling deployment strategies", "Database migration patterns", "Zero-downtime deployment"]},
+        {"stepNumber": 3, "title": "Environment Management", "duration": 1, "summary": "Manage multiple environments", "knowledgeAcquired": ["Environment parity principles", "Configuration management across environments", "Feature toggles and flags", "Environment-specific testing", "Production monitoring"]}
+      ]
+    },
+    {
+      "courseId": "1-027",
+      "courseNumber": 27,
+      "title": "OOP Refactoring Project - Legacy System Modernization",
+      "duration": 2,
+      "description": "Apply OOP principles to refactor a legacy system",
+      "steps": [
+        {"stepNumber": 1, "title": "Legacy System Analysis and Design", "duration": 1, "summary": "Analyze legacy code and plan refactoring", "knowledgeAcquired": ["Legacy code analysis techniques", "Refactoring strategy planning", "Risk assessment for refactoring", "Incremental refactoring approach", "Design pattern identification opportunities"]},
+        {"stepNumber": 2, "title": "Implementation and Pattern Application", "duration": 1, "summary": "Refactor using OOP principles and patterns", "knowledgeAcquired": ["SOLID principles application", "Design pattern implementation", "Code quality improvement", "Test-driven refactoring", "Documentation and knowledge transfer"]}
+      ]
+    }
+  ]
+}

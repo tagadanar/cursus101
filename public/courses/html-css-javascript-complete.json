@@ -1,0 +1,331 @@
+{
+  "moduleId": "s2-m1",
+  "moduleName": "HTML/CSS/JavaScript (Frontend Fundamentals)",
+  "totalHours": 80,
+  "overview": "Master frontend web development from the ground up. Learn HTML structure, CSS styling, JavaScript programming, and modern web development practices to build responsive, interactive web applications.",
+  "courses": [
+    {
+      "courseId": "1-001",
+      "courseNumber": 1,
+      "title": "HTML Fundamentals and Document Structure",
+      "duration": 3,
+      "description": "Learn HTML basics and semantic document structure",
+      "steps": [
+        {"stepNumber": 1, "title": "HTML Basics and Syntax", "duration": 1, "summary": "Understand HTML syntax and basic elements", "knowledgeAcquired": ["HTML document structure", "Basic HTML syntax and rules", "HTML5 semantic elements", "Proper nesting and hierarchy", "HTML validation and best practices"]},
+        {"stepNumber": 2, "title": "Text and Content Elements", "duration": 1, "summary": "Master text formatting and content markup", "knowledgeAcquired": ["Headings and paragraphs", "Text formatting elements (strong, em, etc.)", "Lists (ordered, unordered, definition)", "Blockquotes and citations", "Code and preformatted text"]},
+        {"stepNumber": 3, "title": "Links and Navigation", "duration": 1, "summary": "Create navigation and linking systems", "knowledgeAcquired": ["Anchor tags and href attributes", "Internal and external links", "Fragment identifiers and bookmarks", "Link accessibility best practices", "Navigation structure planning"]}
+      ]
+    },
+    {
+      "courseId": "1-002",
+      "courseNumber": 2,
+      "title": "HTML Forms and User Input",
+      "duration": 3,
+      "description": "Create interactive forms for user data collection",
+      "steps": [
+        {"stepNumber": 1, "title": "Form Structure and Elements", "duration": 1, "summary": "Build basic form structures", "knowledgeAcquired": ["Form element and attributes", "Input types and their uses", "Labels and form accessibility", "Fieldsets and legends", "Form submission methods"]},
+        {"stepNumber": 2, "title": "Advanced Input Types", "duration": 1, "summary": "Implement modern HTML5 input types", "knowledgeAcquired": ["HTML5 input types (email, tel, date, etc.)", "Input validation attributes", "Placeholder and pattern attributes", "Required fields and validation", "Custom validation messages"]},
+        {"stepNumber": 3, "title": "Form Controls and Interaction", "duration": 1, "summary": "Add interactive form elements", "knowledgeAcquired": ["Select dropdowns and options", "Radio buttons and checkboxes", "Textareas and multi-line input", "Buttons and form submission", "Form data processing basics"]}
+      ]
+    },
+    {
+      "courseId": "1-003",
+      "courseNumber": 3,
+      "title": "HTML Tables and Data Display",
+      "duration": 3,
+      "description": "Present tabular data effectively with HTML tables",
+      "steps": [
+        {"stepNumber": 1, "title": "Basic Table Structure", "duration": 1, "summary": "Create well-structured data tables", "knowledgeAcquired": ["Table, thead, tbody, tfoot elements", "Table rows and cells (tr, td, th)", "Table headers and scope attributes", "Table captions and summaries", "Accessibility considerations for tables"]},
+        {"stepNumber": 2, "title": "Advanced Table Features", "duration": 1, "summary": "Implement complex table functionality", "knowledgeAcquired": ["Colspan and rowspan attributes", "Column groups and styling", "Sortable and responsive tables", "Table data relationships", "Performance considerations for large tables"]},
+        {"stepNumber": 3, "title": "Alternative Data Presentation", "duration": 1, "summary": "Learn when and how to replace tables", "knowledgeAcquired": ["When to use tables vs other elements", "CSS Grid and Flexbox alternatives", "Mobile-friendly data presentation", "Progressive enhancement for tables", "Data visualization considerations"]}
+      ]
+    },
+    {
+      "courseId": "1-004",
+      "courseNumber": 4,
+      "title": "Multimedia and Embedded Content",
+      "duration": 3,
+      "description": "Integrate images, audio, video, and other media",
+      "steps": [
+        {"stepNumber": 1, "title": "Images and Graphics", "duration": 1, "summary": "Optimize and display images effectively", "knowledgeAcquired": ["Image formats and optimization", "Alt text and accessibility", "Responsive images with srcset", "Figure and figcaption elements", "Image lazy loading techniques"]},
+        {"stepNumber": 2, "title": "Audio and Video Elements", "duration": 1, "summary": "Embed multimedia content", "knowledgeAcquired": ["HTML5 audio and video elements", "Media controls and attributes", "Multiple source formats", "Accessibility for multimedia", "Video poster images and thumbnails"]},
+        {"stepNumber": 3, "title": "Embedded Content and iframes", "duration": 1, "summary": "Integrate external content safely", "knowledgeAcquired": ["Iframe usage and security", "Embedding maps and social media", "Object and embed elements", "Cross-origin considerations", "Performance impact of embedded content"]}
+      ]
+    },
+    {
+      "courseId": "1-005",
+      "courseNumber": 5,
+      "title": "CSS Fundamentals and Syntax",
+      "duration": 3,
+      "description": "Learn CSS basics and styling principles",
+      "steps": [
+        {"stepNumber": 1, "title": "CSS Syntax and Selectors", "duration": 1, "summary": "Master CSS syntax and targeting elements", "knowledgeAcquired": ["CSS syntax and rule structure", "Element, class, and ID selectors", "Attribute and pseudo selectors", "Combinator selectors", "Selector specificity and inheritance"]},
+        {"stepNumber": 2, "title": "CSS Properties and Values", "duration": 1, "summary": "Understand CSS properties and value types", "knowledgeAcquired": ["Text and font properties", "Color and background properties", "Box model properties", "Display and positioning properties", "CSS units and value types"]},
+        {"stepNumber": 3, "title": "CSS Integration Methods", "duration": 1, "summary": "Learn different ways to apply CSS", "knowledgeAcquired": ["Inline, internal, and external CSS", "CSS imports and organization", "Media queries basics", "CSS cascade and inheritance", "CSS validation and debugging"]}
+      ]
+    },
+    {
+      "courseId": "1-006",
+      "courseNumber": 6,
+      "title": "CSS Box Model and Layout Basics",
+      "duration": 3,
+      "description": "Understand CSS box model and basic layout concepts",
+      "steps": [
+        {"stepNumber": 1, "title": "Box Model Deep Dive", "duration": 1, "summary": "Master the CSS box model", "knowledgeAcquired": ["Content, padding, border, margin", "Box-sizing property", "Collapsing margins", "Border styles and properties", "Outline vs border differences"]},
+        {"stepNumber": 2, "title": "Display and Positioning", "duration": 1, "summary": "Control element display and positioning", "knowledgeAcquired": ["Display property values", "Static, relative, absolute, fixed positioning", "Z-index and stacking context", "Float and clear properties", "Overflow and clipping"]},
+        {"stepNumber": 3, "title": "Width, Height, and Sizing", "duration": 1, "summary": "Control element dimensions effectively", "knowledgeAcquired": ["Width and height properties", "Min and max dimensions", "Percentage vs fixed sizing", "Viewport units (vw, vh)", "Aspect ratio considerations"]}
+      ]
+    },
+    {
+      "courseId": "1-007",
+      "courseNumber": 7,
+      "title": "CSS Typography and Text Styling",
+      "duration": 3,
+      "description": "Master text styling and typography principles",
+      "steps": [
+        {"stepNumber": 1, "title": "Font Properties and Web Fonts", "duration": 1, "summary": "Style text with fonts and typography", "knowledgeAcquired": ["Font family, size, and weight", "Web fonts and @font-face", "Google Fonts integration", "Font loading optimization", "Fallback font stacks"]},
+        {"stepNumber": 2, "title": "Text Layout and Spacing", "duration": 1, "summary": "Control text flow and spacing", "knowledgeAcquired": ["Line height and letter spacing", "Text alignment and justification", "Text indent and transformation", "White space and word wrapping", "Text overflow and ellipsis"]},
+        {"stepNumber": 3, "title": "Advanced Typography", "duration": 1, "summary": "Implement professional typography", "knowledgeAcquired": ["Typography hierarchy and scale", "Responsive typography", "Text shadows and effects", "CSS text decoration", "Reading optimization techniques"]}
+      ]
+    },
+    {
+      "courseId": "1-008",
+      "courseNumber": 8,
+      "title": "CSS Colors and Backgrounds",
+      "duration": 3,
+      "description": "Master color theory and background styling",
+      "steps": [
+        {"stepNumber": 1, "title": "Color Systems and Values", "duration": 1, "summary": "Understand CSS color systems", "knowledgeAcquired": ["Color keywords and hex values", "RGB and HSL color systems", "Alpha transparency and RGBA/HSLA", "CSS custom properties for colors", "Color accessibility and contrast"]},
+        {"stepNumber": 2, "title": "Background Properties", "duration": 1, "summary": "Style element backgrounds effectively", "knowledgeAcquired": ["Background color and images", "Background position and repeat", "Background size and attachment", "Multiple background layers", "Background clipping and origin"]},
+        {"stepNumber": 3, "title": "Gradients and Advanced Backgrounds", "duration": 1, "summary": "Create complex background effects", "knowledgeAcquired": ["Linear and radial gradients", "Gradient color stops and directions", "Background blend modes", "CSS patterns with gradients", "Performance considerations for backgrounds"]}
+      ]
+    },
+    {
+      "courseId": "1-009",
+      "courseNumber": 9,
+      "title": "CSS Flexbox Layout System",
+      "duration": 3,
+      "description": "Master modern flexible layout with Flexbox",
+      "steps": [
+        {"stepNumber": 1, "title": "Flexbox Fundamentals", "duration": 1, "summary": "Understand Flexbox container and items", "knowledgeAcquired": ["Flex container and flex items", "Main axis and cross axis", "Flex direction property", "Flex wrap and flow", "Browser support and fallbacks"]},
+        {"stepNumber": 2, "title": "Flex Container Properties", "duration": 1, "summary": "Control flex container behavior", "knowledgeAcquired": ["Justify-content for main axis", "Align-items for cross axis", "Align-content for wrapped lines", "Gap property for spacing", "Flex container sizing"]},
+        {"stepNumber": 3, "title": "Flex Item Properties", "duration": 1, "summary": "Control individual flex item behavior", "knowledgeAcquired": ["Flex-grow, flex-shrink, flex-basis", "Align-self for individual alignment", "Order property for visual reordering", "Flex shorthand property", "Common flexbox patterns and solutions"]}
+      ]
+    },
+    {
+      "courseId": "1-010",
+      "courseNumber": 10,
+      "title": "CSS Grid Layout System",
+      "duration": 3,
+      "description": "Create complex layouts with CSS Grid",
+      "steps": [
+        {"stepNumber": 1, "title": "Grid Container Setup", "duration": 1, "summary": "Establish grid containers and structure", "knowledgeAcquired": ["Grid container and grid items", "Grid tracks, lines, and areas", "Grid template columns and rows", "Implicit vs explicit grids", "Grid terminology and concepts"]},
+        {"stepNumber": 2, "title": "Grid Item Placement", "duration": 1, "summary": "Position items within the grid", "knowledgeAcquired": ["Grid line positioning", "Grid area assignment", "Grid span and sizing", "Grid item alignment", "Overlapping grid items"]},
+        {"stepNumber": 3, "title": "Advanced Grid Techniques", "duration": 1, "summary": "Implement complex grid layouts", "knowledgeAcquired": ["Named grid lines and areas", "Repeat function and auto-fit/fill", "Fractional units (fr)", "Grid gaps and spacing", "Responsive grid layouts"]}
+      ]
+    },
+    {
+      "courseId": "1-011",
+      "courseNumber": 11,
+      "title": "Responsive Web Design Principles",
+      "duration": 3,
+      "description": "Create websites that work on all devices",
+      "steps": [
+        {"stepNumber": 1, "title": "Viewport and Mobile-First Design", "duration": 1, "summary": "Understand responsive design foundations", "knowledgeAcquired": ["Viewport meta tag", "Mobile-first design approach", "Progressive enhancement", "Device pixel ratios", "Touch-friendly interface design"]},
+        {"stepNumber": 2, "title": "Media Queries and Breakpoints", "duration": 1, "summary": "Implement responsive breakpoints", "knowledgeAcquired": ["Media query syntax and features", "Common breakpoint strategies", "Orientation and device targeting", "Print and other media types", "Container queries introduction"]},
+        {"stepNumber": 3, "title": "Responsive Images and Media", "duration": 1, "summary": "Optimize media for different devices", "knowledgeAcquired": ["Responsive image techniques", "Picture element and art direction", "Video responsiveness", "Icon systems and scalability", "Performance optimization for mobile"]}
+      ]
+    },
+    {
+      "courseId": "1-012",
+      "courseNumber": 12,
+      "title": "CSS Animations and Transitions",
+      "duration": 3,
+      "description": "Add smooth animations and interactions",
+      "steps": [
+        {"stepNumber": 1, "title": "CSS Transitions", "duration": 1, "summary": "Create smooth property changes", "knowledgeAcquired": ["Transition property and syntax", "Transition timing functions", "Transition delays and duration", "Animatable CSS properties", "Performance considerations for transitions"]},
+        {"stepNumber": 2, "title": "CSS Animations and Keyframes", "duration": 1, "summary": "Build complex animations", "knowledgeAcquired": ["Keyframe animations", "Animation properties and controls", "Animation timing and iteration", "Animation fill modes", "Animation performance optimization"]},
+        {"stepNumber": 3, "title": "Transform and Advanced Effects", "duration": 1, "summary": "Apply transformations and effects", "knowledgeAcquired": ["2D and 3D transforms", "Transform origin and perspective", "Filters and visual effects", "Will-change property for optimization", "Animation accessibility considerations"]}
+      ]
+    },
+    {
+      "courseId": "1-013",
+      "courseNumber": 13,
+      "title": "JavaScript Fundamentals and Syntax",
+      "duration": 3,
+      "description": "Learn JavaScript programming basics",
+      "steps": [
+        {"stepNumber": 1, "title": "JavaScript Syntax and Variables", "duration": 1, "summary": "Master basic JavaScript syntax", "knowledgeAcquired": ["JavaScript syntax and statements", "Variable declaration (var, let, const)", "Data types and type checking", "Hoisting and scope concepts", "Naming conventions and best practices"]},
+        {"stepNumber": 2, "title": "Operators and Expressions", "duration": 1, "summary": "Work with operators and expressions", "knowledgeAcquired": ["Arithmetic and assignment operators", "Comparison and logical operators", "String concatenation and template literals", "Ternary operator and short-circuiting", "Operator precedence and associativity"]},
+        {"stepNumber": 3, "title": "Comments and Code Organization", "duration": 1, "summary": "Write maintainable JavaScript code", "knowledgeAcquired": ["Single-line and multi-line comments", "JSDoc documentation style", "Code formatting and style guides", "Error handling basics", "Debugging with console methods"]}
+      ]
+    },
+    {
+      "courseId": "1-014",
+      "courseNumber": 14,
+      "title": "JavaScript Data Types and Structures",
+      "duration": 3,
+      "description": "Master JavaScript data types and collections",
+      "steps": [
+        {"stepNumber": 1, "title": "Primitive Data Types", "duration": 1, "summary": "Understand JavaScript primitive types", "knowledgeAcquired": ["Numbers and numeric operations", "Strings and string methods", "Booleans and truthy/falsy values", "Null and undefined differences", "Symbol primitive type"]},
+        {"stepNumber": 2, "title": "Arrays and Array Methods", "duration": 1, "summary": "Work with arrays and collections", "knowledgeAcquired": ["Array creation and indexing", "Array methods (push, pop, shift, unshift)", "Array iteration methods", "Array searching and filtering", "Multi-dimensional arrays"]},
+        {"stepNumber": 3, "title": "Objects and Object Methods", "duration": 1, "summary": "Create and manipulate objects", "knowledgeAcquired": ["Object literal syntax", "Property access and modification", "Object methods and this keyword", "Object.keys, values, entries", "Object destructuring basics"]}
+      ]
+    },
+    {
+      "courseId": "1-015",
+      "courseNumber": 15,
+      "title": "JavaScript Control Flow and Logic",
+      "duration": 3,
+      "description": "Implement program logic and control structures",
+      "steps": [
+        {"stepNumber": 1, "title": "Conditional Statements", "duration": 1, "summary": "Control program flow with conditions", "knowledgeAcquired": ["If, else if, else statements", "Switch statements and cases", "Conditional operator (ternary)", "Logical operators in conditions", "Complex condition evaluation"]},
+        {"stepNumber": 2, "title": "Loops and Iteration", "duration": 1, "summary": "Repeat code execution efficiently", "knowledgeAcquired": ["For loops and variations", "While and do-while loops", "For...in and for...of loops", "Loop control (break, continue)", "Nested loops and performance"]},
+        {"stepNumber": 3, "title": "Error Handling", "duration": 1, "summary": "Handle errors gracefully", "knowledgeAcquired": ["Try, catch, finally blocks", "Throwing custom errors", "Error types and properties", "Debugging techniques", "Best practices for error handling"]}
+      ]
+    },
+    {
+      "courseId": "1-016",
+      "courseNumber": 16,
+      "title": "JavaScript Functions and Scope",
+      "duration": 3,
+      "description": "Master function creation and scope concepts",
+      "steps": [
+        {"stepNumber": 1, "title": "Function Declaration and Expression", "duration": 1, "summary": "Create and call functions", "knowledgeAcquired": ["Function declaration syntax", "Function expressions and variables", "Arrow function syntax", "Function parameters and arguments", "Return statements and values"]},
+        {"stepNumber": 2, "title": "Scope and Closures", "duration": 1, "summary": "Understand variable scope and closures", "knowledgeAcquired": ["Global and local scope", "Function scope vs block scope", "Lexical scoping rules", "Closures and their uses", "Immediately Invoked Function Expressions (IIFE)"]},
+        {"stepNumber": 3, "title": "Advanced Function Concepts", "duration": 1, "summary": "Work with advanced function features", "knowledgeAcquired": ["Higher-order functions", "Callback functions", "Function methods (call, apply, bind)", "Rest and spread parameters", "Default parameter values"]}
+      ]
+    },
+    {
+      "courseId": "1-017",
+      "courseNumber": 17,
+      "title": "DOM Manipulation Fundamentals",
+      "duration": 3,
+      "description": "Interact with HTML elements using JavaScript",
+      "steps": [
+        {"stepNumber": 1, "title": "DOM Selection and Navigation", "duration": 1, "summary": "Find and navigate DOM elements", "knowledgeAcquired": ["getElementById and querySelector", "getElementsByClassName and TagName", "Parent, child, and sibling navigation", "NodeList vs HTMLCollection", "Element vs Node differences"]},
+        {"stepNumber": 2, "title": "DOM Content Manipulation", "duration": 1, "summary": "Modify element content and attributes", "knowledgeAcquired": ["innerHTML vs textContent", "Attribute manipulation", "Data attributes", "Class list manipulation", "Style property modification"]},
+        {"stepNumber": 3, "title": "DOM Structure Modification", "duration": 1, "summary": "Create, remove, and restructure elements", "knowledgeAcquired": ["Creating new elements", "Appending and inserting elements", "Removing and replacing elements", "Cloning elements", "Document fragments for performance"]}
+      ]
+    },
+    {
+      "courseId": "1-018",
+      "courseNumber": 18,
+      "title": "JavaScript Event Handling",
+      "duration": 3,
+      "description": "Handle user interactions and browser events",
+      "steps": [
+        {"stepNumber": 1, "title": "Event Fundamentals", "duration": 1, "summary": "Understand event-driven programming", "knowledgeAcquired": ["Event types and categories", "Event listeners and handlers", "Event object properties", "Event target and currentTarget", "Preventing default behavior"]},
+        {"stepNumber": 2, "title": "Mouse and Keyboard Events", "duration": 1, "summary": "Handle user input events", "knowledgeAcquired": ["Click, mouseover, mouseout events", "Keyboard events and key codes", "Focus and blur events", "Input and change events", "Event coordinates and modifiers"]},
+        {"stepNumber": 3, "title": "Event Propagation and Delegation", "duration": 1, "summary": "Manage event flow and delegation", "knowledgeAcquired": ["Event bubbling and capturing", "stopPropagation and stopImmediatePropagation", "Event delegation patterns", "Custom events", "Performance considerations for events"]}
+      ]
+    },
+    {
+      "courseId": "1-019",
+      "courseNumber": 19,
+      "title": "JavaScript Form Validation and Interaction",
+      "duration": 3,
+      "description": "Enhance forms with JavaScript validation",
+      "steps": [
+        {"stepNumber": 1, "title": "Form Element Access", "duration": 1, "summary": "Access and manipulate form elements", "knowledgeAcquired": ["Form and form element selection", "Input value access and modification", "Form element types and properties", "Radio button and checkbox handling", "Select element manipulation"]},
+        {"stepNumber": 2, "title": "Client-Side Validation", "duration": 1, "summary": "Implement custom form validation", "knowledgeAcquired": ["Validation functions and patterns", "Real-time validation feedback", "Custom validation messages", "Validation state management", "Accessibility in form validation"]},
+        {"stepNumber": 3, "title": "Form Submission and Processing", "duration": 1, "summary": "Handle form submission events", "knowledgeAcquired": ["Form submit event handling", "Preventing default submission", "Form data collection and formatting", "AJAX form submission basics", "User feedback during form processing"]}
+      ]
+    },
+    {
+      "courseId": "1-020",
+      "courseNumber": 20,
+      "title": "JavaScript Browser APIs",
+      "duration": 3,
+      "description": "Utilize browser-provided JavaScript APIs",
+      "steps": [
+        {"stepNumber": 1, "title": "Local Storage and Session Storage", "duration": 1, "summary": "Store data in the browser", "knowledgeAcquired": ["localStorage vs sessionStorage", "Setting and getting stored data", "Storage events and limitations", "Data serialization (JSON)", "Storage quota and management"]},
+        {"stepNumber": 2, "title": "Timers and Intervals", "duration": 1, "summary": "Control timing and scheduling", "knowledgeAcquired": ["setTimeout and setInterval", "Clearing timers and intervals", "Timer precision and limitations", "Animation with timers", "Performance considerations"]},
+        {"stepNumber": 3, "title": "Location and History APIs", "duration": 1, "summary": "Work with URL and browser history", "knowledgeAcquired": ["Window.location properties", "URL manipulation", "History API basics", "Query parameters handling", "Hash-based navigation"]}
+      ]
+    },
+    {
+      "courseId": "1-021",
+      "courseNumber": 21,
+      "title": "Asynchronous JavaScript Basics",
+      "duration": 3,
+      "description": "Handle asynchronous operations in JavaScript",
+      "steps": [
+        {"stepNumber": 1, "title": "Understanding Asynchronous Programming", "duration": 1, "summary": "Learn async concepts and patterns", "knowledgeAcquired": ["Synchronous vs asynchronous code", "Event loop and call stack", "Callback functions", "Callback hell and solutions", "Non-blocking code patterns"]},
+        {"stepNumber": 2, "title": "Promises and Promise Chains", "duration": 1, "summary": "Work with JavaScript Promises", "knowledgeAcquired": ["Promise creation and usage", "Promise.then and Promise.catch", "Promise chaining", "Promise.all and Promise.race", "Error handling in promises"]},
+        {"stepNumber": 3, "title": "Fetch API for HTTP Requests", "duration": 1, "summary": "Make HTTP requests with Fetch", "knowledgeAcquired": ["Fetch API basics", "Request and response objects", "Handling JSON data", "Error handling in fetch", "CORS and request headers"]}
+      ]
+    },
+    {
+      "courseId": "1-022",
+      "courseNumber": 22,
+      "title": "CSS Framework Integration",
+      "duration": 3,
+      "description": "Work with CSS frameworks and component libraries",
+      "steps": [
+        {"stepNumber": 1, "title": "CSS Framework Concepts", "duration": 1, "summary": "Understand CSS framework principles", "knowledgeAcquired": ["Framework vs custom CSS", "Grid systems and utilities", "Component-based design", "Framework customization", "Performance implications"]},
+        {"stepNumber": 2, "title": "Bootstrap Integration", "duration": 1, "summary": "Use Bootstrap for rapid development", "knowledgeAcquired": ["Bootstrap grid system", "Bootstrap components", "Bootstrap utilities", "Customizing Bootstrap", "Bootstrap JavaScript components"]},
+        {"stepNumber": 3, "title": "Modern CSS Methodologies", "duration": 1, "summary": "Apply CSS organization methodologies", "knowledgeAcquired": ["BEM methodology", "CSS Modules approach", "Utility-first CSS", "Component architecture", "CSS-in-JS concepts"]}
+      ]
+    },
+    {
+      "courseId": "1-023",
+      "courseNumber": 23,
+      "title": "Web Performance Optimization",
+      "duration": 3,
+      "description": "Optimize frontend performance and loading speed",
+      "steps": [
+        {"stepNumber": 1, "title": "Loading Performance", "duration": 1, "summary": "Optimize initial page loading", "knowledgeAcquired": ["Critical rendering path", "Resource minification", "Image optimization strategies", "Font loading optimization", "CSS and JavaScript delivery"]},
+        {"stepNumber": 2, "title": "Runtime Performance", "duration": 1, "summary": "Optimize JavaScript execution", "knowledgeAcquired": ["JavaScript performance profiling", "DOM manipulation optimization", "Event delegation efficiency", "Memory leak prevention", "Animation performance"]},
+        {"stepNumber": 3, "title": "Caching and Progressive Enhancement", "duration": 1, "summary": "Implement caching and enhancement strategies", "knowledgeAcquired": ["Browser caching strategies", "Progressive enhancement principles", "Graceful degradation", "Service worker basics", "Performance monitoring tools"]}
+      ]
+    },
+    {
+      "courseId": "1-024",
+      "courseNumber": 24,
+      "title": "Web Accessibility and Standards",
+      "duration": 3,
+      "description": "Build accessible and standards-compliant websites",
+      "steps": [
+        {"stepNumber": 1, "title": "Accessibility Fundamentals", "duration": 1, "summary": "Understand web accessibility principles", "knowledgeAcquired": ["WCAG guidelines overview", "Semantic HTML importance", "Screen reader compatibility", "Keyboard navigation support", "Color contrast and visual design"]},
+        {"stepNumber": 2, "title": "ARIA and Advanced Accessibility", "duration": 1, "summary": "Implement advanced accessibility features", "knowledgeAcquired": ["ARIA roles and attributes", "Live regions and announcements", "Complex widget accessibility", "Focus management", "Testing with accessibility tools"]},
+        {"stepNumber": 3, "title": "Web Standards and Validation", "duration": 1, "summary": "Ensure standards compliance", "knowledgeAcquired": ["HTML and CSS validation", "Cross-browser compatibility", "Progressive enhancement", "Web standards organizations", "Future-proofing techniques"]}
+      ]
+    },
+    {
+      "courseId": "1-025",
+      "courseNumber": 25,
+      "title": "Development Tools and Workflow",
+      "duration": 3,
+      "description": "Master frontend development tools and workflows",
+      "steps": [
+        {"stepNumber": 1, "title": "Browser Developer Tools", "duration": 1, "summary": "Master browser debugging tools", "knowledgeAcquired": ["Elements and styles inspection", "Console debugging techniques", "Network panel analysis", "Performance profiling", "Mobile device simulation"]},
+        {"stepNumber": 2, "title": "Code Editors and Extensions", "duration": 1, "summary": "Optimize development environment", "knowledgeAcquired": ["Code editor features and shortcuts", "Syntax highlighting and IntelliSense", "Extensions for frontend development", "Code formatting and linting", "Live reload and hot reloading"]},
+        {"stepNumber": 3, "title": "Version Control for Frontend", "duration": 1, "summary": "Manage frontend project versions", "knowledgeAcquired": ["Git for frontend projects", ".gitignore for web projects", "Branching strategies for features", "Collaboration workflows", "Code review best practices"]}
+      ]
+    },
+    {
+      "courseId": "1-026",
+      "courseNumber": 26,
+      "title": "Testing and Quality Assurance",
+      "duration": 3,
+      "description": "Test frontend applications for quality and reliability",
+      "steps": [
+        {"stepNumber": 1, "title": "Manual Testing Strategies", "duration": 1, "summary": "Perform comprehensive manual testing", "knowledgeAcquired": ["Cross-browser testing", "Responsive design testing", "Accessibility testing", "User experience testing", "Performance testing"]},
+        {"stepNumber": 2, "title": "Automated Testing Introduction", "duration": 1, "summary": "Introduction to automated testing", "knowledgeAcquired": ["Unit testing concepts", "Integration testing basics", "End-to-end testing overview", "Testing frameworks introduction", "Test-driven development principles"]},
+        {"stepNumber": 3, "title": "Quality Assurance Practices", "duration": 1, "summary": "Implement QA processes", "knowledgeAcquired": ["Code review processes", "Documentation standards", "Bug tracking and reporting", "Continuous integration basics", "Quality metrics and monitoring"]}
+      ]
+    },
+    {
+      "courseId": "1-027",
+      "courseNumber": 27,
+      "title": "Portfolio Project - Responsive Website",
+      "duration": 2,
+      "description": "Build a complete responsive website showcasing frontend skills",
+      "steps": [
+        {"stepNumber": 1, "title": "Project Planning and Design", "duration": 1, "summary": "Plan and design your portfolio website", "knowledgeAcquired": ["Project scope and requirements", "Wireframing and prototyping", "Design system creation", "Content strategy", "Technical architecture planning"]},
+        {"stepNumber": 2, "title": "Implementation and Optimization", "duration": 1, "summary": "Build and optimize your website", "knowledgeAcquired": ["Semantic HTML structure", "Responsive CSS implementation", "Interactive JavaScript features", "Performance optimization", "Accessibility implementation"]}
+      ]
+    }
+  ]
+}

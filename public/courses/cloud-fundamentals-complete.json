@@ -1,0 +1,248 @@
+{
+  "moduleId": "s3-m4",
+  "moduleName": "Cloud Fundamentals",
+  "totalHours": 60,
+  "overview": "Master cloud computing fundamentals and learn to deploy scalable applications on major cloud platforms. Understand cloud service models, architecture patterns, and cost optimization. Gain hands-on experience with AWS/GCP services for compute, storage, networking, and deployment.",
+  "courses": [
+    {
+      "courseId": "4-001",
+      "courseNumber": 1,
+      "title": "Cloud Computing Fundamentals",
+      "duration": 3,
+      "description": "Understand cloud computing concepts and service models",
+      "steps": [
+        {"stepNumber": 1, "title": "Cloud Service Models", "duration": 1, "summary": "Learn IaaS, PaaS, and SaaS models", "knowledgeAcquired": ["Infrastructure as a Service (IaaS) concepts", "Platform as a Service (PaaS) benefits", "Software as a Service (SaaS) examples", "Service model comparison", "Use case selection criteria"]},
+        {"stepNumber": 2, "title": "Cloud Deployment Models", "duration": 1, "summary": "Understand different cloud deployments", "knowledgeAcquired": ["Public cloud characteristics", "Private cloud use cases", "Hybrid cloud architecture", "Multi-cloud strategies", "Edge computing concepts"]},
+        {"stepNumber": 3, "title": "Cloud Benefits and Challenges", "duration": 1, "summary": "Evaluate cloud adoption", "knowledgeAcquired": ["Scalability and elasticity", "Cost optimization opportunities", "Security considerations", "Vendor lock-in risks", "Compliance requirements"]}
+      ]
+    },
+    {
+      "courseId": "4-002",
+      "courseNumber": 2,
+      "title": "Cloud Architecture Principles",
+      "duration": 3,
+      "description": "Design resilient and scalable cloud architectures",
+      "steps": [
+        {"stepNumber": 1, "title": "Well-Architected Framework", "duration": 1, "summary": "Apply cloud architecture principles", "knowledgeAcquired": ["Operational excellence pillar", "Security pillar fundamentals", "Reliability pillar concepts", "Performance efficiency", "Cost optimization strategies"]},
+        {"stepNumber": 2, "title": "Scalability and Elasticity", "duration": 1, "summary": "Design for dynamic scaling", "knowledgeAcquired": ["Horizontal vs vertical scaling", "Auto-scaling principles", "Load balancing strategies", "Resource provisioning", "Performance monitoring"]},
+        {"stepNumber": 3, "title": "Fault Tolerance and Resilience", "duration": 1, "summary": "Build resilient cloud systems", "knowledgeAcquired": ["Failure domain isolation", "Redundancy patterns", "Disaster recovery planning", "Backup strategies", "Circuit breaker patterns"]}
+      ]
+    },
+    {
+      "courseId": "4-003",
+      "courseNumber": 3,
+      "title": "AWS Core Services Introduction",
+      "duration": 3,
+      "description": "Get started with Amazon Web Services core services",
+      "steps": [
+        {"stepNumber": 1, "title": "AWS Global Infrastructure", "duration": 1, "summary": "Understand AWS infrastructure", "knowledgeAcquired": ["AWS regions and availability zones", "Edge locations and CloudFront", "Local zones concept", "Infrastructure selection criteria", "Latency optimization"]},
+        {"stepNumber": 2, "title": "AWS Account and IAM Basics", "duration": 1, "summary": "Secure AWS account access", "knowledgeAcquired": ["AWS account setup", "IAM users and groups", "Roles and policies", "Multi-factor authentication", "Security best practices"]},
+        {"stepNumber": 3, "title": "AWS Management Console", "duration": 1, "summary": "Navigate AWS services", "knowledgeAcquired": ["Console navigation", "Service organization", "Billing and cost management", "Support resources", "Documentation access"]}
+      ]
+    },
+    {
+      "courseId": "4-004",
+      "courseNumber": 4,
+      "title": "Compute Services - EC2 and Containers",
+      "duration": 3,
+      "description": "Deploy and manage compute resources in the cloud",
+      "steps": [
+        {"stepNumber": 1, "title": "EC2 Instance Management", "duration": 1, "summary": "Launch and manage virtual machines", "knowledgeAcquired": ["Instance types and sizing", "AMI selection and creation", "Security groups configuration", "Key pair management", "Instance lifecycle"]},
+        {"stepNumber": 2, "title": "Container Services", "duration": 1, "summary": "Run containers in the cloud", "knowledgeAcquired": ["Container service overview", "Task and service definitions", "Cluster management", "Container networking", "Service discovery"]},
+        {"stepNumber": 3, "title": "Serverless Computing", "duration": 1, "summary": "Deploy serverless functions", "knowledgeAcquired": ["Function as a Service concepts", "Event-driven architecture", "Function deployment", "API Gateway integration", "Monitoring and logging"]}
+      ]
+    },
+    {
+      "courseId": "4-005",
+      "courseNumber": 5,
+      "title": "Storage Solutions",
+      "duration": 3,
+      "description": "Implement various cloud storage solutions",
+      "steps": [
+        {"stepNumber": 1, "title": "Object Storage", "duration": 1, "summary": "Use scalable object storage", "knowledgeAcquired": ["Object storage concepts", "Bucket management", "Access control policies", "Versioning and lifecycle", "Storage classes optimization"]},
+        {"stepNumber": 2, "title": "Block and File Storage", "duration": 1, "summary": "Attach persistent storage", "knowledgeAcquired": ["Block storage types", "Volume management", "File system creation", "Backup and snapshots", "Performance optimization"]},
+        {"stepNumber": 3, "title": "Database Storage", "duration": 1, "summary": "Choose appropriate database solutions", "knowledgeAcquired": ["Managed database services", "SQL vs NoSQL options", "Database scaling strategies", "Backup and recovery", "Performance tuning"]}
+      ]
+    },
+    {
+      "courseId": "4-006",
+      "courseNumber": 6,
+      "title": "Networking and Content Delivery",
+      "duration": 3,
+      "description": "Configure cloud networking and content delivery",
+      "steps": [
+        {"stepNumber": 1, "title": "Virtual Private Cloud (VPC)", "duration": 1, "summary": "Design secure network architecture", "knowledgeAcquired": ["VPC design principles", "Subnet configuration", "Route table management", "Internet gateways", "NAT gateway setup"]},
+        {"stepNumber": 2, "title": "Load Balancing", "duration": 1, "summary": "Distribute traffic effectively", "knowledgeAcquired": ["Load balancer types", "Target group configuration", "Health check setup", "SSL termination", "Cross-zone balancing"]},
+        {"stepNumber": 3, "title": "Content Delivery Network", "duration": 1, "summary": "Accelerate content delivery", "knowledgeAcquired": ["CDN concepts and benefits", "Distribution configuration", "Cache behavior setup", "Origin configuration", "Performance optimization"]}
+      ]
+    },
+    {
+      "courseId": "4-007",
+      "courseNumber": 7,
+      "title": "Security and Identity Management",
+      "duration": 3,
+      "description": "Implement cloud security best practices",
+      "steps": [
+        {"stepNumber": 1, "title": "Identity and Access Management", "duration": 1, "summary": "Control access to cloud resources", "knowledgeAcquired": ["User and role management", "Policy creation and assignment", "Permission boundaries", "Cross-account access", "Temporary credentials"]},
+        {"stepNumber": 2, "title": "Encryption and Key Management", "duration": 1, "summary": "Protect data with encryption", "knowledgeAcquired": ["Encryption at rest", "Encryption in transit", "Key management services", "Certificate management", "Hardware security modules"]},
+        {"stepNumber": 3, "title": "Network Security", "duration": 1, "summary": "Secure network communications", "knowledgeAcquired": ["Security groups vs NACLs", "VPN connectivity", "Private connectivity options", "Network monitoring", "DDoS protection"]}
+      ]
+    },
+    {
+      "courseId": "4-008",
+      "courseNumber": 8,
+      "title": "Monitoring and Logging",
+      "duration": 3,
+      "description": "Monitor cloud infrastructure and applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Infrastructure Monitoring", "duration": 1, "summary": "Monitor cloud resources", "knowledgeAcquired": ["Metrics collection", "Custom metrics creation", "Dashboard creation", "Alert configuration", "Resource optimization"]},
+        {"stepNumber": 2, "title": "Application Monitoring", "duration": 1, "summary": "Monitor application performance", "knowledgeAcquired": ["Application metrics", "Distributed tracing", "Performance insights", "Error tracking", "User experience monitoring"]},
+        {"stepNumber": 3, "title": "Log Management", "duration": 1, "summary": "Centralize and analyze logs", "knowledgeAcquired": ["Log aggregation setup", "Log analysis tools", "Search and filtering", "Log retention policies", "Security event monitoring"]}
+      ]
+    },
+    {
+      "courseId": "4-009",
+      "courseNumber": 9,
+      "title": "Deployment and Automation",
+      "duration": 3,
+      "description": "Automate cloud deployments and infrastructure",
+      "steps": [
+        {"stepNumber": 1, "title": "Infrastructure as Code", "duration": 1, "summary": "Manage infrastructure through code", "knowledgeAcquired": ["IaC template creation", "Stack management", "Parameter handling", "Resource dependencies", "Change sets and updates"]},
+        {"stepNumber": 2, "title": "CI/CD in the Cloud", "duration": 1, "summary": "Implement cloud-native CI/CD", "knowledgeAcquired": ["Pipeline service setup", "Build automation", "Deployment strategies", "Environment management", "Integration testing"]},
+        {"stepNumber": 3, "title": "Configuration Management", "duration": 1, "summary": "Manage system configuration", "knowledgeAcquired": ["Configuration management tools", "State management", "Compliance automation", "Patch management", "System hardening"]}
+      ]
+    },
+    {
+      "courseId": "4-010",
+      "courseNumber": 10,
+      "title": "Cost Management and Optimization",
+      "duration": 3,
+      "description": "Optimize cloud costs and manage budgets",
+      "steps": [
+        {"stepNumber": 1, "title": "Cost Monitoring", "duration": 1, "summary": "Track and analyze cloud costs", "knowledgeAcquired": ["Cost allocation tagging", "Billing analysis", "Cost anomaly detection", "Budget creation", "Cost reporting"]},
+        {"stepNumber": 2, "title": "Resource Optimization", "duration": 1, "summary": "Optimize resource utilization", "knowledgeAcquired": ["Right-sizing recommendations", "Reserved capacity planning", "Spot instance usage", "Storage optimization", "Network cost reduction"]},
+        {"stepNumber": 3, "title": "FinOps Practices", "duration": 1, "summary": "Implement financial operations", "knowledgeAcquired": ["Cost governance policies", "Chargeback and showback", "Cost center allocation", "Optimization automation", "ROI measurement"]}
+      ]
+    },
+    {
+      "courseId": "4-011",
+      "courseNumber": 11,
+      "title": "Database Services in the Cloud",
+      "duration": 3,
+      "description": "Deploy and manage cloud databases",
+      "steps": [
+        {"stepNumber": 1, "title": "Relational Database Services", "duration": 1, "summary": "Use managed SQL databases", "knowledgeAcquired": ["Database engine selection", "Instance configuration", "High availability setup", "Backup and restore", "Performance monitoring"]},
+        {"stepNumber": 2, "title": "NoSQL Database Services", "duration": 1, "summary": "Implement NoSQL solutions", "knowledgeAcquired": ["NoSQL database types", "Data modeling", "Scaling strategies", "Consistency models", "Query optimization"]},
+        {"stepNumber": 3, "title": "Database Migration", "duration": 1, "summary": "Migrate databases to the cloud", "knowledgeAcquired": ["Migration assessment", "Migration strategies", "Schema conversion", "Data transfer methods", "Validation and testing"]}
+      ]
+    },
+    {
+      "courseId": "4-012",
+      "courseNumber": 12,
+      "title": "API Management and Integration",
+      "duration": 3,
+      "description": "Manage APIs and integrate services in the cloud",
+      "steps": [
+        {"stepNumber": 1, "title": "API Gateway Services", "duration": 1, "summary": "Manage API traffic", "knowledgeAcquired": ["API gateway setup", "Request/response transformation", "Authentication integration", "Rate limiting", "API versioning"]},
+        {"stepNumber": 2, "title": "Service Integration", "duration": 1, "summary": "Connect cloud services", "knowledgeAcquired": ["Event-driven architectures", "Message queuing", "Service orchestration", "Workflow automation", "Error handling"]},
+        {"stepNumber": 3, "title": "Third-party Integration", "duration": 1, "summary": "Integrate external services", "knowledgeAcquired": ["Partner API integration", "Data synchronization", "Authentication flows", "Error handling", "Monitoring integrations"]}
+      ]
+    },
+    {
+      "courseId": "4-013",
+      "courseNumber": 13,
+      "title": "Container Orchestration in the Cloud",
+      "duration": 3,
+      "description": "Deploy and manage containerized applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Managed Kubernetes", "duration": 1, "summary": "Use cloud-managed Kubernetes", "knowledgeAcquired": ["Cluster creation and management", "Node group configuration", "Pod and service deployment", "Ingress configuration", "Storage integration"]},
+        {"stepNumber": 2, "title": "Container Registry", "duration": 1, "summary": "Manage container images", "knowledgeAcquired": ["Registry setup and configuration", "Image scanning and security", "Access control", "Image lifecycle management", "CI/CD integration"]},
+        {"stepNumber": 3, "title": "Service Mesh", "duration": 1, "summary": "Implement advanced container networking", "knowledgeAcquired": ["Service mesh concepts", "Traffic management", "Security policies", "Observability", "Performance optimization"]}
+      ]
+    },
+    {
+      "courseId": "4-014",
+      "courseNumber": 14,
+      "title": "Serverless Architecture Patterns",
+      "duration": 3,
+      "description": "Build event-driven serverless applications",
+      "steps": [
+        {"stepNumber": 1, "title": "Serverless Computing Models", "duration": 1, "summary": "Understand serverless architectures", "knowledgeAcquired": ["Function as a Service (FaaS)", "Backend as a Service (BaaS)", "Event-driven patterns", "Stateless design", "Cold start optimization"]},
+        {"stepNumber": 2, "title": "Event Sources and Triggers", "duration": 1, "summary": "Configure event-driven workflows", "knowledgeAcquired": ["Event source mapping", "API Gateway triggers", "Database triggers", "Message queue integration", "Scheduled executions"]},
+        {"stepNumber": 3, "title": "Serverless Application Patterns", "duration": 1, "summary": "Design serverless applications", "knowledgeAcquired": ["Microservices with serverless", "Data processing pipelines", "API backends", "Real-time stream processing", "Batch processing"]}
+      ]
+    },
+    {
+      "courseId": "4-015",
+      "courseNumber": 15,
+      "title": "Cloud Migration Strategies",
+      "duration": 3,
+      "description": "Plan and execute cloud migration projects",
+      "steps": [
+        {"stepNumber": 1, "title": "Migration Assessment", "duration": 1, "summary": "Assess applications for migration", "knowledgeAcquired": ["Application portfolio analysis", "Dependency mapping", "Migration readiness assessment", "Risk evaluation", "Cost-benefit analysis"]},
+        {"stepNumber": 2, "title": "Migration Patterns", "duration": 1, "summary": "Choose appropriate migration strategies", "knowledgeAcquired": ["Rehost (lift and shift)", "Replatform optimization", "Refactor/re-architect", "Rebuild strategies", "Replace options"]},
+        {"stepNumber": 3, "title": "Migration Execution", "duration": 1, "summary": "Execute migration projects", "knowledgeAcquired": ["Migration planning", "Pilot testing", "Data migration", "Cutover strategies", "Post-migration validation"]}
+      ]
+    },
+    {
+      "courseId": "4-016",
+      "courseNumber": 16,
+      "title": "Multi-Cloud and Hybrid Cloud",
+      "duration": 3,
+      "description": "Design solutions across multiple cloud providers",
+      "steps": [
+        {"stepNumber": 1, "title": "Multi-Cloud Strategy", "duration": 1, "summary": "Plan multi-cloud architectures", "knowledgeAcquired": ["Multi-cloud benefits and challenges", "Vendor lock-in avoidance", "Service abstraction layers", "Data portability", "Governance across clouds"]},
+        {"stepNumber": 2, "title": "Hybrid Cloud Architecture", "duration": 1, "summary": "Connect on-premises and cloud", "knowledgeAcquired": ["Hybrid connectivity options", "Data synchronization", "Workload placement", "Security considerations", "Performance optimization"]},
+        {"stepNumber": 3, "title": "Cloud Interoperability", "duration": 1, "summary": "Enable cross-cloud operations", "knowledgeAcquired": ["API standardization", "Data format compatibility", "Identity federation", "Monitoring across clouds", "Cost optimization"]}
+      ]
+    },
+    {
+      "courseId": "4-017",
+      "courseNumber": 17,
+      "title": "Cloud Security Best Practices",
+      "duration": 3,
+      "description": "Implement comprehensive cloud security",
+      "steps": [
+        {"stepNumber": 1, "title": "Shared Responsibility Model", "duration": 1, "summary": "Understand cloud security responsibilities", "knowledgeAcquired": ["Provider vs customer responsibilities", "Security in the cloud vs of the cloud", "Compliance frameworks", "Risk assessment", "Security controls"]},
+        {"stepNumber": 2, "title": "Data Protection", "duration": 1, "summary": "Protect sensitive data", "knowledgeAcquired": ["Data classification", "Encryption strategies", "Data loss prevention", "Access logging", "Data residency requirements"]},
+        {"stepNumber": 3, "title": "Incident Response in the Cloud", "duration": 1, "summary": "Respond to security incidents", "knowledgeAcquired": ["Incident detection", "Forensic capabilities", "Response automation", "Recovery procedures", "Lessons learned"]}
+      ]
+    },
+    {
+      "courseId": "4-018",
+      "courseNumber": 18,
+      "title": "Performance Optimization in the Cloud",
+      "duration": 3,
+      "description": "Optimize cloud application performance",
+      "steps": [
+        {"stepNumber": 1, "title": "Performance Monitoring", "duration": 1, "summary": "Monitor application performance", "knowledgeAcquired": ["Performance metrics", "Application insights", "User experience monitoring", "Bottleneck identification", "Performance baselines"]},
+        {"stepNumber": 2, "title": "Optimization Strategies", "duration": 1, "summary": "Improve application performance", "knowledgeAcquired": ["Caching strategies", "Content optimization", "Database optimization", "Network optimization", "Compute optimization"]},
+        {"stepNumber": 3, "title": "Auto-scaling Implementation", "duration": 1, "summary": "Scale automatically based on demand", "knowledgeAcquired": ["Scaling policies", "Metrics-based scaling", "Predictive scaling", "Cost-aware scaling", "Scaling coordination"]}
+      ]
+    },
+    {
+      "courseId": "4-019",
+      "courseNumber": 19,
+      "title": "Disaster Recovery and Business Continuity",
+      "duration": 3,
+      "description": "Plan for business continuity in the cloud",
+      "steps": [
+        {"stepNumber": 1, "title": "Disaster Recovery Planning", "duration": 1, "summary": "Plan for disaster scenarios", "knowledgeAcquired": ["RTO and RPO requirements", "DR strategy selection", "Cross-region replication", "Backup strategies", "Recovery testing"]},
+        {"stepNumber": 2, "title": "High Availability Design", "duration": 1, "summary": "Design highly available systems", "knowledgeAcquired": ["Fault tolerance patterns", "Redundancy strategies", "Load distribution", "Health monitoring", "Automatic failover"]},
+        {"stepNumber": 3, "title": "Business Continuity Testing", "duration": 1, "summary": "Test recovery procedures", "knowledgeAcquired": ["Recovery testing plans", "Tabletop exercises", "Automated testing", "Performance validation", "Documentation updates"]}
+      ]
+    },
+    {
+      "courseId": "4-020",
+      "courseNumber": 20,
+      "title": "Cloud Project Deployment",
+      "duration": 3,
+      "description": "Deploy a complete cloud application project",
+      "steps": [
+        {"stepNumber": 1, "title": "Project Architecture Design", "duration": 1, "summary": "Design cloud-native application", "knowledgeAcquired": ["Requirements analysis", "Architecture design", "Service selection", "Security planning", "Cost estimation"]},
+        {"stepNumber": 2, "title": "Implementation and Deployment", "duration": 1, "summary": "Build and deploy the application", "knowledgeAcquired": ["Infrastructure provisioning", "Application deployment", "Database setup", "Security configuration", "Monitoring implementation"]},
+        {"stepNumber": 3, "title": "Optimization and Maintenance", "duration": 1, "summary": "Optimize and maintain the solution", "knowledgeAcquired": ["Performance optimization", "Cost optimization", "Security hardening", "Monitoring setup", "Documentation creation"]}
+      ]
+    }
+  ]
+}

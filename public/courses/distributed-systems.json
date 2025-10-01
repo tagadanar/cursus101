@@ -1,0 +1,78 @@
+{
+  "nodeId": "s4-m1",
+  "courseName": "Distributed Systems (Foundations)",
+  "totalDuration": 3,
+  "overview": "Build software that works reliably across multiple machines, learning consensus algorithms, fault tolerance, and distributed system design patterns.",
+  "learningObjectives": [
+    "Understand fundamental distributed system concepts and challenges",
+    "Implement consensus algorithms and leader election mechanisms",
+    "Design fault-tolerant systems with proper replication strategies",
+    "Build distributed applications that handle network partitions and failures"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Distributed System Fundamentals",
+      "duration": 1,
+      "summary": "Learn core concepts of distributed systems including consistency models, CAP theorem, and system design principles.",
+      "knowledgeAcquired": [
+        "CAP theorem: Consistency, Availability, Partition tolerance",
+        "Consistency models: strong, eventual, causal consistency",
+        "Network partitions and failure modes",
+        "Clock synchronization and logical clocks",
+        "Vector clocks and happened-before relationships",
+        "Distributed system design patterns and trade-offs"
+      ],
+      "practicalExercises": [
+        "Implement logical clock synchronization",
+        "Simulate network partitions and analyze behavior",
+        "Design distributed system with consistency guarantees"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Consensus Algorithms & Leader Election",
+      "duration": 1,
+      "summary": "Implement consensus protocols that allow distributed nodes to agree on shared state despite failures.",
+      "knowledgeAcquired": [
+        "Byzantine Fault Tolerance and failure models",
+        "Raft consensus algorithm implementation",
+        "Leader election and term-based leadership",
+        "Log replication and state machine replication",
+        "Paxos algorithm (simplified understanding)",
+        "Consensus applications: configuration management, coordination"
+      ],
+      "practicalExercises": [
+        "Implement simplified Raft algorithm",
+        "Build leader election mechanism",
+        "Create distributed configuration service"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Distributed Storage & Replication",
+      "duration": 1,
+      "summary": "Design and implement distributed storage systems with replication, sharding, and consistency guarantees.",
+      "knowledgeAcquired": [
+        "Data replication strategies: master-slave, multi-master",
+        "Sharding and data partitioning techniques",
+        "Consistent hashing for load distribution",
+        "Conflict resolution and version vectors",
+        "Anti-entropy and gossip protocols",
+        "Distributed hash tables and peer-to-peer systems"
+      ],
+      "practicalExercises": [
+        "Build basic key-value store with multi-node synchronization",
+        "Implement consistent hashing for data distribution",
+        "Add conflict resolution and failure recovery"
+      ]
+    }
+  ],
+  "prerequisites": ["Systems Programming & OS Internals", "Networking Fundamentals", "Algorithms (Advanced)"],
+  "assessmentMethod": "Basic key-value store with multi-node synchronization and leader election",
+  "resources": [
+    "Designing Data-Intensive Applications by Martin Kleppmann",
+    "Distributed Systems: Principles and Paradigms by Tanenbaum",
+    "Raft consensus algorithm paper and visualization"
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "moduleId": "s1-m7",
+  "moduleName": "Computer Architecture (Intro)",
+  "totalHours": 40,
+  "overview": "Master fundamental computer architecture concepts from digital logic to processor design. Learn how computers work at the hardware level, understand performance optimization, and explore the relationship between hardware and software.",
+  "courses": [
+    {
+      "courseId": "7-001",
+      "courseNumber": 1,
+      "title": "Digital Logic Fundamentals",
+      "duration": 3,
+      "description": "Master the building blocks of digital systems",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Logic Gates and Boolean Functions",
+          "duration": 1,
+          "summary": "Understand fundamental logic gates and operations",
+          "knowledgeAcquired": [
+            "AND, OR, NOT gate implementation",
+            "XOR, NAND, NOR gate behavior",
+            "Truth tables and Boolean expressions",
+            "Logic gate symbols and notation",
+            "Gate-level circuit analysis"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Combinational Circuit Design",
+          "duration": 1,
+          "summary": "Design circuits without memory elements",
+          "knowledgeAcquired": [
+            "Sum-of-products and product-of-sums",
+            "Karnaugh map minimization",
+            "Multi-level logic optimization",
+            "Hazards and glitches in combinational logic",
+            "Circuit delay and timing analysis"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Standard Combinational Modules",
+          "duration": 1,
+          "summary": "Master common combinational building blocks",
+          "knowledgeAcquired": [
+            "Multiplexers and demultiplexers",
+            "Encoders and decoders",
+            "Binary adders and subtractors",
+            "Comparators and parity generators",
+            "Programmable logic arrays (PLAs)"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-002",
+      "courseNumber": 2,
+      "title": "Sequential Logic and State Machines",
+      "duration": 3,
+      "description": "Master sequential circuits and state-based systems",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Latches and Flip-Flops",
+          "duration": 1,
+          "summary": "Understand memory elements in digital systems",
+          "knowledgeAcquired": [
+            "SR latch operation and timing",
+            "D latch and transparency issues",
+            "Edge-triggered D flip-flop",
+            "JK and T flip-flop behavior",
+            "Setup and hold time requirements"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Synchronous Sequential Circuits",
+          "duration": 1,
+          "summary": "Design clocked sequential systems",
+          "knowledgeAcquired": [
+            "State diagram and state table design",
+            "State assignment strategies",
+            "Synchronous counter design",
+            "Sequential circuit optimization",
+            "Clock distribution and skew"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Finite State Machines",
+          "duration": 1,
+          "summary": "Implement complex control logic using FSMs",
+          "knowledgeAcquired": [
+            "Moore vs Mealy machine models",
+            "FSM design methodology",
+            "State reduction techniques",
+            "Control unit design using FSMs",
+            "FSM implementation trade-offs"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-003",
+      "courseNumber": 3,
+      "title": "Arithmetic Logic Units (ALUs)",
+      "duration": 3,
+      "description": "Design and implement arithmetic and logic processing units",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Binary Arithmetic Circuits",
+          "duration": 1,
+          "summary": "Implement arithmetic operations in hardware",
+          "knowledgeAcquired": [
+            "Half adder and full adder design",
+            "Ripple carry adder implementation",
+            "Carry lookahead adder optimization",
+            "Binary subtractor using two's complement",
+            "Overflow detection and handling"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Multiplication and Division Hardware",
+          "duration": 1,
+          "summary": "Implement multiplication and division algorithms",
+          "knowledgeAcquired": [
+            "Shift-and-add multiplication",
+            "Array multiplier architecture",
+            "Booth's algorithm implementation",
+            "Restoring division algorithm",
+            "Non-restoring division method"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Complete ALU Design",
+          "duration": 1,
+          "summary": "Integrate arithmetic and logic operations",
+          "knowledgeAcquired": [
+            "ALU operation selection and control",
+            "Flag generation (zero, carry, overflow)",
+            "Logic operations implementation",
+            "ALU performance optimization",
+            "Testing and verification strategies"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-004",
+      "courseNumber": 4,
+      "title": "Memory Systems and Technologies",
+      "duration": 3,
+      "description": "Master different memory technologies and organizations",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Static and Dynamic RAM",
+          "duration": 1,
+          "summary": "Understand fundamental memory technologies",
+          "knowledgeAcquired": [
+            "SRAM cell design and operation",
+            "DRAM cell structure and refresh",
+            "Memory array organization",
+            "Address decoding circuits",
+            "Memory access timing and cycles"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read-Only Memory Systems",
+          "duration": 1,
+          "summary": "Explore non-volatile memory technologies",
+          "knowledgeAcquired": [
+            "ROM, PROM, EPROM, and EEPROM",
+            "Flash memory architecture",
+            "Memory programming and erasing",
+            "Firmware storage applications",
+            "Memory reliability and endurance"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Memory Interface and Control",
+          "duration": 1,
+          "summary": "Design memory controller systems",
+          "knowledgeAcquired": [
+            "Memory bus protocols and timing",
+            "DRAM refresh controller design",
+            "Memory error detection and correction",
+            "Multi-port memory systems",
+            "Memory performance optimization"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-005",
+      "courseNumber": 5,
+      "title": "Processor Architecture Fundamentals",
+      "duration": 3,
+      "description": "Master basic processor design and organization",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "CPU Organization and Datapath",
+          "duration": 1,
+          "summary": "Understand processor internal organization",
+          "knowledgeAcquired": [
+            "Register file design and organization",
+            "Datapath components and connections",
+            "Control signals and timing",
+            "Single-cycle processor design",
+            "Critical path analysis"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Control Unit Design",
+          "duration": 1,
+          "summary": "Implement processor control logic",
+          "knowledgeAcquired": [
+            "Hardwired control implementation",
+            "Microprogrammed control concepts",
+            "Instruction decoding logic",
+            "Control signal generation",
+            "Control unit optimization techniques"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Processor Performance Analysis",
+          "duration": 1,
+          "summary": "Analyze and optimize processor performance",
+          "knowledgeAcquired": [
+            "Clock frequency and CPI calculation",
+            "Performance bottleneck identification",
+            "Speedup and efficiency metrics",
+            "Amdahl's law application",
+            "Design trade-off analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-006",
+      "courseNumber": 6,
+      "title": "Instruction Set Architecture (ISA)",
+      "duration": 3,
+      "description": "Master instruction set design and implementation",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Instruction Format Design",
+          "duration": 1,
+          "summary": "Design efficient instruction formats",
+          "knowledgeAcquired": [
+            "Fixed vs variable length instructions",
+            "Opcode assignment strategies",
+            "Register and immediate field allocation",
+            "Instruction encoding optimization",
+            "ISA extensibility considerations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Addressing Modes",
+          "duration": 1,
+          "summary": "Implement various addressing modes",
+          "knowledgeAcquired": [
+            "Register and immediate addressing",
+            "Direct and indirect addressing",
+            "Base plus offset addressing",
+            "Index and scaled addressing modes",
+            "PC-relative addressing for branches"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Instruction Types and Operations",
+          "duration": 1,
+          "summary": "Design comprehensive instruction repertoire",
+          "knowledgeAcquired": [
+            "Arithmetic and logic instructions",
+            "Load/store memory operations",
+            "Branch and jump instructions",
+            "System and control instructions",
+            "Specialized instruction design"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-007",
+      "courseNumber": 7,
+      "title": "Pipelining Fundamentals",
+      "duration": 3,
+      "description": "Master instruction pipeline design and hazards",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Pipeline Design Principles",
+          "duration": 1,
+          "summary": "Understand instruction pipeline concepts",
+          "knowledgeAcquired": [
+            "Pipeline stages and partitioning",
+            "Throughput vs latency trade-offs",
+            "Pipeline register design",
+            "Clock period optimization",
+            "Pipeline depth considerations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Pipeline Hazards and Solutions",
+          "duration": 1,
+          "summary": "Handle pipeline hazards effectively",
+          "knowledgeAcquired": [
+            "Structural hazard detection and resolution",
+            "Data hazard identification and forwarding",
+            "Control hazard prediction and handling",
+            "Pipeline stall and bubble management",
+            "Hazard detection unit design"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Pipeline Techniques",
+          "duration": 1,
+          "summary": "Implement advanced pipeline optimizations",
+          "knowledgeAcquired": [
+            "Dynamic branch prediction",
+            "Delayed branch and branch delay slots",
+            "Out-of-order execution basics",
+            "Superscalar pipeline concepts",
+            "Pipeline performance analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-008",
+      "courseNumber": 8,
+      "title": "Cache Memory Systems",
+      "duration": 3,
+      "description": "Master cache design and memory hierarchy optimization",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cache Organization and Mapping",
+          "duration": 1,
+          "summary": "Design efficient cache organizations",
+          "knowledgeAcquired": [
+            "Direct mapped cache design",
+            "Set associative cache organization",
+            "Fully associative cache implementation",
+            "Cache address mapping and indexing",
+            "Tag comparison and hit detection"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cache Replacement and Write Policies",
+          "duration": 1,
+          "summary": "Implement cache management policies",
+          "knowledgeAcquired": [
+            "LRU, FIFO, and random replacement",
+            "Write-through vs write-back policies",
+            "Write allocation strategies",
+            "Cache coherence in single processor",
+            "Cache performance optimization"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Multi-level Cache Hierarchies",
+          "duration": 1,
+          "summary": "Design multi-level cache systems",
+          "knowledgeAcquired": [
+            "L1, L2, and L3 cache design",
+            "Inclusive vs exclusive cache policies",
+            "Cache hierarchy optimization",
+            "Victim caches and prefetching",
+            "Cache performance analysis tools"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-009",
+      "courseNumber": 9,
+      "title": "Input/Output Systems",
+      "duration": 3,
+      "description": "Master I/O system design and interfacing",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "I/O Interface Design",
+          "duration": 1,
+          "summary": "Design processor-I/O interfaces",
+          "knowledgeAcquired": [
+            "Memory-mapped vs port-mapped I/O",
+            "I/O address decoding",
+            "Handshaking protocols",
+            "Status and control registers",
+            "I/O timing and synchronization"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Interrupt Systems",
+          "duration": 1,
+          "summary": "Implement interrupt-driven I/O",
+          "knowledgeAcquired": [
+            "Interrupt request and acknowledgment",
+            "Interrupt priority and vectoring",
+            "Interrupt service routine design",
+            "Nested interrupt handling",
+            "Interrupt controller design"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Direct Memory Access (DMA)",
+          "duration": 1,
+          "summary": "Implement high-speed data transfer",
+          "knowledgeAcquired": [
+            "DMA controller architecture",
+            "Bus arbitration for DMA",
+            "DMA transfer modes and timing",
+            "Memory-to-memory DMA",
+            "DMA vs interrupt-driven I/O comparison"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-010",
+      "courseNumber": 10,
+      "title": "Bus Systems and Interconnects",
+      "duration": 3,
+      "description": "Master system bus design and communication protocols",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Bus Architecture and Design",
+          "duration": 1,
+          "summary": "Design system interconnection buses",
+          "knowledgeAcquired": [
+            "Bus structure and signal types",
+            "Address, data, and control buses",
+            "Bus width and multiplexing",
+            "Bus timing and clock domains",
+            "Bus loading and electrical considerations"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Bus Protocols and Arbitration",
+          "duration": 1,
+          "summary": "Implement bus communication protocols",
+          "knowledgeAcquired": [
+            "Synchronous vs asynchronous protocols",
+            "Bus arbitration algorithms",
+            "Priority-based and round-robin schemes",
+            "Bus request and grant signaling",
+            "Deadlock prevention in bus systems"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "High-Speed Interconnects",
+          "duration": 1,
+          "summary": "Explore modern interconnection technologies",
+          "knowledgeAcquired": [
+            "Point-to-point vs shared bus trade-offs",
+            "Serial vs parallel communication",
+            "Network-on-chip concepts",
+            "PCIe and other high-speed standards",
+            "Interconnect performance optimization"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-011",
+      "courseNumber": 11,
+      "title": "Virtual Memory Systems",
+      "duration": 3,
+      "description": "Master virtual memory implementation and management",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Address Translation Mechanisms",
+          "duration": 1,
+          "summary": "Implement virtual to physical address translation",
+          "knowledgeAcquired": [
+            "Page-based address translation",
+            "Page table structure and organization",
+            "Translation lookaside buffer (TLB)",
+            "Multi-level page tables",
+            "Address translation timing"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Memory Protection and Segmentation",
+          "duration": 1,
+          "summary": "Implement memory protection mechanisms",
+          "knowledgeAcquired": [
+            "Protection bits and access control",
+            "Segmentation vs paging",
+            "Privilege levels and ring protection",
+            "Memory protection unit (MPU) design",
+            "Security and isolation mechanisms"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Page Replacement Algorithms",
+          "duration": 1,
+          "summary": "Implement virtual memory management policies",
+          "knowledgeAcquired": [
+            "Page fault handling mechanisms",
+            "FIFO, LRU, and optimal replacement",
+            "Working set and clock algorithms",
+            "Thrashing detection and prevention",
+            "Virtual memory performance tuning"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-012",
+      "courseNumber": 12,
+      "title": "Performance Analysis and Optimization",
+      "duration": 3,
+      "description": "Master computer system performance evaluation",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Performance Metrics and Benchmarking",
+          "duration": 1,
+          "summary": "Understand performance measurement techniques",
+          "knowledgeAcquired": [
+            "Throughput, latency, and bandwidth metrics",
+            "MIPS, FLOPS, and other performance measures",
+            "Benchmark design and interpretation",
+            "Workload characterization",
+            "Performance comparison methodologies"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Bottleneck Analysis",
+          "duration": 1,
+          "summary": "Identify and analyze performance bottlenecks",
+          "knowledgeAcquired": [
+            "CPU vs memory vs I/O bottlenecks",
+            "Profiling and monitoring techniques",
+            "Performance counter utilization",
+            "Workload-specific optimization",
+            "Cost-performance trade-off analysis"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "System-Level Optimization",
+          "duration": 1,
+          "summary": "Optimize complete system performance",
+          "knowledgeAcquired": [
+            "Compiler-architecture interaction",
+            "Software-hardware co-optimization",
+            "Power vs performance trade-offs",
+            "Thermal management considerations",
+            "Future performance scaling challenges"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "7-013",
+      "courseNumber": 13,
+      "title": "Parallel Processing Fundamentals",
+      "duration": 4,
+      "description": "Introduction to parallel computer architectures",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Parallel Architecture Classifications",
+          "duration": 1,
+          "summary": "Understand different parallel architecture types",
+          "knowledgeAcquired": [
+            "Flynn's taxonomy (SISD, SIMD, MISD, MIMD)",
+            "Shared memory vs distributed memory",
+            "Symmetric multiprocessing (SMP)",
+            "Non-uniform memory access (NUMA)",
+            "Massively parallel processor (MPP) systems"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Cache Coherence Protocols",
+          "duration": 1,
+          "summary": "Implement multiprocessor cache coherence",
+          "knowledgeAcquired": [
+            "Cache coherence problem definition",
+            "Snoopy bus protocols",
+            "MESI and MOESI protocols",
+            "Directory-based coherence",
+            "Coherence protocol performance analysis"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Synchronization Mechanisms",
+          "duration": 1,
+          "summary": "Implement hardware synchronization support",
+          "knowledgeAcquired": [
+            "Atomic operations and test-and-set",
+            "Compare-and-swap implementation",
+            "Load-link/store-conditional",
+            "Memory barriers and ordering",
+            "Synchronization primitive design"
+          ]
+        },
+        {
+          "stepNumber": 4,
+          "title": "Parallel Programming Models",
+          "duration": 1,
+          "summary": "Explore parallel programming paradigms",
+          "knowledgeAcquired": [
+            "Message passing vs shared memory models",
+            "Thread-level parallelism concepts",
+            "Data parallelism vs task parallelism",
+            "Parallel algorithm design patterns",
+            "Performance modeling for parallel systems"
+          ]
+        }
+      ]
+    }
+  ]
+}

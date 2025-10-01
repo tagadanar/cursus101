@@ -1,0 +1,1291 @@
+{
+  "moduleId": "s1-m1",
+  "moduleName": "Linux Installation & Shell Basics",
+  "totalHours": 80,
+  "overview": "Complete Linux and shell mastery from installation to system administration, covering everything needed for professional Linux development and systems programming.",
+  "courses": [
+    {
+      "courseId": "1-001",
+      "courseNumber": 1,
+      "title": "Linux Distributions and Installation Planning",
+      "duration": 3,
+      "description": "Choose the right Linux distribution and plan your installation strategy",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Linux Distributions Overview",
+          "duration": 1,
+          "summary": "Compare major Linux distributions and their use cases",
+          "knowledgeAcquired": [
+            "Ubuntu vs Debian: user-friendly vs stable",
+            "Red Hat/CentOS/Fedora enterprise ecosystem",
+            "Arch Linux for advanced users",
+            "Distribution selection criteria",
+            "Package management systems comparison"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Hardware Requirements and Compatibility",
+          "duration": 1,
+          "summary": "Ensure your hardware is compatible and properly sized",
+          "knowledgeAcquired": [
+            "Minimum vs recommended system requirements",
+            "Hardware compatibility checking",
+            "Driver availability for graphics cards",
+            "Disk space planning for different use cases",
+            "Memory requirements for development work"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Installation Methods and Media",
+          "duration": 1,
+          "summary": "Prepare installation media and understand different installation approaches",
+          "knowledgeAcquired": [
+            "Creating bootable USB drives",
+            "DVD vs USB installation methods",
+            "Live USB systems for testing",
+            "Network installation options",
+            "Virtual machine vs bare metal decisions"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-002",
+      "courseNumber": 2,
+      "title": "Disk Partitioning and Filesystem Setup",
+      "duration": 3,
+      "description": "Master disk partitioning, filesystem selection, and storage configuration",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Partition Schemes and Boot Process",
+          "duration": 1,
+          "summary": "Understand partitioning strategies and boot requirements",
+          "knowledgeAcquired": [
+            "MBR vs GPT partition tables",
+            "Primary, extended, and logical partitions",
+            "BIOS vs UEFI boot requirements",
+            "Boot partition vs EFI system partition",
+            "Swap partition sizing and placement"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Filesystem Types and Selection",
+          "duration": 1,
+          "summary": "Choose appropriate filesystems for different use cases",
+          "knowledgeAcquired": [
+            "ext4 for general purpose use",
+            "Btrfs for advanced features and snapshots",
+            "XFS for high-performance applications",
+            "ZFS capabilities and licensing",
+            "Filesystem performance characteristics"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Manual vs Automatic Partitioning",
+          "duration": 1,
+          "summary": "Create custom partition layouts for specific needs",
+          "knowledgeAcquired": [
+            "Automatic partitioning pros and cons",
+            "Manual partitioning with parted/gparted",
+            "LVM for flexible volume management",
+            "RAID setup for redundancy",
+            "Encryption setup with LUKS"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-003",
+      "courseNumber": 3,
+      "title": "Installation Process and Initial Setup",
+      "duration": 3,
+      "description": "Complete the installation and perform essential first-boot configuration",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Installation Walkthrough",
+          "duration": 1,
+          "summary": "Execute the installation process step by step",
+          "knowledgeAcquired": [
+            "Installer interface navigation",
+            "Language and locale selection",
+            "Keyboard layout configuration",
+            "Time zone and NTP setup",
+            "Root password and user creation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Bootloader Configuration",
+          "duration": 1,
+          "summary": "Configure GRUB and handle multi-boot scenarios",
+          "knowledgeAcquired": [
+            "GRUB installation and configuration",
+            "Multi-boot setup with Windows",
+            "Boot menu customization",
+            "Recovery options configuration",
+            "Bootloader troubleshooting basics"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "First Boot and Initial Updates",
+          "duration": 1,
+          "summary": "Complete post-installation tasks and updates",
+          "knowledgeAcquired": [
+            "First boot sequence understanding",
+            "Network configuration verification",
+            "Package repository setup",
+            "System update procedures",
+            "Essential package installation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-004",
+      "courseNumber": 4,
+      "title": "Terminal Basics and Command Line Interface",
+      "duration": 3,
+      "description": "Master the terminal interface and basic command execution",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Terminal Emulators and Shell Basics",
+          "duration": 1,
+          "summary": "Understand different terminals and shell environments",
+          "knowledgeAcquired": [
+            "Terminal vs console vs shell concepts",
+            "Popular terminal emulators (GNOME Terminal, Konsole)",
+            "Bash vs Zsh vs Fish shells",
+            "Shell prompt customization basics",
+            "Terminal keyboard shortcuts"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Command Structure and Syntax",
+          "duration": 1,
+          "summary": "Learn command anatomy and basic syntax rules",
+          "knowledgeAcquired": [
+            "Command, options, and arguments structure",
+            "Short (-h) vs long (--help) options",
+            "Command chaining with semicolons",
+            "Background processes with &",
+            "Command history and recall"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Getting Help and Documentation",
+          "duration": 1,
+          "summary": "Use built-in help systems effectively",
+          "knowledgeAcquired": [
+            "man pages navigation and sections",
+            "info command for detailed documentation",
+            "--help option for quick reference",
+            "which and whereis for command location",
+            "Online documentation resources"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-005",
+      "courseNumber": 5,
+      "title": "File System Navigation",
+      "duration": 3,
+      "description": "Navigate the Linux filesystem hierarchy efficiently",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Directory Structure and Hierarchy",
+          "duration": 1,
+          "summary": "Understand the Filesystem Hierarchy Standard (FHS)",
+          "knowledgeAcquired": [
+            "Root directory (/) and its significance",
+            "/bin, /usr/bin, /sbin system binaries",
+            "/etc for configuration files",
+            "/var for variable data (logs, caches)",
+            "/home for user directories"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Path Concepts and Navigation",
+          "duration": 1,
+          "summary": "Master absolute and relative path navigation",
+          "knowledgeAcquired": [
+            "Absolute paths starting with /",
+            "Relative paths and current directory",
+            "Special directories: . (current) and .. (parent)",
+            "~ (home) and - (previous) shortcuts",
+            "Tab completion for efficient navigation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Navigation Commands",
+          "duration": 1,
+          "summary": "Use core navigation commands effectively",
+          "knowledgeAcquired": [
+            "pwd to show current directory",
+            "cd for changing directories",
+            "ls for listing directory contents",
+            "ls options: -l (long), -a (all), -h (human-readable)",
+            "tree command for hierarchical view"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-006",
+      "courseNumber": 6,
+      "title": "File Operations and Management",
+      "duration": 3,
+      "description": "Master file and directory operations with advanced techniques",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Basic File Operations",
+          "duration": 1,
+          "summary": "Create, copy, move, and delete files and directories",
+          "knowledgeAcquired": [
+            "touch for creating empty files",
+            "cp for copying files and directories",
+            "mv for moving and renaming",
+            "rm and rmdir for deletion",
+            "mkdir for directory creation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Advanced File Manipulation",
+          "duration": 1,
+          "summary": "Work with file attributes and metadata",
+          "knowledgeAcquired": [
+            "file command for type identification",
+            "stat for detailed file information",
+            "find command for file searching",
+            "locate and updatedb for fast searches",
+            "du and df for disk usage"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "File Linking and Archives",
+          "duration": 1,
+          "summary": "Create links and work with archives",
+          "knowledgeAcquired": [
+            "Hard links vs symbolic links",
+            "ln command for link creation",
+            "tar for archive creation and extraction",
+            "gzip, gunzip for compression",
+            "zip and unzip utilities"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-007",
+      "courseNumber": 7,
+      "title": "File Permissions and Ownership",
+      "duration": 3,
+      "description": "Master Linux security model through permissions and ownership",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Understanding Permissions",
+          "duration": 1,
+          "summary": "Learn the Linux permission system",
+          "knowledgeAcquired": [
+            "rwx permissions for user, group, other",
+            "Octal notation (755, 644, etc.)",
+            "Permission inheritance for directories",
+            "Default permissions and umask",
+            "ls -l output interpretation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Changing Permissions and Ownership",
+          "duration": 1,
+          "summary": "Modify file permissions and ownership",
+          "knowledgeAcquired": [
+            "chmod for permission changes",
+            "chown for ownership changes",
+            "chgrp for group changes",
+            "Recursive permission changes",
+            "Symbolic vs octal notation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Special Permissions and Security",
+          "duration": 1,
+          "summary": "Advanced permission features and security",
+          "knowledgeAcquired": [
+            "Setuid, setgid, and sticky bit",
+            "Access Control Lists (ACLs)",
+            "File attributes (immutable, append-only)",
+            "Security implications of permissions",
+            "Common permission patterns"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-008",
+      "courseNumber": 8,
+      "title": "Text Processing and Editing",
+      "duration": 3,
+      "description": "Master text manipulation tools and editors",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Text Viewing and Basic Processing",
+          "duration": 1,
+          "summary": "View and process text files efficiently",
+          "knowledgeAcquired": [
+            "cat, less, more for file viewing",
+            "head and tail for partial viewing",
+            "wc for word, line, and character counting",
+            "sort for text sorting",
+            "uniq for duplicate removal"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Advanced Text Tools",
+          "duration": 1,
+          "summary": "Use powerful text processing utilities",
+          "knowledgeAcquired": [
+            "grep for pattern searching",
+            "sed for stream editing",
+            "awk for text processing",
+            "cut and paste for column manipulation",
+            "tr for character translation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Text Editors",
+          "duration": 1,
+          "summary": "Master command-line text editors",
+          "knowledgeAcquired": [
+            "nano for simple text editing",
+            "vim basics: modes, navigation, editing",
+            "emacs fundamentals",
+            "Editor configuration and customization",
+            "Choosing the right editor for tasks"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-009",
+      "courseNumber": 9,
+      "title": "Input/Output Redirection and Pipes",
+      "duration": 3,
+      "description": "Master data flow control and command chaining",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Redirection Basics",
+          "duration": 1,
+          "summary": "Control input and output streams",
+          "knowledgeAcquired": [
+            "stdout (>) and stderr (2>) redirection",
+            "stdin (<) input redirection",
+            "Appending output with >>",
+            "Combining stdout and stderr",
+            "/dev/null for discarding output"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Pipes and Command Chaining",
+          "duration": 1,
+          "summary": "Chain commands for complex data processing",
+          "knowledgeAcquired": [
+            "Pipe (|) for command chaining",
+            "tee for output splitting",
+            "Command substitution with $()",
+            "Here documents and here strings",
+            "Building complex pipelines"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced I/O Techniques",
+          "duration": 1,
+          "summary": "Advanced input/output manipulation",
+          "knowledgeAcquired": [
+            "Named pipes (FIFOs)",
+            "File descriptors and advanced redirection",
+            "Process substitution",
+            "Coprocesses and two-way pipes",
+            "Performance considerations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-010",
+      "courseNumber": 10,
+      "title": "Process Management Fundamentals",
+      "duration": 3,
+      "description": "Understand and control system processes",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Process Concepts and Viewing",
+          "duration": 1,
+          "summary": "Understand processes and how to view them",
+          "knowledgeAcquired": [
+            "Process IDs (PID) and parent processes",
+            "ps command for process listing",
+            "Process states (running, sleeping, zombie)",
+            "Process tree hierarchy",
+            "Process lifecycle management"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Process Control",
+          "duration": 1,
+          "summary": "Control running processes",
+          "knowledgeAcquired": [
+            "Background and foreground processes",
+            "jobs command for job control",
+            "fg and bg for process management",
+            "nohup for persistent processes",
+            "screen and tmux for session management"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Signals and Process Termination",
+          "duration": 1,
+          "summary": "Send signals and terminate processes",
+          "knowledgeAcquired": [
+            "kill command and signal types",
+            "killall and pkill utilities",
+            "Signal handling and graceful shutdown",
+            "SIGTERM vs SIGKILL differences",
+            "Process cleanup and resource management"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-011",
+      "courseNumber": 11,
+      "title": "System Monitoring and Performance",
+      "duration": 3,
+      "description": "Monitor system resources and performance",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "System Resource Monitoring",
+          "duration": 1,
+          "summary": "Monitor CPU, memory, and disk usage",
+          "knowledgeAcquired": [
+            "top and htop for real-time monitoring",
+            "free command for memory usage",
+            "df and du for disk space",
+            "iostat for I/O statistics",
+            "uptime and load averages"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Network and Process Monitoring",
+          "duration": 1,
+          "summary": "Monitor network activity and processes",
+          "knowledgeAcquired": [
+            "netstat for network connections",
+            "ss for socket statistics",
+            "lsof for open files and processes",
+            "sar for system activity reporting",
+            "vmstat for virtual memory statistics"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "System Logs and Troubleshooting",
+          "duration": 1,
+          "summary": "Access and analyze system logs",
+          "knowledgeAcquired": [
+            "/var/log directory structure",
+            "dmesg for kernel messages",
+            "journalctl for systemd logs",
+            "Log rotation and management",
+            "Performance bottleneck identification"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-012",
+      "courseNumber": 12,
+      "title": "Environment Variables and Configuration",
+      "duration": 3,
+      "description": "Manage environment and system configuration",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Environment Variables",
+          "duration": 1,
+          "summary": "Work with environment variables",
+          "knowledgeAcquired": [
+            "env and printenv for listing variables",
+            "export for setting variables",
+            "PATH variable and command resolution",
+            "Common environment variables",
+            "Variable scope and inheritance"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Shell Configuration Files",
+          "duration": 1,
+          "summary": "Configure shell behavior and startup",
+          "knowledgeAcquired": [
+            ".bashrc vs .bash_profile differences",
+            ".profile for shell-independent settings",
+            "System-wide vs user-specific configs",
+            "Login vs non-login shell behavior",
+            "Configuration file loading order"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Aliases and Functions",
+          "duration": 1,
+          "summary": "Create shortcuts and custom commands",
+          "knowledgeAcquired": [
+            "alias command for shortcuts",
+            "Shell functions for complex operations",
+            "Persistent alias and function storage",
+            "Best practices for customization",
+            "Debugging configuration issues"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-013",
+      "courseNumber": 13,
+      "title": "Basic Shell Scripting",
+      "duration": 3,
+      "description": "Write basic shell scripts for automation",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Script Basics and Structure",
+          "duration": 1,
+          "summary": "Create and execute basic shell scripts",
+          "knowledgeAcquired": [
+            "Shebang line and script execution",
+            "Making scripts executable with chmod",
+            "Variables and parameter expansion",
+            "Command line arguments ($1, $2, etc.)",
+            "Script debugging with set -x"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Control Structures",
+          "duration": 1,
+          "summary": "Use conditionals and loops in scripts",
+          "knowledgeAcquired": [
+            "if-then-else conditional statements",
+            "test command and comparison operators",
+            "for loops for iteration",
+            "while and until loops",
+            "case statements for multiple conditions"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Script Functions and Error Handling",
+          "duration": 1,
+          "summary": "Organize code with functions and handle errors",
+          "knowledgeAcquired": [
+            "Function definition and calling",
+            "Local vs global variables",
+            "Exit codes and error handling",
+            "trap for cleanup operations",
+            "Script documentation and best practices"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-014",
+      "courseNumber": 14,
+      "title": "User and Group Management",
+      "duration": 3,
+      "description": "Manage users, groups, and access control",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "User Account Management",
+          "duration": 1,
+          "summary": "Create and manage user accounts",
+          "knowledgeAcquired": [
+            "useradd for creating users",
+            "usermod for modifying accounts",
+            "userdel for removing users",
+            "passwd for password management",
+            "/etc/passwd and /etc/shadow files"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Group Management",
+          "duration": 1,
+          "summary": "Work with groups and membership",
+          "knowledgeAcquired": [
+            "groupadd and groupdel commands",
+            "usermod for group membership",
+            "groups and id commands",
+            "Primary vs secondary groups",
+            "/etc/group file structure"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "sudo and Access Control",
+          "duration": 1,
+          "summary": "Configure privileged access",
+          "knowledgeAcquired": [
+            "sudo command and configuration",
+            "/etc/sudoers file editing with visudo",
+            "User and group-based sudo rules",
+            "su command for user switching",
+            "Best practices for privilege escalation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-015",
+      "courseNumber": 15,
+      "title": "Package Management",
+      "duration": 3,
+      "description": "Install and manage software packages",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Package Manager Basics",
+          "duration": 1,
+          "summary": "Understand package management concepts",
+          "knowledgeAcquired": [
+            "Package managers vs source compilation",
+            "Dependencies and package relationships",
+            "Repository concepts and sources",
+            "Package formats (deb, rpm, etc.)",
+            "Security and package verification"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "APT Package Management (Debian/Ubuntu)",
+          "duration": 1,
+          "summary": "Use APT for package management",
+          "knowledgeAcquired": [
+            "apt update and apt upgrade",
+            "apt install and apt remove",
+            "apt search and apt show",
+            "/etc/apt/sources.list configuration",
+            "PPAs and third-party repositories"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Alternative Package Managers",
+          "duration": 1,
+          "summary": "Work with other package management systems",
+          "knowledgeAcquired": [
+            "yum/dnf for Red Hat systems",
+            "pacman for Arch Linux",
+            "snap packages for universal apps",
+            "flatpak for sandboxed applications",
+            "Package manager comparison and selection"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-016",
+      "courseNumber": 16,
+      "title": "Network Configuration Basics",
+      "duration": 3,
+      "description": "Configure and troubleshoot network connections",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Network Interface Configuration",
+          "duration": 1,
+          "summary": "Configure network interfaces",
+          "knowledgeAcquired": [
+            "ip command for modern networking",
+            "ifconfig for legacy interface management",
+            "Network interface naming conventions",
+            "Static vs DHCP configuration",
+            "Network interface up/down states"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "DNS and Routing",
+          "duration": 1,
+          "summary": "Configure DNS and routing",
+          "knowledgeAcquired": [
+            "/etc/resolv.conf for DNS configuration",
+            "route command for routing tables",
+            "Default gateway configuration",
+            "DNS resolution troubleshooting",
+            "Network namespace concepts"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Network Troubleshooting Tools",
+          "duration": 1,
+          "summary": "Diagnose network connectivity issues",
+          "knowledgeAcquired": [
+            "ping for connectivity testing",
+            "traceroute for path analysis",
+            "nslookup and dig for DNS queries",
+            "netstat for connection monitoring",
+            "tcpdump basics for packet capture"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-017",
+      "courseNumber": 17,
+      "title": "System Services and Systemd",
+      "duration": 3,
+      "description": "Manage system services and startup processes",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Systemd Basics",
+          "duration": 1,
+          "summary": "Understand systemd architecture",
+          "knowledgeAcquired": [
+            "systemd as init system replacement",
+            "Units, targets, and service types",
+            "systemctl command fundamentals",
+            "Service dependencies and ordering",
+            "Boot process with systemd"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Service Management",
+          "duration": 1,
+          "summary": "Control system services",
+          "knowledgeAcquired": [
+            "Starting, stopping, and restarting services",
+            "Enabling and disabling services",
+            "Service status and log viewing",
+            "Masking services for security",
+            "Service configuration files"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Creating Custom Services",
+          "duration": 1,
+          "summary": "Create and manage custom systemd services",
+          "knowledgeAcquired": [
+            "Unit file structure and syntax",
+            "Service types (simple, forking, oneshot)",
+            "Environment and security settings",
+            "Timer units for scheduled tasks",
+            "Service troubleshooting and debugging"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-018",
+      "courseNumber": 18,
+      "title": "File Systems and Mount Points",
+      "duration": 3,
+      "description": "Understand and manage file systems",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "File System Types and Structure",
+          "duration": 1,
+          "summary": "Understand different file systems",
+          "knowledgeAcquired": [
+            "ext4, Btrfs, XFS file system features",
+            "Virtual file systems (proc, sys, dev)",
+            "File system hierarchy and organization",
+            "Inode structure and limitations",
+            "File system performance characteristics"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mounting and Unmounting",
+          "duration": 1,
+          "summary": "Mount and unmount file systems",
+          "knowledgeAcquired": [
+            "mount and umount commands",
+            "/etc/fstab configuration",
+            "Mount options and flags",
+            "Automatic mounting at boot",
+            "Network file system mounting"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "File System Maintenance",
+          "duration": 1,
+          "summary": "Maintain and repair file systems",
+          "knowledgeAcquired": [
+            "fsck for file system checking",
+            "mkfs for file system creation",
+            "tune2fs for file system tuning",
+            "Disk quotas and limits",
+            "File system recovery procedures"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-019",
+      "courseNumber": 19,
+      "title": "Basic System Security",
+      "duration": 3,
+      "description": "Implement basic security measures",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Access Control and Authentication",
+          "duration": 1,
+          "summary": "Secure user access and authentication",
+          "knowledgeAcquired": [
+            "Password policies and complexity",
+            "Account lockout mechanisms",
+            "SSH key-based authentication",
+            "Two-factor authentication basics",
+            "Login monitoring and auditing"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Firewall and Network Security",
+          "duration": 1,
+          "summary": "Configure basic firewall protection",
+          "knowledgeAcquired": [
+            "iptables basics for packet filtering",
+            "ufw (Uncomplicated Firewall) usage",
+            "Port scanning and service discovery",
+            "Network service hardening",
+            "fail2ban for intrusion prevention"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "System Hardening",
+          "duration": 1,
+          "summary": "Harden system against common threats",
+          "knowledgeAcquired": [
+            "Removing unnecessary services",
+            "File permission auditing",
+            "System update management",
+            "Log monitoring for security events",
+            "Security baseline configuration"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-020",
+      "courseNumber": 20,
+      "title": "Backup and Recovery Strategies",
+      "duration": 3,
+      "description": "Implement backup and disaster recovery",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Backup Planning and Strategy",
+          "duration": 1,
+          "summary": "Plan effective backup strategies",
+          "knowledgeAcquired": [
+            "Full, incremental, and differential backups",
+            "3-2-1 backup rule implementation",
+            "Backup frequency and retention policies",
+            "Data classification and priority",
+            "Recovery time and point objectives"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Backup Tools and Techniques",
+          "duration": 1,
+          "summary": "Use various backup tools",
+          "knowledgeAcquired": [
+            "rsync for efficient data synchronization",
+            "tar for archive creation",
+            "dd for disk imaging",
+            "cron for scheduled backups",
+            "Remote backup strategies"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Recovery and Testing",
+          "duration": 1,
+          "summary": "Test and execute recovery procedures",
+          "knowledgeAcquired": [
+            "Backup verification and integrity checking",
+            "Recovery testing procedures",
+            "Disaster recovery planning",
+            "System restoration from backups",
+            "Documentation and runbooks"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-021",
+      "courseNumber": 21,
+      "title": "Performance Tuning and Optimization",
+      "duration": 3,
+      "description": "Optimize system performance",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Performance Monitoring and Analysis",
+          "duration": 1,
+          "summary": "Monitor and analyze system performance",
+          "knowledgeAcquired": [
+            "Performance metrics and baselines",
+            "CPU, memory, and I/O bottlenecks",
+            "Performance monitoring tools",
+            "Profiling applications and services",
+            "Capacity planning fundamentals"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "System Optimization Techniques",
+          "duration": 1,
+          "summary": "Apply optimization techniques",
+          "knowledgeAcquired": [
+            "Kernel parameter tuning",
+            "File system optimization",
+            "Memory management tuning",
+            "Network stack optimization",
+            "Service and daemon optimization"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Application Performance",
+          "duration": 1,
+          "summary": "Optimize application performance",
+          "knowledgeAcquired": [
+            "Process scheduling and priorities",
+            "Resource limits and cgroups",
+            "Application profiling techniques",
+            "Database and web server tuning",
+            "Performance regression testing"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-022",
+      "courseNumber": 22,
+      "title": "System Troubleshooting",
+      "duration": 3,
+      "description": "Diagnose and resolve system issues",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Troubleshooting Methodology",
+          "duration": 1,
+          "summary": "Apply systematic troubleshooting approaches",
+          "knowledgeAcquired": [
+            "Problem identification and definition",
+            "Information gathering techniques",
+            "Hypothesis formation and testing",
+            "Root cause analysis methods",
+            "Documentation and knowledge sharing"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Common System Issues",
+          "duration": 1,
+          "summary": "Resolve typical system problems",
+          "knowledgeAcquired": [
+            "Boot and startup problems",
+            "Service failure diagnosis",
+            "Network connectivity issues",
+            "Storage and file system problems",
+            "Performance degradation analysis"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Diagnostic Tools",
+          "duration": 1,
+          "summary": "Use advanced diagnostic utilities",
+          "knowledgeAcquired": [
+            "strace for system call tracing",
+            "gdb for application debugging",
+            "perf for performance analysis",
+            "SystemTap for dynamic instrumentation",
+            "Crash dump analysis techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-023",
+      "courseNumber": 23,
+      "title": "Advanced Shell Features",
+      "duration": 3,
+      "description": "Master advanced shell capabilities",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Advanced Scripting Techniques",
+          "duration": 1,
+          "summary": "Write sophisticated shell scripts",
+          "knowledgeAcquired": [
+            "Advanced parameter expansion",
+            "Array handling and manipulation",
+            "String processing and pattern matching",
+            "Arithmetic operations in shell",
+            "Script optimization techniques"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Shell Customization and Productivity",
+          "duration": 1,
+          "summary": "Customize shell for maximum productivity",
+          "knowledgeAcquired": [
+            "Advanced prompt customization",
+            "History manipulation and searching",
+            "Completion system customization",
+            "Key bindings and shortcuts",
+            "Shell themes and frameworks"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Alternative Shells and Tools",
+          "duration": 1,
+          "summary": "Explore alternative shells and modern tools",
+          "knowledgeAcquired": [
+            "Zsh features and oh-my-zsh",
+            "Fish shell user-friendly features",
+            "Modern command-line tools (ripgrep, fd, bat)",
+            "Terminal multiplexers (tmux, screen)",
+            "Shell scripting best practices"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-024",
+      "courseNumber": 24,
+      "title": "Automation and Task Scheduling",
+      "duration": 3,
+      "description": "Automate system tasks and processes",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cron and Scheduled Tasks",
+          "duration": 1,
+          "summary": "Schedule and automate recurring tasks",
+          "knowledgeAcquired": [
+            "Crontab syntax and configuration",
+            "User vs system crontabs",
+            "Environment considerations for cron jobs",
+            "Anacron for intermittent systems",
+            "Cron job monitoring and logging"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "System Automation Scripts",
+          "duration": 1,
+          "summary": "Create automation scripts for common tasks",
+          "knowledgeAcquired": [
+            "System maintenance automation",
+            "Log rotation and cleanup scripts",
+            "Monitoring and alerting automation",
+            "Configuration management basics",
+            "Error handling in automation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Automation Tools",
+          "duration": 1,
+          "summary": "Use advanced automation frameworks",
+          "knowledgeAcquired": [
+            "Ansible basics for configuration management",
+            "systemd timers as cron alternative",
+            "at command for one-time scheduling",
+            "Workflow automation with make",
+            "Automation testing and validation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-025",
+      "courseNumber": 25,
+      "title": "Hardware and Device Management",
+      "duration": 3,
+      "description": "Manage hardware devices and drivers",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Hardware Detection and Information",
+          "duration": 1,
+          "summary": "Identify and gather hardware information",
+          "knowledgeAcquired": [
+            "lspci for PCI device information",
+            "lsusb for USB device listing",
+            "dmidecode for hardware details",
+            "hwinfo for comprehensive hardware data",
+            "/proc and /sys filesystem exploration"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Device Files and udev",
+          "duration": 1,
+          "summary": "Understand device management",
+          "knowledgeAcquired": [
+            "/dev directory and device files",
+            "Major and minor device numbers",
+            "udev rules and device naming",
+            "Device hotplug handling",
+            "Custom device management"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Driver Management",
+          "duration": 1,
+          "summary": "Install and manage device drivers",
+          "knowledgeAcquired": [
+            "Kernel module loading and unloading",
+            "modprobe and module dependencies",
+            "Driver installation procedures",
+            "Firmware management",
+            "Hardware compatibility troubleshooting"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-026",
+      "courseNumber": 26,
+      "title": "System Integration and Interoperability",
+      "duration": 3,
+      "description": "Integrate Linux with other systems and environments",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cross-Platform Integration",
+          "duration": 1,
+          "summary": "Integrate with Windows and macOS systems",
+          "knowledgeAcquired": [
+            "Samba for Windows file sharing",
+            "NFS for Unix/Linux file sharing",
+            "SSH for secure remote access",
+            "Cross-platform printing setup",
+            "Directory services integration"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Virtualization and Containers",
+          "duration": 1,
+          "summary": "Work with virtual machines and containers",
+          "knowledgeAcquired": [
+            "KVM and QEMU virtualization",
+            "VirtualBox guest additions",
+            "Docker container basics",
+            "LXC container management",
+            "Virtualization performance considerations"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Cloud and Remote Systems",
+          "duration": 1,
+          "summary": "Connect to cloud and remote environments",
+          "knowledgeAcquired": [
+            "Cloud instance management",
+            "VPN client configuration",
+            "Remote desktop solutions",
+            "Cloud storage integration",
+            "Hybrid environment management"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "1-027",
+      "courseNumber": 27,
+      "title": "Linux System Administration Capstone",
+      "duration": 2,
+      "description": "Comprehensive system administration project",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "System Design and Planning",
+          "duration": 1,
+          "summary": "Plan a complete Linux system deployment",
+          "knowledgeAcquired": [
+            "Requirements analysis and system design",
+            "Hardware specification and sizing",
+            "Security architecture planning",
+            "Backup and disaster recovery planning",
+            "Implementation roadmap creation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Implementation and Documentation",
+          "duration": 1,
+          "summary": "Implement and document the system",
+          "knowledgeAcquired": [
+            "Complete system deployment",
+            "Configuration management implementation",
+            "Monitoring and alerting setup",
+            "Comprehensive system documentation",
+            "Knowledge transfer and training materials"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "nodeId": "s3-m7",
+  "courseName": "Algorithms & Data Structures (Advanced)",
+  "totalDuration": 3,
+  "overview": "Master sophisticated algorithms and data structures including graph algorithms, dynamic programming, and advanced optimization techniques for real-world applications.",
+  "learningObjectives": [
+    "Implement graph algorithms for real-world network problems",
+    "Master dynamic programming for optimization problems",
+    "Apply advanced data structures for efficient data processing",
+    "Analyze and optimize algorithm performance in practical scenarios"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Graph Algorithms & Network Analysis",
+      "duration": 1,
+      "summary": "Master graph representation and implement fundamental graph algorithms for network analysis and pathfinding.",
+      "knowledgeAcquired": [
+        "Graph representations: adjacency matrix vs adjacency list",
+        "Graph traversal: DFS and BFS with applications",
+        "Shortest path algorithms: Dijkstra's and Bellman-Ford",
+        "Minimum spanning trees: Kruskal's and Prim's algorithms",
+        "Topological sorting and cycle detection",
+        "Graph applications: social networks, routing, dependencies"
+      ],
+      "practicalExercises": [
+        "Implement pathfinding for navigation systems",
+        "Build dependency resolution system using topological sort",
+        "Create network analysis tool for social connections"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Dynamic Programming & Optimization",
+      "duration": 1,
+      "summary": "Learn dynamic programming principles and apply them to solve complex optimization problems efficiently.",
+      "knowledgeAcquired": [
+        "Dynamic programming principles: overlapping subproblems, optimal substructure",
+        "Memoization vs tabulation approaches",
+        "Classic DP problems: knapsack, longest common subsequence",
+        "String algorithms: edit distance, pattern matching",
+        "Optimization problems in scheduling and resource allocation",
+        "Space optimization techniques for DP solutions"
+      ],
+      "practicalExercises": [
+        "Implement recommendation engine using collaborative filtering",
+        "Solve resource allocation problems with DP",
+        "Build string similarity and search algorithms"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Advanced Data Structures & Applications",
+      "duration": 1,
+      "summary": "Implement sophisticated data structures and apply them to solve performance-critical problems.",
+      "knowledgeAcquired": [
+        "Balanced trees: AVL trees and Red-Black trees",
+        "Heap variants: binary heap, binomial heap, Fibonacci heap",
+        "Hash table variants and collision resolution strategies",
+        "Trie data structure for string processing",
+        "Disjoint set (Union-Find) data structure",
+        "Applications: autocomplete, spell checkers, network connectivity"
+      ],
+      "practicalExercises": [
+        "Build high-performance autocomplete system using tries",
+        "Implement recommendation engine using advanced graph algorithms",
+        "Create efficient data processing pipeline with optimal data structures"
+      ]
+    }
+  ],
+  "prerequisites": ["Algorithmics (Intermediate)", "OOP & Design Patterns", "Database Fundamentals"],
+  "assessmentMethod": "Recommendation engine using graphs for user-item relationships with performance analysis",
+  "resources": [
+    "Introduction to Algorithms (CLRS) - Advanced chapters",
+    "Algorithm Design by Kleinberg and Tardos",
+    "Competitive Programming 4 by Steven Halim"
+  ]
+}

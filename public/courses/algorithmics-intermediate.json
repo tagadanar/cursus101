@@ -1,0 +1,78 @@
+{
+  "nodeId": "s2-m6",
+  "courseName": "Algorithmics & Programming Structures (Intermediate)",
+  "totalDuration": 3,
+  "overview": "Advance your algorithmic thinking with intermediate data structures and algorithms essential for building efficient, real-world software systems.",
+  "learningObjectives": [
+    "Implement and apply advanced data structures (trees, heaps, hash tables)",
+    "Master recursive algorithms and divide-and-conquer strategies",
+    "Understand when to choose specific data structures for problems",
+    "Analyze and optimize algorithm performance in practical scenarios"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Trees & Hierarchical Data Structures",
+      "duration": 1,
+      "summary": "Master tree data structures and their applications in organizing and searching hierarchical data.",
+      "knowledgeAcquired": [
+        "Binary trees: structure, traversal (in-order, pre-order, post-order)",
+        "Binary Search Trees (BST) and search/insert/delete operations",
+        "Tree balancing concepts and AVL trees (introduction)",
+        "Heap data structure and priority queue implementation",
+        "Tree applications: file systems, expression parsing, decision trees",
+        "Tree algorithms: height calculation, node counting, path finding"
+      ],
+      "practicalExercises": [
+        "Implement binary search tree with full operations",
+        "Build expression evaluator using tree structures",
+        "Create file system directory tree representation"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Hash Tables & Advanced Data Structures",
+      "duration": 1,
+      "summary": "Learn hash tables and other advanced structures that provide efficient data access and manipulation.",
+      "knowledgeAcquired": [
+        "Hash functions and collision resolution strategies",
+        "Open addressing vs chaining for collision handling",
+        "Load factor and hash table resizing",
+        "Stacks and queues: implementation and applications",
+        "Advanced queue types: deque, circular queue, priority queue",
+        "Real-world applications: caching, symbol tables, databases"
+      ],
+      "practicalExercises": [
+        "Implement hash table with collision resolution",
+        "Build expression evaluator using stacks and recursion",
+        "Create efficient cache system using hash tables"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Recursion & Divide-and-Conquer Algorithms",
+      "duration": 1,
+      "summary": "Master recursive thinking and implement efficient divide-and-conquer algorithms for complex problems.",
+      "knowledgeAcquired": [
+        "Recursive problem solving and base case identification",
+        "Divide-and-conquer strategy and applications",
+        "Advanced sorting: merge sort and quicksort implementation",
+        "Tree traversal algorithms and recursive tree operations",
+        "Dynamic programming introduction and memoization",
+        "Recursion vs iteration: when to use each approach"
+      ],
+      "practicalExercises": [
+        "Implement merge sort and quicksort with analysis",
+        "Build recursive tree operations (search, insert, balance)",
+        "Create memoized recursive solutions for optimization"
+      ]
+    }
+  ],
+  "prerequisites": ["Algorithmics & Data Structures (Foundations)", "Programming in C (Part 1: Basics)"],
+  "assessmentMethod": "Expression evaluator using stacks and recursion with binary tree visualization",
+  "resources": [
+    "Data Structures and Algorithms in C by Weiss",
+    "Algorithm visualization tools (VisuAlgo)",
+    "Recursion practice problems and examples"
+  ]
+}

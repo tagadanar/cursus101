@@ -1,0 +1,78 @@
+{
+  "nodeId": "s2-m4",
+  "courseName": "Web Hosting & Deployment",
+  "totalDuration": 3,
+  "overview": "Learn to deploy web applications to production environments, configure web servers, secure connections, and manage domains for real-world hosting.",
+  "learningObjectives": [
+    "Deploy applications to Virtual Private Servers (VPS)",
+    "Configure web servers (Nginx/Apache) and reverse proxies",
+    "Secure websites with SSL certificates and HTTPS",
+    "Manage domains, DNS, and production environments"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "VPS Setup & Server Administration",
+      "duration": 1,
+      "summary": "Learn to provision and configure Virtual Private Servers for hosting web applications.",
+      "knowledgeAcquired": [
+        "VPS providers comparison and server provisioning",
+        "SSH key authentication and secure server access",
+        "User management and sudo privileges",
+        "Firewall configuration (ufw/iptables)",
+        "System updates and package management",
+        "Process management and system monitoring"
+      ],
+      "practicalExercises": [
+        "Set up a VPS with proper security configurations",
+        "Configure SSH keys and disable password authentication",
+        "Install and configure basic server software"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Web Server Configuration & Reverse Proxy",
+      "duration": 1,
+      "summary": "Configure production web servers and set up reverse proxy configurations for application deployment.",
+      "knowledgeAcquired": [
+        "Nginx installation and basic configuration",
+        "Server blocks (virtual hosts) and domain routing",
+        "Reverse proxy configuration for backend applications",
+        "Static file serving and caching strategies",
+        "Load balancing basics and upstream servers",
+        "Log management and monitoring setup"
+      ],
+      "practicalExercises": [
+        "Configure Nginx to serve static websites",
+        "Set up reverse proxy for backend API",
+        "Configure multiple domains on single server"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "SSL/TLS & Domain Management",
+      "duration": 1,
+      "summary": "Secure web applications with SSL certificates and manage domains with proper DNS configuration.",
+      "knowledgeAcquired": [
+        "Domain registration and DNS management",
+        "SSL/TLS certificates and HTTPS configuration",
+        "Let's Encrypt and automated certificate renewal",
+        "DNS record types (A, AAAA, CNAME, MX)",
+        "CDN basics and static asset optimization",
+        "Deployment automation and basic CI/CD"
+      ],
+      "practicalExercises": [
+        "Deploy blog/portfolio to VPS with custom domain",
+        "Configure SSL certificate with Let's Encrypt",
+        "Set up automated deployment scripts"
+      ]
+    }
+  ],
+  "prerequisites": ["Backend Programming", "Networking Fundamentals", "Linux Installation & Shell Basics"],
+  "assessmentMethod": "Deploy blog or profile page to VPS with Nginx, SSL, and custom domain configuration",
+  "resources": [
+    "Digital Ocean Community Tutorials",
+    "Nginx documentation and configuration guide",
+    "Let's Encrypt documentation"
+  ]
+}

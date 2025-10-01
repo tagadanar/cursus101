@@ -1,0 +1,968 @@
+{
+  "moduleId": "s1-m2",
+  "moduleName": "Bash Scripting & Command Line Tooling",
+  "totalHours": 60,
+  "overview": "Master bash scripting and command-line productivity tools, from basic automation to advanced scripting techniques for system administration and development workflows.",
+  "courses": [
+    {
+      "courseId": "2-001",
+      "courseNumber": 1,
+      "title": "Shell Scripting Fundamentals",
+      "duration": 3,
+      "description": "Learn the basics of shell scripting with bash",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Script Structure and Execution",
+          "duration": 1,
+          "summary": "Create and execute basic shell scripts",
+          "knowledgeAcquired": [
+            "Shebang line and interpreter specification",
+            "Script permissions and execution methods",
+            "Exit codes and return values",
+            "Script naming conventions",
+            "Development environment setup"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Variables and Data Types",
+          "duration": 1,
+          "summary": "Work with variables and basic data types",
+          "knowledgeAcquired": [
+            "Variable declaration and assignment",
+            "Local vs global variable scope",
+            "Environment variables usage",
+            "String vs numeric variables",
+            "Special variables ($0, $#, $$, etc.)"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Parameter Expansion and Substitution",
+          "duration": 1,
+          "summary": "Master parameter expansion techniques",
+          "knowledgeAcquired": [
+            "Basic parameter expansion ${var}",
+            "Default value assignment ${var:-default}",
+            "String length ${#var}",
+            "Substring extraction ${var:pos:len}",
+            "Pattern matching and replacement"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-002",
+      "courseNumber": 2,
+      "title": "Input/Output and User Interaction",
+      "duration": 3,
+      "description": "Handle user input and script output effectively",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Reading User Input",
+          "duration": 1,
+          "summary": "Capture and process user input",
+          "knowledgeAcquired": [
+            "read command for user input",
+            "Command line argument processing",
+            "Silent input for passwords",
+            "Input validation techniques",
+            "Timeout handling for input"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Output Formatting and Display",
+          "duration": 1,
+          "summary": "Format and display script output",
+          "knowledgeAcquired": [
+            "echo vs printf differences",
+            "Formatted output with printf",
+            "Color output and ANSI codes",
+            "Progress bars and status indicators",
+            "Logging and debugging output"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "File I/O Operations",
+          "duration": 1,
+          "summary": "Read from and write to files",
+          "knowledgeAcquired": [
+            "Reading files line by line",
+            "Writing to files safely",
+            "Temporary file creation",
+            "File locking mechanisms",
+            "Atomic file operations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-003",
+      "courseNumber": 3,
+      "title": "Control Structures and Logic",
+      "duration": 3,
+      "description": "Implement conditional logic and loops",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Conditional Statements",
+          "duration": 1,
+          "summary": "Use if-then-else logic in scripts",
+          "knowledgeAcquired": [
+            "if-then-else syntax and structure",
+            "elif for multiple conditions",
+            "Nested conditional statements",
+            "Short-circuit evaluation",
+            "Conditional command execution"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Test Conditions and Comparisons",
+          "duration": 1,
+          "summary": "Master test conditions and operators",
+          "knowledgeAcquired": [
+            "String comparison operators",
+            "Numeric comparison operators",
+            "File test operators",
+            "Logical operators (&&, ||, !)",
+            "Pattern matching with case statements"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Loop Constructs",
+          "duration": 1,
+          "summary": "Implement various types of loops",
+          "knowledgeAcquired": [
+            "for loops with ranges and lists",
+            "while and until loops",
+            "Loop control (break, continue)",
+            "Infinite loops and safety",
+            "Nested loop structures"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-004",
+      "courseNumber": 4,
+      "title": "Functions and Code Organization",
+      "duration": 3,
+      "description": "Create reusable functions and organize code",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Function Definition and Calling",
+          "duration": 1,
+          "summary": "Create and use functions effectively",
+          "knowledgeAcquired": [
+            "Function definition syntax",
+            "Function parameter handling",
+            "Return values and exit codes",
+            "Function naming conventions",
+            "Recursive function concepts"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Variable Scope and Local Variables",
+          "duration": 1,
+          "summary": "Manage variable scope in functions",
+          "knowledgeAcquired": [
+            "Global vs local variable scope",
+            "local keyword usage",
+            "Variable shadowing",
+            "Function environment isolation",
+            "Best practices for scope management"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Code Organization and Libraries",
+          "duration": 1,
+          "summary": "Structure large scripts and create libraries",
+          "knowledgeAcquired": [
+            "Script modularization techniques",
+            "Source command for libraries",
+            "Function libraries creation",
+            "Code documentation standards",
+            "Script maintenance best practices"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-005",
+      "courseNumber": 5,
+      "title": "Array Processing and Data Structures",
+      "duration": 3,
+      "description": "Work with arrays and complex data structures",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Indexed Arrays",
+          "duration": 1,
+          "summary": "Create and manipulate indexed arrays",
+          "knowledgeAcquired": [
+            "Array declaration and initialization",
+            "Array element access and modification",
+            "Array length and indices",
+            "Iterating through arrays",
+            "Array slicing and subsetting"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Associative Arrays",
+          "duration": 1,
+          "summary": "Use associative arrays for key-value pairs",
+          "knowledgeAcquired": [
+            "Associative array declaration",
+            "Key-value pair manipulation",
+            "Iterating through keys and values",
+            "Array key existence checking",
+            "Associative array use cases"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Array Operations",
+          "duration": 1,
+          "summary": "Perform complex array manipulations",
+          "knowledgeAcquired": [
+            "Array sorting and searching",
+            "Array concatenation and merging",
+            "Multi-dimensional array simulation",
+            "Array to string conversion",
+            "Performance considerations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-006",
+      "courseNumber": 6,
+      "title": "Regular Expressions and Pattern Matching",
+      "duration": 3,
+      "description": "Master pattern matching with regular expressions",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Basic Regular Expression Syntax",
+          "duration": 1,
+          "summary": "Learn fundamental regex patterns",
+          "knowledgeAcquired": [
+            "Character classes and wildcards",
+            "Anchors (^, $) for position matching",
+            "Quantifiers (*, +, ?, {n,m})",
+            "Grouping and capturing with parentheses",
+            "Escape sequences and special characters"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Bash Pattern Matching",
+          "duration": 1,
+          "summary": "Use bash-specific pattern matching",
+          "knowledgeAcquired": [
+            "Glob patterns and filename expansion",
+            "Parameter expansion with patterns",
+            "Case statement pattern matching",
+            "Conditional expressions with patterns",
+            "Pathname expansion features"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Pattern Processing",
+          "duration": 1,
+          "summary": "Implement complex pattern-based logic",
+          "knowledgeAcquired": [
+            "Text validation with patterns",
+            "Data extraction from strings",
+            "Pattern-based string replacement",
+            "Validation functions creation",
+            "Performance optimization techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-007",
+      "courseNumber": 7,
+      "title": "Process Management and Job Control",
+      "duration": 3,
+      "description": "Control processes and manage background jobs",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Process Execution and Control",
+          "duration": 1,
+          "summary": "Execute and control external processes",
+          "knowledgeAcquired": [
+            "Command substitution methods",
+            "Subshell execution and isolation",
+            "Process synchronization techniques",
+            "Exit code checking and handling",
+            "Process timeout management"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Background Jobs and Parallelization",
+          "duration": 1,
+          "summary": "Run background jobs and parallel processing",
+          "knowledgeAcquired": [
+            "Background job execution (&)",
+            "Job control commands (jobs, fg, bg)",
+            "Wait for process completion",
+            "Parallel processing patterns",
+            "Resource management for parallel jobs"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Signal Handling and Cleanup",
+          "duration": 1,
+          "summary": "Handle signals and implement cleanup",
+          "knowledgeAcquired": [
+            "Signal types and meanings",
+            "trap command for signal handling",
+            "Cleanup function implementation",
+            "Graceful script termination",
+            "Emergency exit procedures"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-008",
+      "courseNumber": 8,
+      "title": "Error Handling and Debugging",
+      "duration": 3,
+      "description": "Implement robust error handling and debugging",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Error Detection and Handling",
+          "duration": 1,
+          "summary": "Detect and handle errors gracefully",
+          "knowledgeAcquired": [
+            "set -e for automatic error exit",
+            "set -u for undefined variable detection",
+            "set -o pipefail for pipeline errors",
+            "Custom error handling functions",
+            "Error recovery strategies"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Debugging Techniques",
+          "duration": 1,
+          "summary": "Debug scripts effectively",
+          "knowledgeAcquired": [
+            "set -x for execution tracing",
+            "PS4 variable for debug output",
+            "Conditional debugging techniques",
+            "Logging and debug levels",
+            "Interactive debugging methods"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Testing and Validation",
+          "duration": 1,
+          "summary": "Test scripts and validate functionality",
+          "knowledgeAcquired": [
+            "Unit testing frameworks for bash",
+            "Test case design patterns",
+            "Mock testing techniques",
+            "Automated testing setup",
+            "Continuous integration considerations"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-009",
+      "courseNumber": 9,
+      "title": "Command Line Tools Integration",
+      "duration": 3,
+      "description": "Integrate with powerful command-line utilities",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Text Processing Tools",
+          "duration": 1,
+          "summary": "Master grep, sed, and awk integration",
+          "knowledgeAcquired": [
+            "grep for pattern searching and filtering",
+            "sed for stream editing and replacement",
+            "awk for structured data processing",
+            "Tool chaining with pipes",
+            "Performance optimization for large files"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "File System Tools",
+          "duration": 1,
+          "summary": "Use find, sort, and other file utilities",
+          "knowledgeAcquired": [
+            "find command for complex file searches",
+            "xargs for batch processing",
+            "sort and uniq for data organization",
+            "cut and paste for column processing",
+            "File compression and archiving tools"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "System Information Tools",
+          "duration": 1,
+          "summary": "Gather and process system information",
+          "knowledgeAcquired": [
+            "ps and top for process information",
+            "df and du for disk usage",
+            "netstat and ss for network data",
+            "System monitoring integration",
+            "Performance data collection"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-010",
+      "courseNumber": 10,
+      "title": "Configuration File Processing",
+      "duration": 3,
+      "description": "Parse and manipulate configuration files",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "INI and Properties Files",
+          "duration": 1,
+          "summary": "Work with INI and properties file formats",
+          "knowledgeAcquired": [
+            "INI file structure and parsing",
+            "Section and key-value extraction",
+            "Configuration validation",
+            "Dynamic configuration loading",
+            "Configuration file generation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "JSON and XML Processing",
+          "duration": 1,
+          "summary": "Process structured data formats",
+          "knowledgeAcquired": [
+            "jq for JSON processing",
+            "JSON parsing and manipulation",
+            "Basic XML processing techniques",
+            "API response handling",
+            "Data format conversion"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "YAML and Custom Formats",
+          "duration": 1,
+          "summary": "Handle YAML and custom configuration formats",
+          "knowledgeAcquired": [
+            "YAML parsing with yq",
+            "Custom delimiter parsing",
+            "Configuration templating",
+            "Environment-specific configs",
+            "Configuration validation scripts"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-011",
+      "courseNumber": 11,
+      "title": "Networking and Web Integration",
+      "duration": 3,
+      "description": "Integrate with network services and web APIs",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "HTTP Requests and APIs",
+          "duration": 1,
+          "summary": "Make HTTP requests and consume APIs",
+          "knowledgeAcquired": [
+            "curl for HTTP requests",
+            "wget for file downloading",
+            "API authentication methods",
+            "JSON response processing",
+            "Error handling for network requests"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Network Utilities Integration",
+          "duration": 1,
+          "summary": "Use network diagnostic and utility tools",
+          "knowledgeAcquired": [
+            "ping and traceroute automation",
+            "Port scanning with nmap",
+            "SSH automation and key management",
+            "FTP/SFTP scripting",
+            "Network monitoring scripts"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Web Scraping and Data Extraction",
+          "duration": 1,
+          "summary": "Extract data from web sources",
+          "knowledgeAcquired": [
+            "HTML parsing techniques",
+            "Web scraping ethics and robots.txt",
+            "Rate limiting and respectful scraping",
+            "Data cleaning and validation",
+            "Automated report generation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-012",
+      "courseNumber": 12,
+      "title": "Database Integration",
+      "duration": 3,
+      "description": "Connect to and query databases from scripts",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "SQL Database Connectivity",
+          "duration": 1,
+          "summary": "Connect to SQL databases",
+          "knowledgeAcquired": [
+            "MySQL/MariaDB command line clients",
+            "PostgreSQL psql integration",
+            "SQLite file database operations",
+            "Connection string management",
+            "Query result processing"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Database Operations Scripting",
+          "duration": 1,
+          "summary": "Automate database operations",
+          "knowledgeAcquired": [
+            "Backup and restore automation",
+            "Data import/export scripts",
+            "Database monitoring queries",
+            "Batch data processing",
+            "Migration script development"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "NoSQL and Alternative Databases",
+          "duration": 1,
+          "summary": "Work with NoSQL and other database types",
+          "knowledgeAcquired": [
+            "Redis CLI automation",
+            "MongoDB shell scripting",
+            "Key-value store operations",
+            "Document database queries",
+            "Cache management scripts"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-013",
+      "courseNumber": 13,
+      "title": "System Administration Automation",
+      "duration": 3,
+      "description": "Automate common system administration tasks",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "User and Permission Management",
+          "duration": 1,
+          "summary": "Automate user and permission tasks",
+          "knowledgeAcquired": [
+            "Bulk user creation and management",
+            "Permission auditing scripts",
+            "Group membership automation",
+            "Password policy enforcement",
+            "Account lifecycle management"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Package and Software Management",
+          "duration": 1,
+          "summary": "Automate software installation and updates",
+          "knowledgeAcquired": [
+            "Package manager integration",
+            "Software installation scripts",
+            "Update automation and scheduling",
+            "Dependency management",
+            "Software inventory tracking"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Service and Process Management",
+          "duration": 1,
+          "summary": "Manage services and processes automatically",
+          "knowledgeAcquired": [
+            "Service status monitoring",
+            "Process health checking",
+            "Automatic service restart",
+            "Resource usage monitoring",
+            "Alert and notification systems"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-014",
+      "courseNumber": 14,
+      "title": "Log Processing and Analysis",
+      "duration": 3,
+      "description": "Process and analyze system and application logs",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Log File Parsing",
+          "duration": 1,
+          "summary": "Parse various log file formats",
+          "knowledgeAcquired": [
+            "Common log format recognition",
+            "Timestamp parsing and normalization",
+            "Multi-line log entry handling",
+            "Log rotation detection",
+            "Structured vs unstructured logs"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Log Analysis and Reporting",
+          "duration": 1,
+          "summary": "Analyze logs and generate reports",
+          "knowledgeAcquired": [
+            "Pattern detection in logs",
+            "Error rate calculation",
+            "Performance metrics extraction",
+            "Trend analysis techniques",
+            "Summary report generation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Log Management Automation",
+          "duration": 1,
+          "summary": "Automate log management tasks",
+          "knowledgeAcquired": [
+            "Log rotation and archiving",
+            "Real-time log monitoring",
+            "Alert threshold configuration",
+            "Log cleanup and retention",
+            "Centralized log aggregation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-015",
+      "courseNumber": 15,
+      "title": "Security and Hardening Scripts",
+      "duration": 3,
+      "description": "Implement security measures through automation",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Security Auditing Scripts",
+          "duration": 1,
+          "summary": "Automate security audits",
+          "knowledgeAcquired": [
+            "Permission auditing automation",
+            "Vulnerability scanning integration",
+            "Security baseline checking",
+            "Compliance report generation",
+            "Security metric collection"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "System Hardening Automation",
+          "duration": 1,
+          "summary": "Automate system hardening procedures",
+          "knowledgeAcquired": [
+            "Security configuration application",
+            "Service disabling automation",
+            "Firewall rule management",
+            "Security patch management",
+            "Hardening verification scripts"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Incident Response Automation",
+          "duration": 1,
+          "summary": "Automate incident response procedures",
+          "knowledgeAcquired": [
+            "Automated threat detection",
+            "Incident data collection",
+            "Response action triggering",
+            "Forensic data preservation",
+            "Recovery procedure automation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-016",
+      "courseNumber": 16,
+      "title": "Development Workflow Integration",
+      "duration": 3,
+      "description": "Integrate with development tools and workflows",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Version Control Integration",
+          "duration": 1,
+          "summary": "Automate version control operations",
+          "knowledgeAcquired": [
+            "Git workflow automation",
+            "Branch management scripts",
+            "Commit and merge automation",
+            "Release tagging scripts",
+            "Repository maintenance tasks"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Build and Deployment Scripts",
+          "duration": 1,
+          "summary": "Automate build and deployment processes",
+          "knowledgeAcquired": [
+            "Build process automation",
+            "Testing pipeline integration",
+            "Deployment script creation",
+            "Environment configuration",
+            "Rollback mechanism implementation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "CI/CD Pipeline Integration",
+          "duration": 1,
+          "summary": "Integrate with CI/CD systems",
+          "knowledgeAcquired": [
+            "Jenkins integration scripts",
+            "GitHub Actions workflows",
+            "Pipeline status monitoring",
+            "Artifact management",
+            "Notification and reporting"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-017",
+      "courseNumber": 17,
+      "title": "Performance Optimization",
+      "duration": 3,
+      "description": "Optimize script performance and efficiency",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Script Performance Analysis",
+          "duration": 1,
+          "summary": "Analyze and measure script performance",
+          "knowledgeAcquired": [
+            "Execution time measurement",
+            "Memory usage profiling",
+            "Bottleneck identification",
+            "Performance benchmarking",
+            "Resource utilization analysis"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Optimization Techniques",
+          "duration": 1,
+          "summary": "Apply performance optimization strategies",
+          "knowledgeAcquired": [
+            "Algorithm optimization",
+            "I/O operation optimization",
+            "Memory management improvements",
+            "Caching strategies",
+            "Parallel processing optimization"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Scalability and Efficiency",
+          "duration": 1,
+          "summary": "Design scalable and efficient scripts",
+          "knowledgeAcquired": [
+            "Large dataset handling",
+            "Stream processing techniques",
+            "Resource-conscious programming",
+            "Scalability design patterns",
+            "Performance monitoring integration"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-018",
+      "courseNumber": 18,
+      "title": "Cross-Platform Compatibility",
+      "duration": 3,
+      "description": "Write portable scripts across different systems",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Platform Detection and Adaptation",
+          "duration": 1,
+          "summary": "Detect and adapt to different platforms",
+          "knowledgeAcquired": [
+            "Operating system detection",
+            "Platform-specific command variations",
+            "Feature availability checking",
+            "Fallback mechanism implementation",
+            "Platform abstraction techniques"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Shell Compatibility",
+          "duration": 1,
+          "summary": "Ensure compatibility across shell variants",
+          "knowledgeAcquired": [
+            "POSIX compliance principles",
+            "Bash vs dash differences",
+            "Shell feature detection",
+            "Portable scripting practices",
+            "Compatibility testing methods"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Cross-Platform Tools and Libraries",
+          "duration": 1,
+          "summary": "Use cross-platform tools and create libraries",
+          "knowledgeAcquired": [
+            "Universal command alternatives",
+            "Cross-platform path handling",
+            "Portable configuration management",
+            "Library creation for reusability",
+            "Documentation for portability"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-019",
+      "courseNumber": 19,
+      "title": "Advanced Scripting Patterns",
+      "duration": 3,
+      "description": "Implement advanced scripting design patterns",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Design Patterns for Scripts",
+          "duration": 1,
+          "summary": "Apply software design patterns to scripting",
+          "knowledgeAcquired": [
+            "Factory pattern for command selection",
+            "Observer pattern for event handling",
+            "Strategy pattern for algorithm selection",
+            "Template method for workflow",
+            "Singleton pattern for resource management"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Plugin and Extension Systems",
+          "duration": 1,
+          "summary": "Create extensible script architectures",
+          "knowledgeAcquired": [
+            "Plugin discovery mechanisms",
+            "Dynamic function loading",
+            "Configuration-driven behavior",
+            "Hook system implementation",
+            "Extension API design"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Framework Development",
+          "duration": 1,
+          "summary": "Build reusable scripting frameworks",
+          "knowledgeAcquired": [
+            "Framework architecture design",
+            "Common functionality abstraction",
+            "API consistency principles",
+            "Documentation and examples",
+            "Framework distribution methods"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "2-020",
+      "courseNumber": 20,
+      "title": "Bash Scripting Capstone Project",
+      "duration": 3,
+      "description": "Comprehensive scripting project combining all learned concepts",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Project Planning and Design",
+          "duration": 1,
+          "summary": "Plan and design a comprehensive automation system",
+          "knowledgeAcquired": [
+            "Requirements analysis and specification",
+            "Architecture design and documentation",
+            "Technology stack selection",
+            "Implementation roadmap creation",
+            "Risk assessment and mitigation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Implementation and Testing",
+          "duration": 1,
+          "summary": "Implement the complete automation system",
+          "knowledgeAcquired": [
+            "Modular implementation approach",
+            "Integration of multiple subsystems",
+            "Comprehensive testing strategy",
+            "Error handling and recovery",
+            "Performance optimization implementation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Documentation and Deployment",
+          "duration": 1,
+          "summary": "Document and deploy the finished system",
+          "knowledgeAcquired": [
+            "User and administrator documentation",
+            "Installation and setup procedures",
+            "Maintenance and troubleshooting guides",
+            "System monitoring and alerting",
+            "Knowledge transfer and training"
+          ]
+        }
+      ]
+    }
+  ]
+}

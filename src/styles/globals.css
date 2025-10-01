@@ -1,0 +1,213 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: 59 130 246;
+    --color-secondary: 16 185 129;
+    --color-accent: 139 92 246;
+    --color-warning: 245 158 11;
+    --color-danger: 239 68 68;
+  }
+
+  * {
+    @apply box-border;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .node-circle {
+    @apply cursor-pointer transition-all duration-200;
+  }
+
+  .node-circle:hover {
+    @apply scale-110;
+  }
+
+  .edge-line {
+    @apply opacity-60 transition-opacity duration-200;
+  }
+
+  .edge-line:hover {
+    @apply opacity-100;
+  }
+
+  .highlighted {
+    @apply opacity-100 !important;
+  }
+
+  .dimmed {
+    @apply opacity-30;
+  }
+
+  .sidebar-panel {
+    @apply bg-white rounded-lg shadow-lg p-6 max-w-md;
+  }
+
+  .filter-chip {
+    @apply px-3 py-1 rounded-full text-sm font-medium transition-colors duration-200;
+  }
+
+  .filter-chip.active {
+    @apply bg-primary text-white;
+  }
+
+  .filter-chip.inactive {
+    @apply bg-gray-200 text-gray-700 hover:bg-gray-300;
+  }
+
+  .graph-container {
+    @apply w-full h-full relative;
+  }
+
+  .tooltip {
+    @apply absolute bg-gray-900 text-white px-3 py-2 rounded-lg text-sm pointer-events-none z-50;
+  }
+
+  .legend-item {
+    @apply flex items-center gap-2 text-sm;
+  }
+
+  .zoom-controls {
+    @apply absolute bottom-4 right-4 bg-white rounded-lg shadow-lg p-2 flex flex-col gap-2;
+  }
+}
+
+@layer utilities {
+  .animate-node-enter {
+    animation: nodeEnter 0.5s ease-out;
+  }
+
+  @keyframes nodeEnter {
+    from {
+      opacity: 0;
+      transform: scale(0);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .animate-edge-draw {
+    animation: edgeDraw 1s ease-out;
+  }
+
+  @keyframes edgeDraw {
+    from {
+      stroke-dasharray: 1000;
+      stroke-dashoffset: 1000;
+    }
+    to {
+      stroke-dasharray: 1000;
+      stroke-dashoffset: 0;
+    }
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.15s ease-out;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.2s ease-out;
+  }
+
+  @keyframes slideUp {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-500;
+}
+
+/* Graph-specific styles */
+.graph-svg {
+  @apply w-full h-full;
+}
+
+.node-group {
+  @apply cursor-pointer;
+}
+
+.node-label {
+  @apply pointer-events-none select-none;
+  font-size: 12px;
+  fill: #374151;
+}
+
+.edge-path {
+  fill: none;
+  stroke: #9ca3af;
+  stroke-width: 1.5;
+}
+
+.edge-path.prerequisite {
+  stroke: #3b82f6;
+  marker-end: url(#arrow-prerequisite);
+}
+
+.edge-path.builds-upon {
+  stroke: #10b981;
+  marker-end: url(#arrow-builds-upon);
+}
+
+.edge-path.related {
+  stroke: #8b5cf6;
+  stroke-dasharray: 5, 5;
+}
+
+/* Timeline specific styles */
+.timeline-track {
+  @apply bg-gray-200 rounded-full h-2;
+}
+
+.timeline-progress {
+  @apply bg-gradient-to-r from-primary to-secondary h-full rounded-full;
+}
+
+.timeline-milestone {
+  @apply w-4 h-4 bg-white border-2 border-primary rounded-full;
+}
+
+/* Loading animation */
+.loading-spinner {
+  @apply animate-spin h-8 w-8 text-primary;
+}

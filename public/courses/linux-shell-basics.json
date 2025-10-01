@@ -1,0 +1,75 @@
+{
+  "nodeId": "s1-m1",
+  "courseName": "Linux Installation & Shell Basics",
+  "totalDuration": 3,
+  "overview": "Master the fundamentals of Linux operating system and command-line interface to build a solid foundation for systems programming.",
+  "learningObjectives": [
+    "Install and configure Linux systems",
+    "Navigate the filesystem efficiently using command-line tools",
+    "Understand Unix philosophy and basic system administration",
+    "Master essential shell commands and utilities"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Linux Installation & System Setup",
+      "duration": 1,
+      "summary": "Learn to install Linux distributions, understand partitioning, and perform initial system configuration.",
+      "knowledgeAcquired": [
+        "Linux distribution comparison (Ubuntu, Fedora, Arch)",
+        "Disk partitioning concepts (/root, /home, swap)",
+        "Bootloader installation (GRUB)",
+        "Initial user setup and sudo configuration",
+        "Package manager basics (apt, yum, pacman)"
+      ],
+      "practicalExercises": [
+        "Install Linux in a virtual machine",
+        "Set up dual boot with Windows",
+        "Configure network settings"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "Shell Navigation & File Operations",
+      "duration": 1,
+      "summary": "Master the command line interface and essential file system operations.",
+      "knowledgeAcquired": [
+        "Directory structure and hierarchy (/bin, /etc, /usr, /var)",
+        "Navigation commands (cd, pwd, ls with various flags)",
+        "File operations (cp, mv, rm, mkdir, rmdir)",
+        "File permissions and ownership (chmod, chown, chgrp)",
+        "Path concepts (absolute vs relative paths)"
+      ],
+      "practicalExercises": [
+        "Navigate complex directory structures",
+        "Create and organize project directories",
+        "Set appropriate file permissions for scripts"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Text Processing & System Monitoring",
+      "duration": 1,
+      "summary": "Learn powerful text manipulation tools and system monitoring commands.",
+      "knowledgeAcquired": [
+        "Text viewing commands (cat, less, more, head, tail)",
+        "Text search and manipulation (grep, sed, awk basics)",
+        "Process monitoring (ps, top, htop, kill)",
+        "System information commands (uname, df, du, free)",
+        "Input/output redirection (>, >>, <, |)"
+      ],
+      "practicalExercises": [
+        "Create shell scripts to monitor system resources",
+        "Parse log files using grep and sed",
+        "Set up automated backup with cron"
+      ]
+    }
+  ],
+  "prerequisites": [],
+  "assessmentMethod": "Hands-on project: Build your own Linux VM setup with custom configuration scripts",
+  "resources": [
+    "Linux Command Line Book by William Shotts",
+    "Ubuntu Documentation",
+    "Linux Journey interactive tutorial"
+  ]
+}

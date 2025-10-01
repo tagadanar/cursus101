@@ -1,0 +1,248 @@
+{
+  "moduleId": "s3-m6",
+  "moduleName": "Systems Programming & OS Internals",
+  "totalHours": 60,
+  "overview": "Master low-level systems programming and operating system internals. Learn advanced C programming, process management, memory allocation, file systems, and inter-process communication. Build deep understanding of how systems work under the hood.",
+  "courses": [
+    {
+      "courseId": "6-001",
+      "courseNumber": 1,
+      "title": "Advanced C Programming",
+      "duration": 3,
+      "description": "Master advanced C programming concepts and techniques",
+      "steps": [
+        {"stepNumber": 1, "title": "Memory Management in C", "duration": 1, "summary": "Understand dynamic memory allocation", "knowledgeAcquired": ["malloc and free usage", "Memory leak detection", "Valgrind for memory debugging", "Memory alignment concepts", "Custom memory allocators"]},
+        {"stepNumber": 2, "title": "Pointers and Data Structures", "duration": 1, "summary": "Master complex pointer operations", "knowledgeAcquired": ["Multi-level pointers", "Function pointers", "Pointer arithmetic", "Linked list implementation", "Tree structures in C"]},
+        {"stepNumber": 3, "title": "Advanced C Features", "duration": 1, "summary": "Use sophisticated C language features", "knowledgeAcquired": ["Preprocessor macros", "Variadic functions", "Inline functions", "Static vs dynamic linking", "C standard libraries"]}
+      ]
+    },
+    {
+      "courseId": "6-002",
+      "courseNumber": 2,
+      "title": "Operating System Architecture",
+      "duration": 3,
+      "description": "Understand operating system structure and components",
+      "steps": [
+        {"stepNumber": 1, "title": "OS Components and Structure", "duration": 1, "summary": "Learn OS architectural components", "knowledgeAcquired": ["Kernel vs user space", "System call interface", "Device drivers", "OS services", "Layered architecture"]},
+        {"stepNumber": 2, "title": "Hardware Abstraction", "duration": 1, "summary": "Understand hardware abstraction layer", "knowledgeAcquired": ["CPU architecture basics", "Memory hierarchy", "I/O subsystem", "Interrupt handling", "DMA operations"]},
+        {"stepNumber": 3, "title": "OS Types and Design", "duration": 1, "summary": "Compare different OS designs", "knowledgeAcquired": ["Monolithic kernels", "Microkernel architecture", "Hybrid kernels", "Real-time systems", "Embedded OS design"]}
+      ]
+    },
+    {
+      "courseId": "6-003",
+      "courseNumber": 3,
+      "title": "Process Management and Scheduling",
+      "duration": 3,
+      "description": "Master process lifecycle and CPU scheduling",
+      "steps": [
+        {"stepNumber": 1, "title": "Process Creation and Management", "duration": 1, "summary": "Manage process lifecycle", "knowledgeAcquired": ["Process control block", "fork() and exec() system calls", "Process states and transitions", "Process termination", "Zombie and orphan processes"]},
+        {"stepNumber": 2, "title": "CPU Scheduling Algorithms", "duration": 1, "summary": "Understand scheduling strategies", "knowledgeAcquired": ["FIFO scheduling", "Shortest job first", "Round-robin scheduling", "Priority scheduling", "Multilevel feedback queues"]},
+        {"stepNumber": 3, "title": "Context Switching", "duration": 1, "summary": "Learn context switching mechanics", "knowledgeAcquired": ["Context switch overhead", "Register saving/restoring", "Address space switching", "Cache implications", "Scheduling performance"]}
+      ]
+    },
+    {
+      "courseId": "6-004",
+      "courseNumber": 4,
+      "title": "Memory Management Systems",
+      "duration": 3,
+      "description": "Understand memory allocation and virtual memory",
+      "steps": [
+        {"stepNumber": 1, "title": "Physical Memory Management", "duration": 1, "summary": "Manage physical memory resources", "knowledgeAcquired": ["Memory allocation strategies", "Buddy system algorithm", "Slab allocation", "Memory fragmentation", "Free list management"]},
+        {"stepNumber": 2, "title": "Virtual Memory Systems", "duration": 1, "summary": "Implement virtual memory", "knowledgeAcquired": ["Address translation", "Page tables", "TLB (Translation Lookaside Buffer)", "Memory management unit", "Address space layout"]},
+        {"stepNumber": 3, "title": "Paging and Swapping", "duration": 1, "summary": "Handle memory pressure", "knowledgeAcquired": ["Page replacement algorithms", "LRU implementation", "Swapping mechanisms", "Demand paging", "Working set model"]}
+      ]
+    },
+    {
+      "courseId": "6-005",
+      "courseNumber": 5,
+      "title": "Inter-Process Communication (IPC)",
+      "duration": 3,
+      "description": "Implement communication between processes",
+      "steps": [
+        {"stepNumber": 1, "title": "Pipes and FIFOs", "duration": 1, "summary": "Use pipe-based communication", "knowledgeAcquired": ["Anonymous pipes", "Named pipes (FIFOs)", "Pipe creation and usage", "Pipe capacity limits", "Pipe synchronization"]},
+        {"stepNumber": 2, "title": "Shared Memory", "duration": 1, "summary": "Share memory between processes", "knowledgeAcquired": ["Shared memory creation", "Memory mapping", "Synchronization needs", "Shared memory cleanup", "Performance considerations"]},
+        {"stepNumber": 3, "title": "Message Queues and Signals", "duration": 1, "summary": "Use message-based communication", "knowledgeAcquired": ["Message queue implementation", "Signal handling", "Signal types and delivery", "Asynchronous communication", "IPC performance comparison"]}
+      ]
+    },
+    {
+      "courseId": "6-006",
+      "courseNumber": 6,
+      "title": "Synchronization and Concurrency",
+      "duration": 3,
+      "description": "Handle concurrent access and synchronization",
+      "steps": [
+        {"stepNumber": 1, "title": "Race Conditions and Critical Sections", "duration": 1, "summary": "Understand concurrency problems", "knowledgeAcquired": ["Race condition identification", "Critical section definition", "Mutual exclusion requirements", "Progress and bounded waiting", "Concurrency bugs"]},
+        {"stepNumber": 2, "title": "Mutual Exclusion Mechanisms", "duration": 1, "summary": "Implement synchronization primitives", "knowledgeAcquired": ["Mutex implementation", "Spinlocks vs blocking locks", "Read-write locks", "Atomic operations", "Lock-free programming"]},
+        {"stepNumber": 3, "title": "Deadlock Prevention and Detection", "duration": 1, "summary": "Handle deadlock scenarios", "knowledgeAcquired": ["Deadlock conditions", "Prevention strategies", "Detection algorithms", "Recovery mechanisms", "Livelock and starvation"]}
+      ]
+    },
+    {
+      "courseId": "6-007",
+      "courseNumber": 7,
+      "title": "File Systems and Storage",
+      "duration": 3,
+      "description": "Understand file system implementation and storage management",
+      "steps": [
+        {"stepNumber": 1, "title": "File System Interface", "duration": 1, "summary": "Implement file operations", "knowledgeAcquired": ["File system calls", "File descriptors", "Directory operations", "File permissions", "File system mounting"]},
+        {"stepNumber": 2, "title": "File System Implementation", "duration": 1, "summary": "Build file system internals", "knowledgeAcquired": ["Inode structure", "Directory implementation", "Free space management", "File allocation methods", "Metadata management"]},
+        {"stepNumber": 3, "title": "Storage Devices and Performance", "duration": 1, "summary": "Optimize storage access", "knowledgeAcquired": ["Disk scheduling algorithms", "SSD characteristics", "Buffering and caching", "I/O optimization", "RAID concepts"]}
+      ]
+    },
+    {
+      "courseId": "6-008",
+      "courseNumber": 8,
+      "title": "System Calls and Kernel Programming",
+      "duration": 3,
+      "description": "Implement system calls and kernel modules",
+      "steps": [
+        {"stepNumber": 1, "title": "System Call Mechanism", "duration": 1, "summary": "Understand system call implementation", "knowledgeAcquired": ["System call interface", "Trap instruction", "Parameter passing", "Return value handling", "Error handling"]},
+        {"stepNumber": 2, "title": "Kernel Module Development", "duration": 1, "summary": "Write kernel modules", "knowledgeAcquired": ["Module initialization", "Module cleanup", "Kernel API usage", "Module parameters", "Symbol export/import"]},
+        {"stepNumber": 3, "title": "Device Drivers", "duration": 1, "summary": "Implement basic device drivers", "knowledgeAcquired": ["Character device drivers", "Block device drivers", "Driver registration", "Interrupt handling", "DMA usage"]}
+      ]
+    },
+    {
+      "courseId": "6-009",
+      "courseNumber": 9,
+      "title": "Network Programming",
+      "duration": 3,
+      "description": "Implement network communication in systems programming",
+      "steps": [
+        {"stepNumber": 1, "title": "Socket Programming", "duration": 1, "summary": "Create network applications", "knowledgeAcquired": ["Socket creation and binding", "TCP vs UDP sockets", "Client-server architecture", "Socket options", "Non-blocking I/O"]},
+        {"stepNumber": 2, "title": "Advanced Socket Features", "duration": 1, "summary": "Use sophisticated networking features", "knowledgeAcquired": ["Multiplexing with select/poll", "Asynchronous I/O", "Unix domain sockets", "Raw sockets", "Socket security"]},
+        {"stepNumber": 3, "title": "Network Protocol Implementation", "duration": 1, "summary": "Implement simple network protocols", "knowledgeAcquired": ["Protocol design principles", "Message framing", "Error handling", "Flow control", "Congestion control basics"]}
+      ]
+    },
+    {
+      "courseId": "6-010",
+      "courseNumber": 10,
+      "title": "Performance Profiling and Optimization",
+      "duration": 3,
+      "description": "Profile and optimize system performance",
+      "steps": [
+        {"stepNumber": 1, "title": "Performance Measurement", "duration": 1, "summary": "Measure system performance", "knowledgeAcquired": ["Profiling tools usage", "CPU utilization measurement", "Memory usage analysis", "I/O performance metrics", "System call tracing"]},
+        {"stepNumber": 2, "title": "Bottleneck Identification", "duration": 1, "summary": "Find performance bottlenecks", "knowledgeAcquired": ["Hot spot analysis", "Cache miss analysis", "Lock contention detection", "I/O wait identification", "Memory bandwidth limits"]},
+        {"stepNumber": 3, "title": "Optimization Techniques", "duration": 1, "summary": "Apply performance optimizations", "knowledgeAcquired": ["Algorithm optimization", "Data structure selection", "Memory access optimization", "Compiler optimizations", "System tuning"]}
+      ]
+    },
+    {
+      "courseId": "6-011",
+      "courseNumber": 11,
+      "title": "Debugging and Troubleshooting",
+      "duration": 3,
+      "description": "Debug system-level programs effectively",
+      "steps": [
+        {"stepNumber": 1, "title": "Debugging Tools", "duration": 1, "summary": "Use system debugging tools", "knowledgeAcquired": ["GDB usage and features", "Strace for system calls", "Valgrind for memory errors", "Core dump analysis", "Static analysis tools"]},
+        {"stepNumber": 2, "title": "Crash Analysis", "duration": 1, "summary": "Analyze system crashes", "knowledgeAcquired": ["Kernel panic analysis", "Segmentation fault debugging", "Stack trace analysis", "Register examination", "Memory dump analysis"]},
+        {"stepNumber": 3, "title": "Production Debugging", "duration": 1, "summary": "Debug in production environments", "knowledgeAcquired": ["Non-intrusive debugging", "Log analysis", "Performance monitoring", "Remote debugging", "Post-mortem analysis"]}
+      ]
+    },
+    {
+      "courseId": "6-012",
+      "courseNumber": 12,
+      "title": "Security in Systems Programming",
+      "duration": 3,
+      "description": "Implement secure systems programming practices",
+      "steps": [
+        {"stepNumber": 1, "title": "Buffer Overflow Prevention", "duration": 1, "summary": "Prevent memory corruption", "knowledgeAcquired": ["Buffer overflow mechanics", "Stack canaries", "Address space layout randomization", "Non-executable stack", "Bounds checking"]},
+        {"stepNumber": 2, "title": "Privilege Management", "duration": 1, "summary": "Handle privileges securely", "knowledgeAcquired": ["Principle of least privilege", "Setuid/setgid programs", "Capability systems", "Sandboxing techniques", "Privilege escalation prevention"]},
+        {"stepNumber": 3, "title": "Secure Coding Practices", "duration": 1, "summary": "Write secure system code", "knowledgeAcquired": ["Input validation", "Integer overflow protection", "Race condition prevention", "Secure random number generation", "Cryptographic API usage"]}
+      ]
+    },
+    {
+      "courseId": "6-013",
+      "courseNumber": 13,
+      "title": "Real-time Systems Programming",
+      "duration": 3,
+      "description": "Develop real-time and embedded systems",
+      "steps": [
+        {"stepNumber": 1, "title": "Real-time Requirements", "duration": 1, "summary": "Understand real-time constraints", "knowledgeAcquired": ["Hard vs soft real-time", "Deadline scheduling", "Priority inheritance", "Timing analysis", "Jitter minimization"]},
+        {"stepNumber": 2, "title": "Real-time Scheduling", "duration": 1, "summary": "Implement real-time scheduling", "knowledgeAcquired": ["Rate monotonic scheduling", "Earliest deadline first", "Priority ceiling protocol", "Schedulability analysis", "Resource reservation"]},
+        {"stepNumber": 3, "title": "Embedded Programming", "duration": 1, "summary": "Program embedded systems", "knowledgeAcquired": ["Resource constraints", "Interrupt service routines", "Hardware abstraction", "Power management", "Memory-mapped I/O"]}
+      ]
+    },
+    {
+      "courseId": "6-014",
+      "courseNumber": 14,
+      "title": "Virtualization and Containers",
+      "duration": 3,
+      "description": "Understand virtualization technologies",
+      "steps": [
+        {"stepNumber": 1, "title": "Virtual Machine Implementation", "duration": 1, "summary": "Understand VM internals", "knowledgeAcquired": ["Hypervisor types", "Hardware virtualization", "Memory virtualization", "I/O virtualization", "VM lifecycle management"]},
+        {"stepNumber": 2, "title": "Container Internals", "duration": 1, "summary": "Learn container implementation", "knowledgeAcquired": ["Linux namespaces", "Control groups (cgroups)", "Container runtimes", "Image layering", "Security implications"]},
+        {"stepNumber": 3, "title": "Virtualization Performance", "duration": 1, "summary": "Optimize virtualized systems", "knowledgeAcquired": ["Virtualization overhead", "Paravirtualization", "SR-IOV for I/O", "NUMA considerations", "Container vs VM performance"]}
+      ]
+    },
+    {
+      "courseId": "6-015",
+      "courseNumber": 15,
+      "title": "Distributed Systems Fundamentals",
+      "duration": 3,
+      "description": "Build distributed system components",
+      "steps": [
+        {"stepNumber": 1, "title": "Distributed System Challenges", "duration": 1, "summary": "Understand distributed computing problems", "knowledgeAcquired": ["CAP theorem", "Network partitions", "Clock synchronization", "Failure detection", "Consensus problems"]},
+        {"stepNumber": 2, "title": "Remote Procedure Calls", "duration": 1, "summary": "Implement RPC systems", "knowledgeAcquired": ["RPC implementation", "Marshalling and unmarshalling", "Stub generation", "Error handling", "Performance optimization"]},
+        {"stepNumber": 3, "title": "Distributed Coordination", "duration": 1, "summary": "Coordinate distributed processes", "knowledgeAcquired": ["Leader election", "Distributed locking", "Barrier synchronization", "Consensus algorithms", "State machine replication"]}
+      ]
+    },
+    {
+      "courseId": "6-016",
+      "courseNumber": 16,
+      "title": "System Performance Monitoring",
+      "duration": 3,
+      "description": "Monitor and analyze system performance",
+      "steps": [
+        {"stepNumber": 1, "title": "System Metrics Collection", "duration": 1, "summary": "Collect performance metrics", "knowledgeAcquired": ["CPU metrics", "Memory statistics", "I/O performance", "Network monitoring", "Process monitoring"]},
+        {"stepNumber": 2, "title": "Performance Analysis", "duration": 1, "summary": "Analyze system performance", "knowledgeAcquired": ["Trend analysis", "Anomaly detection", "Capacity planning", "Resource utilization", "Performance correlation"]},
+        {"stepNumber": 3, "title": "Monitoring Infrastructure", "duration": 1, "summary": "Build monitoring systems", "knowledgeAcquired": ["Metric collection frameworks", "Time series databases", "Alerting systems", "Dashboard creation", "Monitoring scalability"]}
+      ]
+    },
+    {
+      "courseId": "6-017",
+      "courseNumber": 17,
+      "title": "System Administration Programming",
+      "duration": 3,
+      "description": "Automate system administration tasks",
+      "steps": [
+        {"stepNumber": 1, "title": "Process Management Automation", "duration": 1, "summary": "Automate process management", "knowledgeAcquired": ["Process monitoring", "Service management", "Automated restarts", "Resource limits", "Health checking"]},
+        {"stepNumber": 2, "title": "Configuration Management", "duration": 1, "summary": "Manage system configurations", "knowledgeAcquired": ["Configuration file parsing", "Template generation", "Configuration validation", "Version control", "Rollback mechanisms"]},
+        {"stepNumber": 3, "title": "Log Processing", "duration": 1, "summary": "Process and analyze logs", "knowledgeAcquired": ["Log parsing", "Pattern matching", "Log aggregation", "Real-time processing", "Log rotation"]}
+      ]
+    },
+    {
+      "courseId": "6-018",
+      "courseNumber": 18,
+      "title": "Hardware Interface Programming",
+      "duration": 3,
+      "description": "Program hardware interfaces directly",
+      "steps": [
+        {"stepNumber": 1, "title": "Hardware Abstraction", "duration": 1, "summary": "Interface with hardware", "knowledgeAcquired": ["Memory-mapped I/O", "Port I/O", "Hardware registers", "Interrupt handling", "DMA programming"]},
+        {"stepNumber": 2, "title": "Device Communication", "duration": 1, "summary": "Communicate with devices", "knowledgeAcquired": ["Serial communication", "I2C and SPI protocols", "USB programming", "Network interfaces", "GPIO control"]},
+        {"stepNumber": 3, "title": "Firmware and Bootloaders", "duration": 1, "summary": "Understand low-level boot process", "knowledgeAcquired": ["Boot sequence", "Bootloader implementation", "Firmware interfaces", "Hardware initialization", "System startup"]}
+      ]
+    },
+    {
+      "courseId": "6-019",
+      "courseNumber": 19,
+      "title": "Cross-Platform Systems Programming",
+      "duration": 3,
+      "description": "Write portable systems code",
+      "steps": [
+        {"stepNumber": 1, "title": "Platform Abstraction", "duration": 1, "summary": "Abstract platform differences", "knowledgeAcquired": ["Conditional compilation", "Platform detection", "API abstraction layers", "Feature detection", "Compatibility libraries"]},
+        {"stepNumber": 2, "title": "Portable I/O and Networking", "duration": 1, "summary": "Write portable I/O code", "knowledgeAcquired": ["Cross-platform file I/O", "Network programming portability", "Endianness handling", "Path manipulation", "Socket abstraction"]},
+        {"stepNumber": 3, "title": "Build Systems", "duration": 1, "summary": "Create portable build systems", "knowledgeAcquired": ["Makefile portability", "Autotools usage", "CMake configuration", "Cross-compilation", "Dependency management"]}
+      ]
+    },
+    {
+      "courseId": "6-020",
+      "courseNumber": 20,
+      "title": "Systems Programming Project",
+      "duration": 3,
+      "description": "Build a comprehensive systems programming project",
+      "steps": [
+        {"stepNumber": 1, "title": "System Design and Planning", "duration": 1, "summary": "Design a systems programming project", "knowledgeAcquired": ["Requirements analysis", "System architecture design", "Component interaction", "Resource planning", "Risk assessment"]},
+        {"stepNumber": 2, "title": "Implementation and Testing", "duration": 1, "summary": "Implement the system", "knowledgeAcquired": ["Modular implementation", "Unit testing", "Integration testing", "Performance testing", "Security testing"]},
+        {"stepNumber": 3, "title": "Optimization and Documentation", "duration": 1, "summary": "Optimize and document the system", "knowledgeAcquired": ["Performance optimization", "Memory optimization", "Documentation writing", "User guide creation", "Maintenance planning"]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "moduleId": "machine-learning-basics",
+  "moduleName": "Machine Learning Basics",
+  "totalHours": 100,
+  "overview": "Introduction to machine learning algorithms, concepts, and practical implementation. Learn supervised and unsupervised learning, neural networks, and how to apply ML to real-world problems using Python and popular frameworks.",
+  "courses": [
+    {
+      "courseId": "ml-001",
+      "courseNumber": 1,
+      "title": "Introduction to Machine Learning",
+      "duration": 3,
+      "description": "Understand fundamental machine learning concepts and terminology",
+      "steps": [
+        {"stepNumber": 1, "title": "What is Machine Learning", "duration": 1, "summary": "Define machine learning and its applications", "knowledgeAcquired": ["ML definition and scope", "AI vs ML vs Deep Learning", "Types of learning problems", "Real-world ML applications", "ML workflow overview"]},
+        {"stepNumber": 2, "title": "Types of Machine Learning", "duration": 1, "summary": "Classify different ML approaches", "knowledgeAcquired": ["Supervised learning", "Unsupervised learning", "Reinforcement learning", "Semi-supervised learning", "Transfer learning"]},
+        {"stepNumber": 3, "title": "ML Development Lifecycle", "duration": 1, "summary": "Understand the ML project lifecycle", "knowledgeAcquired": ["Problem definition", "Data collection and preparation", "Model selection and training", "Evaluation and validation", "Deployment and monitoring"]}
+      ]
+    },
+    {
+      "courseId": "ml-002",
+      "courseNumber": 2,
+      "title": "Python for Machine Learning",
+      "duration": 3,
+      "description": "Set up Python environment and learn essential libraries",
+      "steps": [
+        {"stepNumber": 1, "title": "Python Environment Setup", "duration": 1, "summary": "Configure Python for ML development", "knowledgeAcquired": ["Python installation", "Virtual environments", "Jupyter notebooks", "Package management with pip", "Development environment setup"]},
+        {"stepNumber": 2, "title": "NumPy and Pandas", "duration": 1, "summary": "Master data manipulation libraries", "knowledgeAcquired": ["NumPy arrays and operations", "Pandas DataFrames", "Data loading and saving", "Data filtering and grouping", "Statistical operations"]},
+        {"stepNumber": 3, "title": "Matplotlib and Seaborn", "duration": 1, "summary": "Visualize data and results", "knowledgeAcquired": ["Basic plotting", "Statistical visualizations", "Customizing plots", "Subplots and layouts", "Data exploration visualization"]}
+      ]
+    },
+    {
+      "courseId": "ml-003",
+      "courseNumber": 3,
+      "title": "Data Preprocessing and Feature Engineering",
+      "duration": 3,
+      "description": "Prepare and transform data for machine learning",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Cleaning", "duration": 1, "summary": "Clean and prepare raw data", "knowledgeAcquired": ["Handling missing values", "Detecting and removing outliers", "Data type conversions", "Duplicate detection", "Data validation techniques"]},
+        {"stepNumber": 2, "title": "Feature Engineering", "duration": 1, "summary": "Create and transform features", "knowledgeAcquired": ["Feature creation techniques", "Feature transformation", "Categorical encoding", "Feature scaling and normalization", "Dimensionality reduction basics"]},
+        {"stepNumber": 3, "title": "Data Splitting", "duration": 1, "summary": "Split data for training and testing", "knowledgeAcquired": ["Train-test-validation splits", "Cross-validation", "Stratified sampling", "Time series splitting", "Data leakage prevention"]}
+      ]
+    },
+    {
+      "courseId": "ml-004",
+      "courseNumber": 4,
+      "title": "Linear Regression",
+      "duration": 3,
+      "description": "Implement and understand linear regression models",
+      "steps": [
+        {"stepNumber": 1, "title": "Simple Linear Regression", "duration": 1, "summary": "Build single-variable regression models", "knowledgeAcquired": ["Linear relationship concepts", "Least squares method", "Slope and intercept calculation", "R-squared interpretation", "Residual analysis"]},
+        {"stepNumber": 2, "title": "Multiple Linear Regression", "duration": 1, "summary": "Handle multiple input variables", "knowledgeAcquired": ["Multiple variable regression", "Feature coefficient interpretation", "Multicollinearity detection", "Feature selection methods", "Model assumptions"]},
+        {"stepNumber": 3, "title": "Regularization Techniques", "duration": 1, "summary": "Prevent overfitting with regularization", "knowledgeAcquired": ["Ridge regression (L2)", "Lasso regression (L1)", "Elastic Net", "Hyperparameter tuning", "Cross-validation for model selection"]}
+      ]
+    },
+    {
+      "courseId": "ml-005",
+      "courseNumber": 5,
+      "title": "Logistic Regression and Classification",
+      "duration": 3,
+      "description": "Learn classification with logistic regression",
+      "steps": [
+        {"stepNumber": 1, "title": "Binary Classification", "duration": 1, "summary": "Solve two-class problems", "knowledgeAcquired": ["Logistic function", "Sigmoid transformation", "Log-odds and probability", "Maximum likelihood estimation", "Decision boundaries"]},
+        {"stepNumber": 2, "title": "Multiclass Classification", "duration": 1, "summary": "Extend to multiple classes", "knowledgeAcquired": ["One-vs-Rest strategy", "One-vs-One strategy", "Multinomial logistic regression", "Softmax function", "Class probability interpretation"]},
+        {"stepNumber": 3, "title": "Classification Metrics", "duration": 1, "summary": "Evaluate classification performance", "knowledgeAcquired": ["Accuracy, precision, recall", "F1-score and F-beta", "Confusion matrix", "ROC curves and AUC", "Precision-recall curves"]}
+      ]
+    },
+    {
+      "courseId": "ml-006",
+      "courseNumber": 6,
+      "title": "Decision Trees and Random Forests",
+      "duration": 3,
+      "description": "Build tree-based models for classification and regression",
+      "steps": [
+        {"stepNumber": 1, "title": "Decision Tree Fundamentals", "duration": 1, "summary": "Understand tree construction", "knowledgeAcquired": ["Tree structure and nodes", "Splitting criteria (Gini, entropy)", "Information gain", "Tree pruning", "Overfitting in trees"]},
+        {"stepNumber": 2, "title": "Random Forest", "duration": 1, "summary": "Combine multiple trees", "knowledgeAcquired": ["Ensemble methods", "Bootstrap aggregating", "Feature randomness", "Voting mechanisms", "Out-of-bag error"]},
+        {"stepNumber": 3, "title": "Feature Importance", "duration": 1, "summary": "Interpret tree-based models", "knowledgeAcquired": ["Feature importance calculation", "Permutation importance", "SHAP values introduction", "Model interpretability", "Feature selection"]}
+      ]
+    },
+    {
+      "courseId": "ml-007",
+      "courseNumber": 7,
+      "title": "Support Vector Machines",
+      "duration": 3,
+      "description": "Learn SVM for classification and regression",
+      "steps": [
+        {"stepNumber": 1, "title": "Linear SVM", "duration": 1, "summary": "Understand linear separation", "knowledgeAcquired": ["Hyperplane concepts", "Maximum margin principle", "Support vectors", "Soft margin SVM", "C parameter tuning"]},
+        {"stepNumber": 2, "title": "Kernel Trick", "duration": 1, "summary": "Handle non-linear data", "knowledgeAcquired": ["Kernel functions", "RBF kernel", "Polynomial kernel", "Non-linear decision boundaries", "Kernel selection"]},
+        {"stepNumber": 3, "title": "SVM Implementation", "duration": 1, "summary": "Implement and tune SVMs", "knowledgeAcquired": ["Scikit-learn SVM", "Hyperparameter optimization", "Grid search", "Memory and computation considerations", "SVM regression (SVR)"]}
+      ]
+    },
+    {
+      "courseId": "ml-008",
+      "courseNumber": 8,
+      "title": "K-Nearest Neighbors",
+      "duration": 3,
+      "description": "Implement instance-based learning with KNN",
+      "steps": [
+        {"stepNumber": 1, "title": "KNN Algorithm", "duration": 1, "summary": "Understand the KNN approach", "knowledgeAcquired": ["Distance-based learning", "K parameter selection", "Distance metrics", "Voting mechanisms", "Lazy learning concept"]},
+        {"stepNumber": 2, "title": "Distance Metrics", "duration": 1, "summary": "Choose appropriate distance measures", "knowledgeAcquired": ["Euclidean distance", "Manhattan distance", "Minkowski distance", "Cosine similarity", "Custom distance functions"]},
+        {"stepNumber": 3, "title": "KNN Optimization", "duration": 1, "summary": "Optimize KNN performance", "knowledgeAcquired": ["Feature scaling importance", "Curse of dimensionality", "Efficient nearest neighbor search", "Approximate algorithms", "Memory optimization"]}
+      ]
+    },
+    {
+      "courseId": "ml-009",
+      "courseNumber": 9,
+      "title": "Naive Bayes",
+      "duration": 3,
+      "description": "Apply probabilistic classification with Naive Bayes",
+      "steps": [
+        {"stepNumber": 1, "title": "Bayes' Theorem", "duration": 1, "summary": "Understand probabilistic foundations", "knowledgeAcquired": ["Conditional probability", "Bayes' theorem", "Prior and posterior probabilities", "Independence assumption", "Likelihood calculation"]},
+        {"stepNumber": 2, "title": "Naive Bayes Variants", "duration": 1, "summary": "Implement different NB types", "knowledgeAcquired": ["Gaussian Naive Bayes", "Multinomial Naive Bayes", "Bernoulli Naive Bayes", "Feature type considerations", "Smoothing techniques"]},
+        {"stepNumber": 3, "title": "Text Classification", "duration": 1, "summary": "Apply NB to text data", "knowledgeAcquired": ["Bag of words model", "TF-IDF features", "Text preprocessing", "Spam detection", "Sentiment analysis basics"]}
+      ]
+    },
+    {
+      "courseId": "ml-010",
+      "courseNumber": 10,
+      "title": "K-Means Clustering",
+      "duration": 3,
+      "description": "Learn unsupervised learning with clustering",
+      "steps": [
+        {"stepNumber": 1, "title": "Clustering Concepts", "duration": 1, "summary": "Understand unsupervised learning", "knowledgeAcquired": ["Clustering vs classification", "Similarity and distance", "Cluster evaluation", "Inertia and silhouette score", "Choosing number of clusters"]},
+        {"stepNumber": 2, "title": "K-Means Algorithm", "duration": 1, "summary": "Implement K-means clustering", "knowledgeAcquired": ["Centroid-based clustering", "Expectation-maximization", "Initialization strategies", "Convergence criteria", "K-means++"]},
+        {"stepNumber": 3, "title": "Advanced Clustering", "duration": 1, "summary": "Explore other clustering methods", "knowledgeAcquired": ["Hierarchical clustering", "DBSCAN", "Mean shift", "Gaussian mixture models", "Clustering comparison"]}
+      ]
+    },
+    {
+      "courseId": "ml-011",
+      "courseNumber": 11,
+      "title": "Principal Component Analysis",
+      "duration": 3,
+      "description": "Reduce dimensionality with PCA",
+      "steps": [
+        {"stepNumber": 1, "title": "Dimensionality Reduction", "duration": 1, "summary": "Understand the curse of dimensionality", "knowledgeAcquired": ["High-dimensional data problems", "Visualization challenges", "Computational complexity", "Noise reduction", "Feature correlation"]},
+        {"stepNumber": 2, "title": "PCA Mathematics", "duration": 1, "summary": "Learn PCA mathematical foundations", "knowledgeAcquired": ["Covariance matrix", "Eigenvalues and eigenvectors", "Principal components", "Variance explained", "Dimensionality selection"]},
+        {"stepNumber": 3, "title": "PCA Applications", "duration": 1, "summary": "Apply PCA to real problems", "knowledgeAcquired": ["Data visualization", "Preprocessing for ML", "Feature extraction", "Noise filtering", "Compression techniques"]}
+      ]
+    },
+    {
+      "courseId": "ml-012",
+      "courseNumber": 12,
+      "title": "Model Evaluation and Validation",
+      "duration": 3,
+      "description": "Properly evaluate and validate machine learning models",
+      "steps": [
+        {"stepNumber": 1, "title": "Evaluation Metrics", "duration": 1, "summary": "Choose appropriate metrics", "knowledgeAcquired": ["Regression metrics (MSE, MAE, R²)", "Classification metrics review", "Custom metrics", "Business-relevant metrics", "Metric selection guidelines"]},
+        {"stepNumber": 2, "title": "Cross-Validation", "duration": 1, "summary": "Validate models robustly", "knowledgeAcquired": ["K-fold cross-validation", "Stratified cross-validation", "Time series validation", "Leave-one-out", "Nested cross-validation"]},
+        {"stepNumber": 3, "title": "Bias-Variance Tradeoff", "duration": 1, "summary": "Understand model complexity", "knowledgeAcquired": ["Bias and variance concepts", "Overfitting and underfitting", "Model complexity curves", "Learning curves", "Validation curves"]}
+      ]
+    },
+    {
+      "courseId": "ml-013",
+      "courseNumber": 13,
+      "title": "Hyperparameter Optimization",
+      "duration": 3,
+      "description": "Optimize model hyperparameters systematically",
+      "steps": [
+        {"stepNumber": 1, "title": "Grid Search", "duration": 1, "summary": "Exhaustive parameter search", "knowledgeAcquired": ["Parameter grid definition", "Exhaustive search", "Computational considerations", "Parallel processing", "Grid search limitations"]},
+        {"stepNumber": 2, "title": "Random Search", "duration": 1, "summary": "Efficient random parameter sampling", "knowledgeAcquired": ["Random sampling strategy", "Probability distributions", "Efficiency vs grid search", "Early stopping", "Budget allocation"]},
+        {"stepNumber": 3, "title": "Advanced Optimization", "duration": 1, "summary": "Modern optimization techniques", "knowledgeAcquired": ["Bayesian optimization", "Hyperband", "Optuna framework", "Multi-objective optimization", "Automated ML"]}
+      ]
+    },
+    {
+      "courseId": "ml-014",
+      "courseNumber": 14,
+      "title": "Ensemble Methods",
+      "duration": 3,
+      "description": "Combine multiple models for better performance",
+      "steps": [
+        {"stepNumber": 1, "title": "Bagging Methods", "duration": 1, "summary": "Bootstrap aggregation techniques", "knowledgeAcquired": ["Bootstrap sampling", "Variance reduction", "Parallel training", "Out-of-bag evaluation", "Extra Trees"]},
+        {"stepNumber": 2, "title": "Boosting Methods", "duration": 1, "summary": "Sequential model improvement", "knowledgeAcquired": ["AdaBoost algorithm", "Gradient boosting", "XGBoost", "LightGBM", "Sequential learning"]},
+        {"stepNumber": 3, "title": "Stacking and Voting", "duration": 1, "summary": "Meta-learning approaches", "knowledgeAcquired": ["Voting classifiers", "Stacking ensembles", "Meta-learner training", "Blending techniques", "Ensemble diversity"]}
+      ]
+    },
+    {
+      "courseId": "ml-015",
+      "courseNumber": 15,
+      "title": "Feature Selection and Engineering",
+      "duration": 3,
+      "description": "Advanced techniques for feature optimization",
+      "steps": [
+        {"stepNumber": 1, "title": "Feature Selection Methods", "duration": 1, "summary": "Select relevant features", "knowledgeAcquired": ["Univariate selection", "Recursive feature elimination", "Feature importance", "L1 regularization", "Correlation analysis"]},
+        {"stepNumber": 2, "title": "Advanced Feature Engineering", "duration": 1, "summary": "Create sophisticated features", "knowledgeAcquired": ["Polynomial features", "Interaction terms", "Binning and discretization", "Time-based features", "Domain-specific features"]},
+        {"stepNumber": 3, "title": "Automated Feature Engineering", "duration": 1, "summary": "Automate feature creation", "knowledgeAcquired": ["Featuretools", "Automated feature generation", "Feature synthesis", "Deep feature synthesis", "Feature selection automation"]}
+      ]
+    },
+    {
+      "courseId": "ml-016",
+      "courseNumber": 16,
+      "title": "Introduction to Neural Networks",
+      "duration": 3,
+      "description": "Learn the basics of neural networks and deep learning",
+      "steps": [
+        {"stepNumber": 1, "title": "Perceptron and Multi-layer Networks", "duration": 1, "summary": "Understand neural network foundations", "knowledgeAcquired": ["Artificial neuron model", "Activation functions", "Multi-layer perceptron", "Forward propagation", "Universal approximation"]},
+        {"stepNumber": 2, "title": "Backpropagation", "duration": 1, "summary": "Learn neural network training", "knowledgeAcquired": ["Gradient descent", "Chain rule", "Backpropagation algorithm", "Weight updates", "Loss functions"]},
+        {"stepNumber": 3, "title": "Deep Learning Frameworks", "duration": 1, "summary": "Use modern deep learning tools", "knowledgeAcquired": ["TensorFlow/Keras basics", "PyTorch introduction", "Model building", "Training loops", "GPU acceleration"]}
+      ]
+    },
+    {
+      "courseId": "ml-017",
+      "courseNumber": 17,
+      "title": "Time Series Analysis",
+      "duration": 3,
+      "description": "Apply ML to time-dependent data",
+      "steps": [
+        {"stepNumber": 1, "title": "Time Series Components", "duration": 1, "summary": "Decompose time series data", "knowledgeAcquired": ["Trend, seasonality, noise", "Stationarity concepts", "Autocorrelation", "Time series visualization", "Decomposition techniques"]},
+        {"stepNumber": 2, "title": "Traditional Methods", "duration": 1, "summary": "Apply classical forecasting", "knowledgeAcquired": ["Moving averages", "Exponential smoothing", "ARIMA models", "Seasonal decomposition", "Model diagnostics"]},
+        {"stepNumber": 3, "title": "ML for Time Series", "duration": 1, "summary": "Use ML for forecasting", "knowledgeAcquired": ["Feature engineering for time series", "Lag features", "Rolling statistics", "Cross-validation for time series", "LSTM introduction"]}
+      ]
+    },
+    {
+      "courseId": "ml-018",
+      "courseNumber": 18,
+      "title": "Recommendation Systems",
+      "duration": 3,
+      "description": "Build recommendation engines",
+      "steps": [
+        {"stepNumber": 1, "title": "Collaborative Filtering", "duration": 1, "summary": "User and item-based recommendations", "knowledgeAcquired": ["User-based collaborative filtering", "Item-based collaborative filtering", "Similarity measures", "Neighborhood methods", "Sparse matrix handling"]},
+        {"stepNumber": 2, "title": "Content-Based Filtering", "duration": 1, "summary": "Feature-based recommendations", "knowledgeAcquired": ["Item profiles", "User profiles", "Feature extraction", "TF-IDF for recommendations", "Hybrid approaches"]},
+        {"stepNumber": 3, "title": "Matrix Factorization", "duration": 1, "summary": "Advanced recommendation techniques", "knowledgeAcquired": ["Singular value decomposition", "Non-negative matrix factorization", "Latent factor models", "Cold start problem", "Evaluation metrics"]}
+      ]
+    },
+    {
+      "courseId": "ml-019",
+      "courseNumber": 19,
+      "title": "Natural Language Processing Basics",
+      "duration": 3,
+      "description": "Apply ML to text data",
+      "steps": [
+        {"stepNumber": 1, "title": "Text Preprocessing", "duration": 1, "summary": "Prepare text for ML", "knowledgeAcquired": ["Tokenization", "Stop word removal", "Stemming and lemmatization", "Regular expressions", "Text normalization"]},
+        {"stepNumber": 2, "title": "Text Representation", "duration": 1, "summary": "Convert text to numbers", "knowledgeAcquired": ["Bag of words", "TF-IDF", "N-grams", "Word embeddings introduction", "Document vectors"]},
+        {"stepNumber": 3, "title": "Text Classification", "duration": 1, "summary": "Classify text documents", "knowledgeAcquired": ["Sentiment analysis", "Topic classification", "Spam detection", "Feature selection for text", "Model evaluation for NLP"]}
+      ]
+    },
+    {
+      "courseId": "ml-020",
+      "courseNumber": 20,
+      "title": "Computer Vision Basics",
+      "duration": 3,
+      "description": "Apply ML to image data",
+      "steps": [
+        {"stepNumber": 1, "title": "Image Processing", "duration": 1, "summary": "Handle digital images", "knowledgeAcquired": ["Image representation", "Pixel manipulation", "Image filtering", "Edge detection", "Image enhancement"]},
+        {"stepNumber": 2, "title": "Feature Extraction", "duration": 1, "summary": "Extract features from images", "knowledgeAcquired": ["Histograms", "Texture features", "Shape descriptors", "HOG features", "SIFT introduction"]},
+        {"stepNumber": 3, "title": "Image Classification", "duration": 1, "summary": "Classify images with ML", "knowledgeAcquired": ["Traditional ML for images", "Feature engineering", "Dimensionality reduction", "CNN introduction", "Transfer learning basics"]}
+      ]
+    },
+    {
+      "courseId": "ml-021",
+      "courseNumber": 21,
+      "title": "Model Deployment",
+      "duration": 3,
+      "description": "Deploy ML models to production",
+      "steps": [
+        {"stepNumber": 1, "title": "Model Serialization", "duration": 1, "summary": "Save and load trained models", "knowledgeAcquired": ["Pickle and joblib", "Model formats", "Version control for models", "Model artifacts", "Reproducibility"]},
+        {"stepNumber": 2, "title": "Web APIs for ML", "duration": 1, "summary": "Create ML web services", "knowledgeAcquired": ["Flask for ML", "REST API design", "Input validation", "Error handling", "API documentation"]},
+        {"stepNumber": 3, "title": "Cloud Deployment", "duration": 1, "summary": "Deploy models to cloud", "knowledgeAcquired": ["Cloud platforms overview", "Containerization", "Serverless deployment", "Scaling considerations", "Monitoring and logging"]}
+      ]
+    },
+    {
+      "courseId": "ml-022",
+      "courseNumber": 22,
+      "title": "MLOps Fundamentals",
+      "duration": 3,
+      "description": "Operationalize machine learning workflows",
+      "steps": [
+        {"stepNumber": 1, "title": "ML Pipeline Design", "duration": 1, "summary": "Build automated ML pipelines", "knowledgeAcquired": ["Pipeline components", "Data ingestion", "Model training automation", "Model validation", "Deployment automation"]},
+        {"stepNumber": 2, "title": "Model Monitoring", "duration": 1, "summary": "Monitor models in production", "knowledgeAcquired": ["Performance monitoring", "Data drift detection", "Model degradation", "Alerting systems", "A/B testing"]},
+        {"stepNumber": 3, "title": "Continuous Integration", "duration": 1, "summary": "CI/CD for machine learning", "knowledgeAcquired": ["Version control for ML", "Automated testing", "Model registry", "Continuous deployment", "Rollback strategies"]}
+      ]
+    },
+    {
+      "courseId": "ml-023",
+      "courseNumber": 23,
+      "title": "Ethics and Fairness in ML",
+      "duration": 3,
+      "description": "Address ethical considerations in machine learning",
+      "steps": [
+        {"stepNumber": 1, "title": "Bias and Fairness", "duration": 1, "summary": "Identify and mitigate bias", "knowledgeAcquired": ["Types of bias", "Bias detection methods", "Fairness metrics", "Bias mitigation techniques", "Algorithmic fairness"]},
+        {"stepNumber": 2, "title": "Interpretability", "duration": 1, "summary": "Make models interpretable", "knowledgeAcquired": ["Model interpretability", "LIME and SHAP", "Global vs local explanations", "Feature importance", "Model transparency"]},
+        {"stepNumber": 3, "title": "Privacy and Security", "duration": 1, "summary": "Protect data and models", "knowledgeAcquired": ["Data privacy", "Differential privacy", "Federated learning", "Model security", "Adversarial attacks"]}
+      ]
+    },
+    {
+      "courseId": "ml-024",
+      "courseNumber": 24,
+      "title": "Advanced Topics Overview",
+      "duration": 3,
+      "description": "Survey advanced machine learning topics",
+      "steps": [
+        {"stepNumber": 1, "title": "Reinforcement Learning", "duration": 1, "summary": "Introduction to RL concepts", "knowledgeAcquired": ["Agent-environment interaction", "Rewards and policies", "Q-learning basics", "Applications of RL", "RL frameworks"]},
+        {"stepNumber": 2, "title": "Generative Models", "duration": 1, "summary": "Generate new data", "knowledgeAcquired": ["Generative vs discriminative", "Variational autoencoders", "Generative adversarial networks", "Image generation", "Text generation"]},
+        {"stepNumber": 3, "title": "Graph Neural Networks", "duration": 1, "summary": "ML on graph data", "knowledgeAcquired": ["Graph representation", "Node embeddings", "Graph convolutions", "Graph classification", "Social network analysis"]}
+      ]
+    },
+    {
+      "courseId": "ml-025",
+      "courseNumber": 25,
+      "title": "Industry Applications",
+      "duration": 3,
+      "description": "Explore ML applications across industries",
+      "steps": [
+        {"stepNumber": 1, "title": "Healthcare ML", "duration": 1, "summary": "ML in medical applications", "knowledgeAcquired": ["Medical image analysis", "Drug discovery", "Electronic health records", "Diagnostic assistance", "Regulatory considerations"]},
+        {"stepNumber": 2, "title": "Financial ML", "duration": 1, "summary": "ML in finance", "knowledgeAcquired": ["Fraud detection", "Credit scoring", "Algorithmic trading", "Risk assessment", "Regulatory compliance"]},
+        {"stepNumber": 3, "title": "Autonomous Systems", "duration": 1, "summary": "ML in autonomous systems", "knowledgeAcquired": ["Computer vision for vehicles", "Sensor fusion", "Path planning", "Safety considerations", "Real-time processing"]}
+      ]
+    },
+    {
+      "courseId": "ml-026",
+      "courseNumber": 26,
+      "title": "Research and Innovation",
+      "duration": 3,
+      "description": "Explore cutting-edge ML research",
+      "steps": [
+        {"stepNumber": 1, "title": "Research Methodology", "duration": 1, "summary": "Conduct ML research", "knowledgeAcquired": ["Literature review", "Hypothesis formation", "Experimental design", "Reproducible research", "Paper writing"]},
+        {"stepNumber": 2, "title": "Current Trends", "duration": 1, "summary": "Stay current with ML advances", "knowledgeAcquired": ["Foundation models", "Self-supervised learning", "Few-shot learning", "Neural architecture search", "Quantum ML"]},
+        {"stepNumber": 3, "title": "Future Directions", "duration": 1, "summary": "Anticipate future developments", "knowledgeAcquired": ["Emerging applications", "Technological limitations", "Research opportunities", "Career paths", "Continuous learning"]}
+      ]
+    },
+    {
+      "courseId": "ml-027",
+      "courseNumber": 27,
+      "title": "Practical Project Development",
+      "duration": 3,
+      "description": "Execute a comprehensive ML project",
+      "steps": [
+        {"stepNumber": 1, "title": "Project Planning", "duration": 1, "summary": "Plan an end-to-end ML project", "knowledgeAcquired": ["Problem definition", "Success metrics", "Data requirements", "Technical approach", "Timeline and milestones"]},
+        {"stepNumber": 2, "title": "Implementation", "duration": 1, "summary": "Build the complete solution", "knowledgeAcquired": ["Data pipeline development", "Model development and tuning", "Evaluation and validation", "Documentation", "Code organization"]},
+        {"stepNumber": 3, "title": "Presentation", "duration": 1, "summary": "Present the project results", "knowledgeAcquired": ["Technical presentation", "Business impact analysis", "Lessons learned", "Future improvements", "Portfolio development"]}
+      ]
+    },
+    {
+      "courseId": "ml-028",
+      "courseNumber": 28,
+      "title": "Performance Optimization",
+      "duration": 3,
+      "description": "Optimize ML models and workflows",
+      "steps": [
+        {"stepNumber": 1, "title": "Computational Efficiency", "duration": 1, "summary": "Optimize training and inference", "knowledgeAcquired": ["Algorithm complexity", "Vectorization", "Parallel processing", "Memory optimization", "GPU acceleration"]},
+        {"stepNumber": 2, "title": "Model Optimization", "duration": 1, "summary": "Create efficient models", "knowledgeAcquired": ["Model compression", "Pruning techniques", "Quantization", "Knowledge distillation", "Edge deployment"]},
+        {"stepNumber": 3, "title": "Scalability", "duration": 1, "summary": "Scale ML systems", "knowledgeAcquired": ["Distributed training", "Data parallelism", "Model parallelism", "Streaming ML", "Big data integration"]}
+      ]
+    },
+    {
+      "courseId": "ml-029",
+      "courseNumber": 29,
+      "title": "Career Development in ML",
+      "duration": 3,
+      "description": "Build a career in machine learning",
+      "steps": [
+        {"stepNumber": 1, "title": "Skill Assessment", "duration": 1, "summary": "Evaluate and plan skill development", "knowledgeAcquired": ["Current skill evaluation", "Industry requirements", "Skill gap analysis", "Learning roadmap", "Certification paths"]},
+        {"stepNumber": 2, "title": "Professional Networking", "duration": 1, "summary": "Build professional relationships", "knowledgeAcquired": ["ML community engagement", "Conference participation", "Open source contributions", "Professional social media", "Mentorship"]},
+        {"stepNumber": 3, "title": "Portfolio Development", "duration": 1, "summary": "Showcase ML expertise", "knowledgeAcquired": ["Project portfolio", "GitHub presence", "Technical blog writing", "Speaking opportunities", "Personal branding"]}
+      ]
+    },
+    {
+      "courseId": "ml-030",
+      "courseNumber": 30,
+      "title": "Tools and Frameworks Mastery",
+      "duration": 3,
+      "description": "Master essential ML tools and frameworks",
+      "steps": [
+        {"stepNumber": 1, "title": "Scikit-learn Mastery", "duration": 1, "summary": "Master the primary ML library", "knowledgeAcquired": ["Advanced scikit-learn features", "Custom estimators", "Pipeline optimization", "Model persistence", "Integration patterns"]},
+        {"stepNumber": 2, "title": "Deep Learning Frameworks", "duration": 1, "summary": "Compare major deep learning tools", "knowledgeAcquired": ["TensorFlow vs PyTorch", "Framework selection criteria", "Production considerations", "Ecosystem integration", "Migration strategies"]},
+        {"stepNumber": 3, "title": "Specialized Tools", "duration": 1, "summary": "Explore domain-specific tools", "knowledgeAcquired": ["Computer vision libraries", "NLP frameworks", "Time series tools", "AutoML platforms", "Cloud ML services"]}
+      ]
+    },
+    {
+      "courseId": "ml-031",
+      "courseNumber": 31,
+      "title": "Data Science Integration",
+      "duration": 3,
+      "description": "Integrate ML with broader data science workflows",
+      "steps": [
+        {"stepNumber": 1, "title": "Data Engineering for ML", "duration": 1, "summary": "Build data pipelines for ML", "knowledgeAcquired": ["ETL for ML", "Data versioning", "Feature stores", "Data quality", "Pipeline orchestration"]},
+        {"stepNumber": 2, "title": "Statistical Analysis", "duration": 1, "summary": "Combine statistics with ML", "knowledgeAcquired": ["Hypothesis testing", "Statistical significance", "Causal inference", "Experimental design", "Statistical modeling"]},
+        {"stepNumber": 3, "title": "Business Intelligence", "duration": 1, "summary": "Connect ML to business value", "knowledgeAcquired": ["ROI calculation", "Business metrics", "Stakeholder communication", "Decision support", "Value demonstration"]}
+      ]
+    },
+    {
+      "courseId": "ml-032",
+      "courseNumber": 32,
+      "title": "Advanced Ensemble Techniques",
+      "duration": 3,
+      "description": "Master sophisticated ensemble methods",
+      "steps": [
+        {"stepNumber": 1, "title": "Stacking Optimization", "duration": 1, "summary": "Optimize stacked ensembles", "knowledgeAcquired": ["Meta-learner selection", "Cross-validation strategies", "Feature engineering for stacking", "Overfitting prevention", "Multi-level stacking"]},
+        {"stepNumber": 2, "title": "Dynamic Ensembles", "duration": 1, "summary": "Build adaptive ensemble systems", "knowledgeAcquired": ["Online learning ensembles", "Adaptive weighting", "Concept drift handling", "Dynamic model selection", "Streaming ensembles"]},
+        {"stepNumber": 3, "title": "Ensemble Diversity", "duration": 1, "summary": "Maximize ensemble effectiveness", "knowledgeAcquired": ["Diversity measures", "Model selection for diversity", "Negative correlation learning", "Ensemble pruning", "Optimal ensemble size"]}
+      ]
+    },
+    {
+      "courseId": "ml-033",
+      "courseNumber": 33,
+      "title": "Machine Learning Mastery Capstone",
+      "duration": 4,
+      "description": "Demonstrate comprehensive ML expertise",
+      "steps": [
+        {"stepNumber": 1, "title": "Project Planning and Research", "duration": 1, "summary": "Plan comprehensive ML capstone project", "knowledgeAcquired": ["Problem definition and scope", "Literature review", "Dataset selection", "Methodology planning", "Success criteria definition"]},
+        {"stepNumber": 2, "title": "Implementation and Development", "duration": 1, "summary": "Build complete ML solution", "knowledgeAcquired": ["Data preprocessing and exploration", "Feature engineering", "Model development and tuning", "Ensemble techniques", "Pipeline automation"]},
+        {"stepNumber": 3, "title": "Evaluation and Optimization", "duration": 1, "summary": "Optimize and validate ML solution", "knowledgeAcquired": ["Comprehensive evaluation", "Performance optimization", "Cross-validation", "Statistical significance testing", "Model interpretability"]},
+        {"stepNumber": 4, "title": "Deployment and Presentation", "duration": 1, "summary": "Deploy and present final solution", "knowledgeAcquired": ["Production deployment", "Monitoring setup", "Professional presentation", "Technical documentation", "Industry-standard practices"]}
+      ]
+    }
+  ]
+}

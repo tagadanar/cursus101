@@ -1,0 +1,1291 @@
+{
+  "moduleId": "s2-m5",
+  "moduleName": "Networking Fundamentals (OSI Model + TCP/IP)",
+  "totalHours": 80,
+  "overview": "Comprehensive networking fundamentals course covering the OSI model, TCP/IP protocol suite, network design principles, and practical network administration. Students will learn how data flows through networks, understand routing and switching concepts, configure network devices, and troubleshoot network issues. This module provides essential knowledge for any IT professional working with networked systems.",
+  "courses": [
+    {
+      "courseId": "5-001",
+      "courseNumber": 1,
+      "title": "Introduction to Computer Networks",
+      "duration": 3,
+      "description": "Understand basic networking concepts and the importance of computer networks",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Network Fundamentals and History",
+          "duration": 1,
+          "summary": "Learn the basics of computer networking and its evolution",
+          "knowledgeAcquired": [
+            "Definition and purpose of computer networks",
+            "Evolution from ARPANET to modern internet",
+            "Network types: LAN, WAN, MAN, PAN",
+            "Network topologies: bus, star, ring, mesh",
+            "Benefits and challenges of networking"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Network Components and Infrastructure",
+          "duration": 1,
+          "summary": "Identify key network components and their functions",
+          "knowledgeAcquired": [
+            "Network interface cards (NICs)",
+            "Switches, routers, and hubs",
+            "Cables and wireless media",
+            "Network protocols and standards",
+            "Network operating systems"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Data Communication Principles",
+          "duration": 1,
+          "summary": "Understand how data is transmitted across networks",
+          "knowledgeAcquired": [
+            "Analog vs digital signals",
+            "Bandwidth and throughput concepts",
+            "Latency and network delay",
+            "Error detection and correction",
+            "Data encoding and modulation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-002",
+      "courseNumber": 2,
+      "title": "OSI Model: Physical Layer (Layer 1)",
+      "duration": 3,
+      "description": "Master the physical layer of network communication",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Physical Layer Fundamentals",
+          "duration": 1,
+          "summary": "Understand the role and responsibilities of the physical layer",
+          "knowledgeAcquired": [
+            "Electrical and optical signal transmission",
+            "Bit-level data representation",
+            "Physical medium characteristics",
+            "Signal degradation and noise",
+            "Transmission modes: simplex, half-duplex, full-duplex"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Transmission Media Types",
+          "duration": 1,
+          "summary": "Compare different types of physical transmission media",
+          "knowledgeAcquired": [
+            "Twisted pair cables: UTP and STP",
+            "Coaxial cable characteristics",
+            "Fiber optic communication principles",
+            "Wireless transmission methods",
+            "Media selection criteria"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Physical Layer Devices and Standards",
+          "duration": 1,
+          "summary": "Learn about physical layer devices and standards",
+          "knowledgeAcquired": [
+            "Repeaters and signal amplification",
+            "Hubs and collision domains",
+            "Physical layer standards (RS-232, Ethernet)",
+            "Cable testing and certification",
+            "Power over Ethernet (PoE)"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-003",
+      "courseNumber": 3,
+      "title": "OSI Model: Data Link Layer (Layer 2)",
+      "duration": 3,
+      "description": "Understand frame-level communication and error control",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Data Link Layer Functions",
+          "duration": 1,
+          "summary": "Learn the primary functions of the data link layer",
+          "knowledgeAcquired": [
+            "Frame formation and delimiting",
+            "Error detection and correction",
+            "Flow control mechanisms",
+            "Access control methods",
+            "Physical addressing with MAC addresses"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Ethernet and MAC Addresses",
+          "duration": 1,
+          "summary": "Master Ethernet protocols and MAC addressing",
+          "knowledgeAcquired": [
+            "Ethernet frame structure",
+            "MAC address format and assignment",
+            "CSMA/CD collision detection",
+            "Ethernet standards evolution",
+            "Switch learning and forwarding"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Switching and VLANs",
+          "duration": 1,
+          "summary": "Understand switching concepts and virtual LANs",
+          "knowledgeAcquired": [
+            "Switch operation and MAC table",
+            "Broadcast domains and collision domains",
+            "VLAN concepts and benefits",
+            "VLAN tagging and trunking",
+            "Spanning Tree Protocol basics"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-004",
+      "courseNumber": 4,
+      "title": "OSI Model: Network Layer (Layer 3)",
+      "duration": 3,
+      "description": "Master IP addressing and routing concepts",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Network Layer Responsibilities",
+          "duration": 1,
+          "summary": "Understand the role of the network layer in communication",
+          "knowledgeAcquired": [
+            "Logical addressing and routing",
+            "Path determination algorithms",
+            "Packet forwarding decisions",
+            "Network layer protocols overview",
+            "Quality of Service (QoS) basics"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "IP Addressing Fundamentals",
+          "duration": 1,
+          "summary": "Master IPv4 addressing and subnetting",
+          "knowledgeAcquired": [
+            "IPv4 address structure and classes",
+            "Subnet masks and CIDR notation",
+            "Public vs private IP addresses",
+            "Network and broadcast addresses",
+            "Subnetting calculations and examples"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Routing Basics",
+          "duration": 1,
+          "summary": "Understand how routers forward packets",
+          "knowledgeAcquired": [
+            "Routing table structure and entries",
+            "Static vs dynamic routing",
+            "Default gateway concepts",
+            "Routing decision process",
+            "Inter-VLAN routing"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-005",
+      "courseNumber": 5,
+      "title": "OSI Model: Transport Layer (Layer 4)",
+      "duration": 3,
+      "description": "Learn end-to-end communication and reliability mechanisms",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Transport Layer Services",
+          "duration": 1,
+          "summary": "Understand transport layer functions and services",
+          "knowledgeAcquired": [
+            "End-to-end communication establishment",
+            "Segmentation and reassembly",
+            "Flow control mechanisms",
+            "Error recovery and reliability",
+            "Port numbers and multiplexing"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "TCP Protocol",
+          "duration": 1,
+          "summary": "Master TCP reliable communication protocol",
+          "knowledgeAcquired": [
+            "TCP header structure and fields",
+            "Three-way handshake process",
+            "Sequence and acknowledgment numbers",
+            "TCP window size and flow control",
+            "Connection termination process"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "UDP Protocol",
+          "duration": 1,
+          "summary": "Understand UDP connectionless communication",
+          "knowledgeAcquired": [
+            "UDP header structure",
+            "Connectionless communication benefits",
+            "UDP vs TCP comparison",
+            "Applications using UDP",
+            "UDP checksum calculation"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-006",
+      "courseNumber": 6,
+      "title": "OSI Model: Session, Presentation, and Application Layers",
+      "duration": 3,
+      "description": "Complete the OSI model with upper layer protocols",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Session Layer (Layer 5)",
+          "duration": 1,
+          "summary": "Understand session management and dialog control",
+          "knowledgeAcquired": [
+            "Session establishment and termination",
+            "Dialog control: simplex, half-duplex, full-duplex",
+            "Checkpointing and recovery",
+            "Session layer protocols (NetBIOS, RPC)",
+            "Connection management across networks"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Presentation Layer (Layer 6)",
+          "duration": 1,
+          "summary": "Learn data formatting and encryption concepts",
+          "knowledgeAcquired": [
+            "Data representation and formatting",
+            "Character encoding (ASCII, Unicode)",
+            "Compression algorithms",
+            "Encryption and decryption",
+            "Protocol conversion services"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Application Layer (Layer 7)",
+          "duration": 1,
+          "summary": "Explore application layer protocols and services",
+          "knowledgeAcquired": [
+            "User interface to network services",
+            "HTTP and web protocols",
+            "Email protocols (SMTP, POP3, IMAP)",
+            "File transfer protocols (FTP, SFTP)",
+            "DNS and network naming services"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-007",
+      "courseNumber": 7,
+      "title": "TCP/IP Protocol Suite Overview",
+      "duration": 3,
+      "description": "Understand the TCP/IP model and its relationship to OSI",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "TCP/IP Model Architecture",
+          "duration": 1,
+          "summary": "Compare TCP/IP and OSI models",
+          "knowledgeAcquired": [
+            "TCP/IP four-layer model",
+            "OSI to TCP/IP layer mapping",
+            "Internet protocol stack",
+            "Protocol encapsulation process",
+            "TCP/IP development history"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Internet Protocol (IP)",
+          "duration": 1,
+          "summary": "Master the Internet Protocol fundamentals",
+          "knowledgeAcquired": [
+            "IP packet structure and fields",
+            "IP addressing and subnetting",
+            "IP fragmentation and reassembly",
+            "IP routing principles",
+            "ICMP error reporting"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "TCP/IP Protocol Family",
+          "duration": 1,
+          "summary": "Explore protocols in the TCP/IP suite",
+          "knowledgeAcquired": [
+            "Internet Control Message Protocol (ICMP)",
+            "Address Resolution Protocol (ARP)",
+            "Dynamic Host Configuration Protocol (DHCP)",
+            "Domain Name System (DNS)",
+            "Network Time Protocol (NTP)"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-008",
+      "courseNumber": 8,
+      "title": "IPv4 Addressing and Subnetting",
+      "duration": 3,
+      "description": "Master IPv4 addressing schemes and subnet design",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "IPv4 Address Classes and Structure",
+          "duration": 1,
+          "summary": "Understand IPv4 address classification and structure",
+          "knowledgeAcquired": [
+            "Class A, B, C address ranges",
+            "Network and host portions",
+            "Default subnet masks",
+            "Classful vs classless addressing",
+            "Reserved IP address ranges"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Subnetting Techniques",
+          "duration": 1,
+          "summary": "Learn to divide networks into subnets efficiently",
+          "knowledgeAcquired": [
+            "Subnet mask calculation",
+            "CIDR notation and prefix lengths",
+            "Variable Length Subnet Masking (VLSM)",
+            "Subnet design for different requirements",
+            "Subnetting examples and practice"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced IPv4 Concepts",
+          "duration": 1,
+          "summary": "Explore advanced IPv4 addressing concepts",
+          "knowledgeAcquired": [
+            "Supernetting and route summarization",
+            "Network Address Translation (NAT)",
+            "Private addressing (RFC 1918)",
+            "Broadcast and multicast addressing",
+            "IPv4 address exhaustion issues"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-009",
+      "courseNumber": 9,
+      "title": "IPv6 Addressing and Transition",
+      "duration": 3,
+      "description": "Learn the next generation Internet Protocol",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "IPv6 Address Structure",
+          "duration": 1,
+          "summary": "Understand IPv6 addressing format and representation",
+          "knowledgeAcquired": [
+            "128-bit address structure",
+            "Hexadecimal notation and compression",
+            "IPv6 address types: unicast, multicast, anycast",
+            "Link-local and global unicast addresses",
+            "IPv6 prefix notation"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "IPv6 Features and Benefits",
+          "duration": 1,
+          "summary": "Explore IPv6 improvements over IPv4",
+          "knowledgeAcquired": [
+            "Larger address space benefits",
+            "Simplified header structure",
+            "Built-in security features",
+            "Auto-configuration capabilities",
+            "Quality of Service improvements"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "IPv4 to IPv6 Transition",
+          "duration": 1,
+          "summary": "Learn IPv6 deployment and transition strategies",
+          "knowledgeAcquired": [
+            "Dual-stack implementation",
+            "Tunneling mechanisms",
+            "Translation techniques",
+            "Migration planning strategies",
+            "IPv6 deployment challenges"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-010",
+      "courseNumber": 10,
+      "title": "Domain Name System (DNS)",
+      "duration": 3,
+      "description": "Master DNS architecture and configuration",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "DNS Architecture and Hierarchy",
+          "duration": 1,
+          "summary": "Understand DNS structure and name resolution process",
+          "knowledgeAcquired": [
+            "DNS hierarchical namespace",
+            "Root servers and top-level domains",
+            "Authoritative vs recursive servers",
+            "DNS query resolution process",
+            "DNS caching mechanisms"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "DNS Record Types",
+          "duration": 1,
+          "summary": "Learn different DNS record types and their purposes",
+          "knowledgeAcquired": [
+            "A and AAAA records for address resolution",
+            "CNAME records for aliasing",
+            "MX records for mail routing",
+            "NS records for delegation",
+            "TXT records for additional information"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "DNS Configuration and Troubleshooting",
+          "duration": 1,
+          "summary": "Configure DNS servers and troubleshoot issues",
+          "knowledgeAcquired": [
+            "DNS zone file configuration",
+            "Forward and reverse lookup zones",
+            "DNS troubleshooting tools (nslookup, dig)",
+            "Common DNS configuration errors",
+            "DNS security considerations (DNSSEC)"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-011",
+      "courseNumber": 11,
+      "title": "Dynamic Host Configuration Protocol (DHCP)",
+      "duration": 3,
+      "description": "Implement automatic IP address assignment",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "DHCP Concepts and Operation",
+          "duration": 1,
+          "summary": "Understand DHCP purpose and operation",
+          "knowledgeAcquired": [
+            "DHCP vs static IP configuration",
+            "DHCP lease process (DORA)",
+            "DHCP scope and pool configuration",
+            "Lease duration and renewal",
+            "DHCP relay agents"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "DHCP Server Configuration",
+          "duration": 1,
+          "summary": "Configure and manage DHCP servers",
+          "knowledgeAcquired": [
+            "DHCP server installation and setup",
+            "Scope configuration and options",
+            "Reservations and exclusions",
+            "Multiple DHCP servers coordination",
+            "DHCP failover and redundancy"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "DHCP Troubleshooting and Security",
+          "duration": 1,
+          "summary": "Troubleshoot DHCP issues and implement security",
+          "knowledgeAcquired": [
+            "Common DHCP problems and solutions",
+            "DHCP packet analysis",
+            "DHCP security threats and mitigation",
+            "DHCP snooping on switches",
+            "IPv6 DHCP (DHCPv6) basics"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-012",
+      "courseNumber": 12,
+      "title": "Routing Fundamentals",
+      "duration": 3,
+      "description": "Understand how routers forward packets between networks",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Routing Concepts and Principles",
+          "duration": 1,
+          "summary": "Learn fundamental routing concepts",
+          "knowledgeAcquired": [
+            "Routing vs switching differences",
+            "Routing table structure and contents",
+            "Longest prefix match algorithm",
+            "Administrative distance concept",
+            "Load balancing and redundancy"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Static Routing Configuration",
+          "duration": 1,
+          "summary": "Configure and manage static routes",
+          "knowledgeAcquired": [
+            "Static route configuration syntax",
+            "Default route configuration",
+            "Route prioritization and metrics",
+            "Floating static routes for backup",
+            "Static routing troubleshooting"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Dynamic Routing Introduction",
+          "duration": 1,
+          "summary": "Understand dynamic routing protocols",
+          "knowledgeAcquired": [
+            "Distance vector vs link state protocols",
+            "Routing protocol metrics",
+            "Convergence and stability",
+            "Interior vs exterior gateway protocols",
+            "Routing protocol selection criteria"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-013",
+      "courseNumber": 13,
+      "title": "Switching and VLANs",
+      "duration": 3,
+      "description": "Master Ethernet switching and virtual LAN concepts",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Ethernet Switching Operation",
+          "duration": 1,
+          "summary": "Understand how Ethernet switches operate",
+          "knowledgeAcquired": [
+            "MAC address learning process",
+            "Switching table (CAM table) operation",
+            "Flooding, forwarding, and filtering",
+            "Collision vs broadcast domains",
+            "Switch vs hub comparison"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "VLAN Implementation",
+          "duration": 1,
+          "summary": "Configure and manage Virtual Local Area Networks",
+          "knowledgeAcquired": [
+            "VLAN benefits and use cases",
+            "VLAN ID and 802.1Q tagging",
+            "Access vs trunk ports",
+            "VLAN configuration on switches",
+            "Inter-VLAN communication"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Spanning Tree Protocol",
+          "duration": 1,
+          "summary": "Prevent switching loops with STP",
+          "knowledgeAcquired": [
+            "Switching loop problems",
+            "STP algorithm and operation",
+            "Root bridge election process",
+            "Port states and transitions",
+            "Rapid Spanning Tree Protocol (RSTP)"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-014",
+      "courseNumber": 14,
+      "title": "Network Address Translation (NAT)",
+      "duration": 3,
+      "description": "Understand NAT and its role in modern networking",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "NAT Concepts and Types",
+          "duration": 1,
+          "summary": "Learn NAT fundamentals and different types",
+          "knowledgeAcquired": [
+            "NAT purpose and benefits",
+            "Static NAT configuration",
+            "Dynamic NAT operation",
+            "Port Address Translation (PAT)",
+            "NAT pool configuration"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "NAT Configuration and Management",
+          "duration": 1,
+          "summary": "Configure NAT on routers and firewalls",
+          "knowledgeAcquired": [
+            "Inside vs outside NAT interfaces",
+            "NAT translation table",
+            "NAT overload (many-to-one)",
+            "Port forwarding configuration",
+            "NAT troubleshooting techniques"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "NAT Limitations and Alternatives",
+          "duration": 1,
+          "summary": "Understand NAT limitations and modern alternatives",
+          "knowledgeAcquired": [
+            "Application compatibility issues",
+            "End-to-end connectivity problems",
+            "Performance impact of NAT",
+            "IPv6 as NAT alternative",
+            "Carrier-grade NAT (CGN)"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-015",
+      "courseNumber": 15,
+      "title": "Network Security Fundamentals",
+      "duration": 3,
+      "description": "Implement basic network security measures",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Network Security Threats",
+          "duration": 1,
+          "summary": "Identify common network security threats",
+          "knowledgeAcquired": [
+            "Passive vs active attacks",
+            "Eavesdropping and packet sniffing",
+            "Man-in-the-middle attacks",
+            "Denial of Service (DoS) attacks",
+            "Social engineering threats"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Firewall Concepts",
+          "duration": 1,
+          "summary": "Understand firewall operation and types",
+          "knowledgeAcquired": [
+            "Packet filtering firewalls",
+            "Stateful inspection firewalls",
+            "Application layer firewalls",
+            "Firewall rule configuration",
+            "DMZ and network segmentation"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Access Control Lists (ACLs)",
+          "duration": 1,
+          "summary": "Implement network access control",
+          "knowledgeAcquired": [
+            "Standard vs extended ACLs",
+            "ACL rule ordering and processing",
+            "Wildcard mask configuration",
+            "ACL placement strategies",
+            "ACL troubleshooting and optimization"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-016",
+      "courseNumber": 16,
+      "title": "Wireless Networking Fundamentals",
+      "duration": 3,
+      "description": "Understand wireless networking technologies and standards",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Wireless Communication Principles",
+          "duration": 1,
+          "summary": "Learn wireless communication fundamentals",
+          "knowledgeAcquired": [
+            "Radio frequency (RF) concepts",
+            "Electromagnetic spectrum usage",
+            "Signal propagation and interference",
+            "Antenna types and characteristics",
+            "Licensed vs unlicensed bands"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Wi-Fi Standards and Protocols",
+          "duration": 1,
+          "summary": "Master Wi-Fi networking standards",
+          "knowledgeAcquired": [
+            "802.11 family of standards",
+            "Frequency bands: 2.4GHz and 5GHz",
+            "CSMA/CA collision avoidance",
+            "Wi-Fi security protocols (WEP, WPA, WPA2)",
+            "Wi-Fi 6 and newer standards"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Wireless Network Design",
+          "duration": 1,
+          "summary": "Design and deploy wireless networks",
+          "knowledgeAcquired": [
+            "Site survey and coverage planning",
+            "Access point placement strategies",
+            "Channel planning and interference",
+            "Roaming and handoff concepts",
+            "Wireless security best practices"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-017",
+      "courseNumber": 17,
+      "title": "Network Troubleshooting Methodology",
+      "duration": 3,
+      "description": "Develop systematic network troubleshooting skills",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Troubleshooting Methodology",
+          "duration": 1,
+          "summary": "Learn systematic approach to network troubleshooting",
+          "knowledgeAcquired": [
+            "Problem identification and definition",
+            "Information gathering techniques",
+            "Hypothesis formation and testing",
+            "Isolation and elimination methods",
+            "Documentation and follow-up"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "OSI Model Troubleshooting",
+          "duration": 1,
+          "summary": "Use OSI model for structured troubleshooting",
+          "knowledgeAcquired": [
+            "Bottom-up troubleshooting approach",
+            "Top-down troubleshooting method",
+            "Divide-and-conquer strategy",
+            "Layer-specific troubleshooting tools",
+            "Cross-layer problem identification"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Common Network Problems",
+          "duration": 1,
+          "summary": "Identify and resolve common network issues",
+          "knowledgeAcquired": [
+            "Connectivity problems and solutions",
+            "Performance degradation issues",
+            "Intermittent problem diagnosis",
+            "Configuration error identification",
+            "Hardware failure detection"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-018",
+      "courseNumber": 18,
+      "title": "Network Monitoring and Tools",
+      "duration": 3,
+      "description": "Use network monitoring tools for management and troubleshooting",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Command-Line Network Tools",
+          "duration": 1,
+          "summary": "Master essential command-line network utilities",
+          "knowledgeAcquired": [
+            "ping for connectivity testing",
+            "traceroute for path analysis",
+            "netstat for connection monitoring",
+            "nslookup and dig for DNS queries",
+            "arp for address resolution"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Network Analysis Tools",
+          "duration": 1,
+          "summary": "Use advanced tools for network analysis",
+          "knowledgeAcquired": [
+            "Wireshark packet capture and analysis",
+            "SNMP monitoring concepts",
+            "Network mapping tools",
+            "Performance monitoring solutions",
+            "Bandwidth utilization tools"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Network Documentation",
+          "duration": 1,
+          "summary": "Create and maintain network documentation",
+          "knowledgeAcquired": [
+            "Network topology diagrams",
+            "IP address management (IPAM)",
+            "Configuration backup procedures",
+            "Change management processes",
+            "Network inventory tracking"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-019",
+      "courseNumber": 19,
+      "title": "Quality of Service (QoS)",
+      "duration": 3,
+      "description": "Implement QoS for traffic prioritization and management",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "QoS Concepts and Requirements",
+          "duration": 1,
+          "summary": "Understand quality of service fundamentals",
+          "knowledgeAcquired": [
+            "Bandwidth, latency, jitter, and loss",
+            "Application QoS requirements",
+            "Real-time vs best-effort traffic",
+            "QoS service models",
+            "Traffic classification methods"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "QoS Mechanisms",
+          "duration": 1,
+          "summary": "Learn QoS implementation techniques",
+          "knowledgeAcquired": [
+            "Traffic shaping and policing",
+            "Queue management algorithms",
+            "Priority queuing strategies",
+            "Weighted fair queuing",
+            "Random early detection (RED)"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "QoS Configuration",
+          "duration": 1,
+          "summary": "Configure QoS on network devices",
+          "knowledgeAcquired": [
+            "DiffServ Code Point (DSCP) marking",
+            "Class of Service (CoS) tagging",
+            "Policy-based QoS configuration",
+            "End-to-end QoS design",
+            "QoS monitoring and verification"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-020",
+      "courseNumber": 20,
+      "title": "Network Performance Optimization",
+      "duration": 3,
+      "description": "Optimize network performance and eliminate bottlenecks",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Performance Measurement",
+          "duration": 1,
+          "summary": "Measure and analyze network performance",
+          "knowledgeAcquired": [
+            "Throughput and goodput measurement",
+            "Latency and round-trip time analysis",
+            "Packet loss measurement",
+            "Jitter and delay variation",
+            "Performance baseline establishment"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Bottleneck Identification",
+          "duration": 1,
+          "summary": "Identify and analyze network bottlenecks",
+          "knowledgeAcquired": [
+            "Bandwidth utilization analysis",
+            "CPU and memory utilization",
+            "Queue depth and buffer analysis",
+            "Protocol overhead assessment",
+            "Application-specific bottlenecks"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Optimization Techniques",
+          "duration": 1,
+          "summary": "Apply optimization techniques to improve performance",
+          "knowledgeAcquired": [
+            "Bandwidth management strategies",
+            "Caching and content delivery",
+            "Protocol optimization",
+            "Load balancing implementation",
+            "Network segmentation benefits"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-021",
+      "courseNumber": 21,
+      "title": "Network Protocols Deep Dive",
+      "duration": 3,
+      "description": "Explore advanced network protocols and their applications",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Application Layer Protocols",
+          "duration": 1,
+          "summary": "Master common application layer protocols",
+          "knowledgeAcquired": [
+            "HTTP/HTTPS protocol operation",
+            "FTP and SFTP file transfer",
+            "SMTP, POP3, IMAP email protocols",
+            "Telnet and SSH remote access",
+            "SNMP network management"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Routing Protocols",
+          "duration": 1,
+          "summary": "Understand dynamic routing protocol operation",
+          "knowledgeAcquired": [
+            "RIP (Routing Information Protocol)",
+            "OSPF (Open Shortest Path First)",
+            "EIGRP (Enhanced Interior Gateway Routing Protocol)",
+            "BGP (Border Gateway Protocol) basics",
+            "Routing protocol comparison"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specialized Protocols",
+          "duration": 1,
+          "summary": "Learn protocols for specific network functions",
+          "knowledgeAcquired": [
+            "VRRP (Virtual Router Redundancy Protocol)",
+            "STP variations (PVST+, MSTP)",
+            "Link aggregation protocols (LACP)",
+            "Multicast protocols (IGMP, PIM)",
+            "VPN protocols (IPSec, L2TP)"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-022",
+      "courseNumber": 22,
+      "title": "Network Design Principles",
+      "duration": 3,
+      "description": "Learn to design scalable and efficient networks",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Network Design Methodology",
+          "duration": 1,
+          "summary": "Follow structured network design processes",
+          "knowledgeAcquired": [
+            "Requirements analysis and gathering",
+            "Hierarchical network design",
+            "Modular design principles",
+            "Scalability and growth planning",
+            "Cost-benefit analysis"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Three-Tier Architecture",
+          "duration": 1,
+          "summary": "Design networks using three-tier architecture",
+          "knowledgeAcquired": [
+            "Core layer design principles",
+            "Distribution layer functions",
+            "Access layer implementation",
+            "Layer interaction and traffic flow",
+            "Redundancy and failover design"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Network Addressing Scheme",
+          "duration": 1,
+          "summary": "Design efficient IP addressing schemes",
+          "knowledgeAcquired": [
+            "Hierarchical addressing design",
+            "VLSM implementation strategy",
+            "Address space conservation",
+            "Growth accommodation planning",
+            "Address assignment policies"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-023",
+      "courseNumber": 23,
+      "title": "Virtual Private Networks (VPN)",
+      "duration": 3,
+      "description": "Implement secure remote access solutions",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "VPN Concepts and Types",
+          "duration": 1,
+          "summary": "Understand VPN technology and applications",
+          "knowledgeAcquired": [
+            "Site-to-site vs remote access VPNs",
+            "Tunneling protocol concepts",
+            "VPN security requirements",
+            "Encryption and authentication",
+            "VPN deployment scenarios"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "VPN Protocols",
+          "duration": 1,
+          "summary": "Learn different VPN protocol implementations",
+          "knowledgeAcquired": [
+            "IPSec VPN architecture",
+            "SSL/TLS VPN operation",
+            "PPTP and L2TP protocols",
+            "OpenVPN open-source solution",
+            "Protocol selection criteria"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "VPN Configuration and Management",
+          "duration": 1,
+          "summary": "Configure and manage VPN solutions",
+          "knowledgeAcquired": [
+            "VPN client configuration",
+            "VPN server setup and management",
+            "Certificate-based authentication",
+            "VPN performance optimization",
+            "VPN troubleshooting techniques"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-024",
+      "courseNumber": 24,
+      "title": "Network Automation and SDN",
+      "duration": 3,
+      "description": "Explore modern network automation and software-defined networking",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Network Automation Concepts",
+          "duration": 1,
+          "summary": "Understand network automation benefits and approaches",
+          "knowledgeAcquired": [
+            "Automation vs manual configuration",
+            "Configuration management tools",
+            "Network orchestration concepts",
+            "API-driven network management",
+            "Infrastructure as Code (IaC)"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Software-Defined Networking (SDN)",
+          "duration": 1,
+          "summary": "Learn SDN architecture and principles",
+          "knowledgeAcquired": [
+            "SDN controller architecture",
+            "OpenFlow protocol basics",
+            "Centralized vs distributed control",
+            "SDN benefits and use cases",
+            "Traditional vs SDN comparison"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Network Programmability",
+          "duration": 1,
+          "summary": "Implement programmable network solutions",
+          "knowledgeAcquired": [
+            "REST API for network management",
+            "NETCONF/YANG data models",
+            "Python for network automation",
+            "Ansible for network configuration",
+            "DevOps practices for networking"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-025",
+      "courseNumber": 25,
+      "title": "Cloud Networking",
+      "duration": 3,
+      "description": "Understand networking in cloud environments",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Cloud Networking Concepts",
+          "duration": 1,
+          "summary": "Learn cloud networking fundamentals",
+          "knowledgeAcquired": [
+            "Virtual networking concepts",
+            "Cloud service models (IaaS, PaaS, SaaS)",
+            "Public vs private vs hybrid clouds",
+            "Elasticity and scalability",
+            "Cloud networking challenges"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Virtual Networks and Subnets",
+          "duration": 1,
+          "summary": "Configure virtual networks in cloud environments",
+          "knowledgeAcquired": [
+            "Virtual network creation and management",
+            "Subnet design in cloud environments",
+            "Security groups and NACLs",
+            "Internet gateways and NAT gateways",
+            "Virtual private cloud (VPC) concepts"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Cloud Network Services",
+          "duration": 1,
+          "summary": "Utilize cloud-native networking services",
+          "knowledgeAcquired": [
+            "Load balancers as a service",
+            "DNS services in the cloud",
+            "Content delivery networks (CDN)",
+            "VPN and direct connect services",
+            "Network monitoring in the cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-026",
+      "courseNumber": 26,
+      "title": "Network Security Advanced Topics",
+      "duration": 3,
+      "description": "Implement advanced network security measures",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Intrusion Detection and Prevention",
+          "duration": 1,
+          "summary": "Deploy IDS/IPS systems for network protection",
+          "knowledgeAcquired": [
+            "IDS vs IPS comparison",
+            "Signature-based vs anomaly-based detection",
+            "Network-based vs host-based systems",
+            "Sensor placement strategies",
+            "False positive reduction techniques"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Network Access Control",
+          "duration": 1,
+          "summary": "Implement comprehensive network access control",
+          "knowledgeAcquired": [
+            "802.1X authentication protocol",
+            "RADIUS and TACACS+ authentication",
+            "Network admission control (NAC)",
+            "Port security implementation",
+            "Guest network design"
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "title": "Advanced Threat Protection",
+          "duration": 1,
+          "summary": "Protect against advanced network threats",
+          "knowledgeAcquired": [
+            "DDoS attack mitigation",
+            "Botnet detection and prevention",
+            "Advanced persistent threats (APT)",
+            "Network forensics techniques",
+            "Incident response procedures"
+          ]
+        }
+      ]
+    },
+    {
+      "courseId": "5-027",
+      "courseNumber": 27,
+      "title": "Network Management and Operations",
+      "duration": 2,
+      "description": "Manage and operate enterprise networks effectively",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Network Management Frameworks",
+          "duration": 1,
+          "summary": "Implement comprehensive network management",
+          "knowledgeAcquired": [
+            "FCAPS management model",
+            "SNMP management architecture",
+            "Network management system (NMS) deployment",
+            "Performance management strategies",
+            "Configuration management best practices"
+          ]
+        },
+        {
+          "stepNumber": 2,
+          "title": "Network Operations Center (NOC)",
+          "duration": 1,
+          "summary": "Establish efficient network operations",
+          "knowledgeAcquired": [
+            "NOC design and staffing",
+            "Monitoring and alerting systems",
+            "Escalation procedures",
+            "Service level agreements (SLA)",
+            "Change management processes"
+          ]
+        }
+      ]
+    }
+  ]
+}

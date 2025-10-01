@@ -1,0 +1,78 @@
+{
+  "nodeId": "s2-m3",
+  "courseName": "Backend Programming (Basic APIs in C or Python)",
+  "totalDuration": 3,
+  "overview": "Learn to build web APIs that process requests, manipulate data, and serve clients, understanding the server-side logic that powers modern applications.",
+  "learningObjectives": [
+    "Understand HTTP protocol and RESTful API principles",
+    "Build web servers that handle multiple client requests",
+    "Implement CRUD operations with database integration",
+    "Secure APIs with authentication and authorization"
+  ],
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "HTTP Protocol & Web Server Fundamentals",
+      "duration": 1,
+      "summary": "Master the HTTP protocol and build basic web servers that can handle client requests and responses.",
+      "knowledgeAcquired": [
+        "HTTP request/response cycle and status codes",
+        "HTTP methods (GET, POST, PUT, DELETE) and their semantics",
+        "Request headers, query parameters, and request bodies",
+        "Socket programming and TCP server basics",
+        "URL routing and parameter extraction",
+        "Content-Type headers and data serialization (JSON)"
+      ],
+      "practicalExercises": [
+        "Build a basic HTTP server from scratch using sockets",
+        "Implement request parsing and response formatting",
+        "Create simple endpoints that return JSON data"
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "RESTful API Design & CRUD Operations",
+      "duration": 1,
+      "summary": "Design and implement RESTful APIs with proper resource modeling and database integration.",
+      "knowledgeAcquired": [
+        "REST architectural principles and resource design",
+        "URL structure and HTTP method mapping",
+        "Database connection and query execution",
+        "JSON serialization and deserialization",
+        "Error handling and HTTP status code usage",
+        "Request validation and input sanitization"
+      ],
+      "practicalExercises": [
+        "Design REST API endpoints for blog resources",
+        "Implement CRUD operations with database integration",
+        "Handle edge cases and error conditions properly"
+      ]
+    },
+    {
+      "stepNumber": 3,
+      "title": "Authentication & API Security",
+      "duration": 1,
+      "summary": "Implement authentication systems and secure API endpoints against common vulnerabilities.",
+      "knowledgeAcquired": [
+        "Session-based vs token-based authentication",
+        "Password hashing and salt generation",
+        "JWT (JSON Web Token) creation and validation",
+        "Authorization and role-based access control",
+        "API security best practices (input validation, SQL injection prevention)",
+        "Rate limiting and request throttling"
+      ],
+      "practicalExercises": [
+        "Implement user registration and login endpoints",
+        "Add JWT-based authentication to API endpoints",
+        "Build authorization middleware for protected routes"
+      ]
+    }
+  ],
+  "prerequisites": ["Programming in C (Part 1: Basics)", "Database Fundamentals (SQL)", "Networking Fundamentals"],
+  "assessmentMethod": "Basic REST API for blog database with authentication and CRUD endpoints",
+  "resources": [
+    "HTTP: The Definitive Guide by O'Reilly",
+    "RESTful Web APIs by Richardson & Ruby",
+    "Flask or FastAPI documentation (Python) / libmicrohttpd (C)"
+  ]
+}
