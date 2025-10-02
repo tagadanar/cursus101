@@ -265,7 +265,8 @@ export async function loadCompleteModule(nodeIdOrName: string): Promise<Complete
       return null; // No complete module available, fall back to single course
     }
 
-    const response = await fetch(`/courses/${fileName}`);
+    const basePath = import.meta.env.BASE_URL || '/';
+    const response = await fetch(`${basePath}courses/${fileName}`);
     if (!response.ok) {
       console.warn(`Complete module file not found: ${fileName}`);
       return null;
@@ -373,7 +374,8 @@ export async function loadDetailedCourse(nodeIdOrName: string): Promise<Detailed
       return null;
     }
 
-    const response = await fetch(`/courses/${fileName}`);
+    const basePath = import.meta.env.BASE_URL || '/';
+    const response = await fetch(`${basePath}courses/${fileName}`);
     if (!response.ok) {
       console.warn(`Course file not found: ${fileName}`);
       return null;
@@ -391,11 +393,12 @@ export async function loadCurriculumData() {
   try {
     // For now, we'll use static imports or fetch from public folder
     // In a real app, these would be loaded from the public folder or API
-    const s1Response = await fetch('/S1.md');
-    const s2Response = await fetch('/S2.md');
-    const s3Response = await fetch('/S3.md');
-    const s4Response = await fetch('/S4.md');
-    const fullCurriculumResponse = await fetch('/IT_knowledge_cursus.md');
+    const basePath = import.meta.env.BASE_URL || '/';
+    const s1Response = await fetch(`${basePath}S1.md`);
+    const s2Response = await fetch(`${basePath}S2.md`);
+    const s3Response = await fetch(`${basePath}S3.md`);
+    const s4Response = await fetch(`${basePath}S4.md`);
+    const fullCurriculumResponse = await fetch(`${basePath}IT_knowledge_cursus.md`);
 
     const s1Content = await s1Response.text();
     const s2Content = await s2Response.text();
